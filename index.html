@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#059669" />
   <meta name="cuelinks-verification" content="VERIFY-CL-UXITOVP9" />
-  <title>TickRight ✓ All-n-1 | India Everyday Choice & Comparison</title>
+  <title>TickRight ✓ All-n-1 | Product &amp; Seller Comparison Across India</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
@@ -14,12 +14,12 @@
 </head>
 <body class="bg-slate-50 text-slate-900 min-h-screen flex flex-col">
 
-  <!-- Top Compliance & Privacy Notice -->
+  <!-- Top Compliance & Privacy Strip -->
   <div class="bg-slate-900 text-slate-200 text-xs py-2 px-4 border-b border-slate-800">
     <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
       <div class="flex items-center gap-2">
         <span class="inline-flex items-center px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 font-semibold">Non-Transactional Mediator</span>
-        <span>TickRight compares public & indicative info only. Affiliate links are used only on eligible retail/travel/service cards — never on govt schemes, tax, RERA, or helplines.</span>
+        <span>Compare products, specs &amp; seller prices side-by-side. Select retail links may use Amazon Associates (<code class="text-emerald-300">tickrightin-21</code>) or Cuelinks; govt schemes, tax, RERA, temple &amp; helpline cards stay official-only.</span>
       </div>
       <div class="text-slate-400">No Aadhaar, PAN, OTP, or bank credentials collected.</div>
     </div>
@@ -33,14 +33,13 @@
         <div>
           <div class="font-extrabold text-lg tracking-tight text-slate-900 leading-none flex items-center gap-1.5">
             <span>TickRight</span>
-            <span class="text-emerald-600 font-black">✓</span>
+            <span class="text-emerald-600 font-black">&#10003;</span>
             <span class="text-emerald-600">All-n-1</span>
           </div>
           <div class="text-[11px] text-slate-500 font-medium mt-0.5">No blind ticks. Just facts.</div>
         </div>
       </div>
 
-      <!-- Navigation Tabs -->
       <nav class="flex items-center gap-1 bg-slate-100 p-1 rounded-xl">
         <button onclick="switchTab('discover')" id="tab-discover" class="px-3.5 py-1.5 rounded-lg text-sm font-semibold bg-white text-slate-900 shadow-sm transition">Discover</button>
         <button onclick="switchTab('compare')" id="tab-compare" class="px-3.5 py-1.5 rounded-lg text-sm font-semibold text-slate-600 hover:text-slate-900 transition">Compare (<span id="compareCount">0</span>)</button>
@@ -48,7 +47,6 @@
         <button onclick="switchTab('admin')" id="tab-admin" class="px-3.5 py-1.5 rounded-lg text-sm font-semibold text-slate-600 hover:text-slate-900 transition">Admin</button>
       </nav>
 
-      <!-- Language & Supabase Status -->
       <div class="flex items-center gap-2">
         <select id="langSelect" onchange="changeLanguage(this.value)" class="text-xs font-medium bg-slate-100 border border-slate-200 rounded-lg px-2.5 py-1.5 text-slate-700 focus:outline-none focus:ring-2 focus:ring-emerald-500">
           <option value="en">English</option>
@@ -57,12 +55,7 @@
           <option value="te">తెలుగు (Telugu)</option>
           <option value="kn">ಕನ್ನಡ (Kannada)</option>
           <option value="ml">മലയാളം (Malayalam)</option>
-          <option value="mr">मराठी (Marathi)</option>
-          <option value="bn">বাংলা (Bengali)</option>
-          <option value="gu">ગુજરાતી (Gujarati)</option>
-          <option value="pa">ਪੰਜਾਬੀ (Punjabi)</option>
         </select>
-
         <button onclick="openSupabaseModal()" class="flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-lg border border-slate-200 hover:bg-slate-50 transition">
           <span id="sbDot" class="w-2 h-2 rounded-full bg-amber-400"></span>
           <span>Supabase</span>
@@ -74,87 +67,74 @@
   <!-- Toast Banner -->
   <div id="toast" class="hidden fixed bottom-5 right-5 z-50 max-w-sm bg-slate-900 text-white text-sm px-4 py-3 rounded-xl shadow-lg border border-slate-700"></div>
 
-  <!-- Main Content Area -->
+  <!-- Main Content -->
   <main class="max-w-7xl w-full mx-auto px-4 py-6 flex-1">
-
-    <!-- DISCOVER VIEW -->
     <section id="view-discover">
-      <!-- Search & Live Pincode Bar -->
-      <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm mb-5">
-        <div class="grid grid-cols-1 md:grid-cols-12 gap-3">
-          <div class="md:col-span-4">
-            <label class="block text-[11px] font-semibold uppercase tracking-wider text-slate-500 mb-1">Search Service, Plan, Scheme, Grocery, Repair, Hotel or Helpline</label>
-            <input id="searchInput" oninput="renderCards()" type="text" placeholder="e.g., AC, Insurance, Home Loan, Blinkit, TTD..." class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+      <!-- Compact Search & GPS/PIN/City Bar -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-3.5 shadow-sm mb-5">
+        <div class="flex flex-col lg:flex-row lg:items-center gap-2.5">
+          <div class="flex-1">
+            <input id="searchInput" oninput="renderCards()" type="text" placeholder="Search products, sub-categories, sellers (Amazon, Flipkart, Myntra, Meesho), schemes..." class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" />
           </div>
-          <div class="md:col-span-3">
-            <label class="block text-[11px] font-semibold uppercase tracking-wider text-slate-500 mb-1">6-Digit Pincode or City</label>
-            <div class="flex gap-2">
-              <input id="locationInput" oninput="handleLocationInput(this.value)" type="text" placeholder="e.g., 641001" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" />
-              <button onclick="resolveLocationNow()" class="px-3 py-2 bg-emerald-600 text-white rounded-xl text-xs font-semibold hover:bg-emerald-700 shrink-0">Locate</button>
-            </div>
-          </div>
-          <div class="md:col-span-2">
-            <label class="block text-[11px] font-semibold uppercase tracking-wider text-slate-500 mb-1">Category Filter</label>
-            <select id="categoryDropdown" onchange="selectCategory(this.value)" class="w-full px-2.5 py-2 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-emerald-500"></select>
-          </div>
-          <div class="md:col-span-3">
-            <label class="block text-[11px] font-semibold uppercase tracking-wider text-slate-500 mb-1">Region Filter</label>
-            <select id="regionSelect" onchange="renderCards()" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-emerald-500">
-              <option value="ALL">All India + Local Matches</option>
+          <div class="flex flex-wrap sm:flex-nowrap items-center gap-2">
+            <input id="locationInput" oninput="handleLocationInput(this.value)" type="text" placeholder="PIN / City" class="w-28 sm:w-32 px-3 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+            <button onclick="resolveLocationNow()" class="px-3 py-2 bg-emerald-600 text-white rounded-xl text-xs font-semibold hover:bg-emerald-700 shrink-0">Locate</button>
+            <button onclick="detectGpsLocation()" class="px-3 py-2 bg-slate-100 text-slate-800 border border-slate-200 rounded-xl text-xs font-semibold hover:bg-slate-200 shrink-0">GPS</button>
+            <select id="regionSelect" onchange="renderCards()" class="px-2.5 py-2 rounded-xl border border-slate-300 text-xs bg-white focus:outline-none focus:ring-2 focus:ring-emerald-500">
+              <option value="ALL">All India</option>
               <option value="Tamil Nadu">Tamil Nadu</option>
               <option value="Karnataka">Karnataka</option>
               <option value="Maharashtra">Maharashtra</option>
               <option value="Delhi NCR">Delhi NCR</option>
               <option value="Telangana">Telangana</option>
               <option value="Kerala">Kerala</option>
-              <option value="West Bengal">West Bengal</option>
-              <option value="Gujarat">Gujarat</option>
               <option value="Andhra Pradesh">Andhra Pradesh</option>
             </select>
+            <button onclick="clearSelection()" class="px-2.5 py-2 rounded-xl border border-rose-200 text-rose-600 text-xs font-semibold hover:bg-rose-50 shrink-0">Clear Selection</button>
           </div>
         </div>
-
-        <!-- Resolved Location Status Pill -->
-        <div id="locationStatus" class="mt-3 pt-3 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2 text-xs">
-          <div class="flex items-center gap-2 text-slate-600">
-            <span class="font-semibold text-emerald-700">📍 Active Location:</span>
-            <span id="resolvedLocationText">Pan-India (Enter a 6-digit PIN like 625001 or city name to localize)</span>
-          </div>
+        <div class="mt-2 pt-2 border-t border-slate-100 flex items-center justify-between gap-2 text-[11px] text-slate-500">
+          <div><span class="font-semibold text-emerald-700">Location:</span> <span id="resolvedLocationText">Pan-India (6-digit PIN, City, or GPS)</span></div>
           <button onclick="clearLocation()" class="text-slate-400 hover:text-slate-700 underline">Reset location</button>
         </div>
       </div>
 
-      <!-- All 14 Hubs Selector (Wrapped Grid — No Horizontal Clipping) -->
-      <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm mb-5">
-        <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
-          <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500">All 14 Hubs (Tap to Filter)</span>
-          <div class="flex items-center gap-3">
-            <button onclick="clearSelection()" class="text-xs font-semibold px-2.5 py-1 rounded-lg border border-slate-200 text-slate-700 hover:bg-slate-100 transition">Clear Selection</button>
-            <button onclick="selectHub('All Hubs')" class="text-xs font-semibold text-emerald-700 hover:underline">Show All Hubs</button>
+      <!-- Left Sidebar (Hubs -> Categories -> Sub-Categories) + Right Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+        <aside class="lg:col-span-3 bg-white rounded-2xl border border-slate-200 p-3.5 shadow-sm lg:sticky lg:top-20">
+          <div class="flex items-center justify-between mb-2.5">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500">15 Hubs</span>
+            <button onclick="clearSelection()" class="text-[11px] font-semibold text-rose-600 hover:underline">Clear</button>
           </div>
-        </div>
-        <div class="flex flex-wrap gap-2" id="hubTabs"></div>
+          <div id="hubTabs" class="space-y-1 max-h-[60vh] overflow-y-auto pr-1"></div>
 
-        <div class="mt-4 pt-3 border-t border-slate-100">
-          <div class="flex items-center justify-between gap-2 mb-2">
-            <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Categories in Selected Hub</span>
-            <div class="flex items-center gap-2">
-              <button id="clearCategoryBtn" onclick="selectCategory('All')" class="hidden text-[11px] font-semibold text-rose-600 hover:underline">Clear Category</button>
-              <span id="categorySummaryCount" class="text-[11px] text-slate-400"></span>
+          <!-- Revealed only after user selects a Hub -->
+          <div id="categoryPanel" class="hidden mt-3 pt-3 border-t border-slate-100 space-y-3">
+            <div>
+              <div class="flex items-center justify-between mb-1.5">
+                <span class="text-[10px] font-bold uppercase tracking-wider text-emerald-700" id="selectedHubLabel">Categories</span>
+                <button id="clearCategoryBtn" onclick="selectCategory('All')" class="hidden text-[10px] font-semibold text-rose-600 hover:underline">Clear</button>
+              </div>
+              <div class="flex flex-wrap gap-1" id="categoryChips"></div>
+            </div>
+            <div id="subCategoryWrap" class="hidden">
+              <div class="flex items-center justify-between mb-1.5">
+                <span class="text-[10px] font-bold uppercase tracking-wider text-slate-500">Sub-Categories</span>
+                <button onclick="selectSubCategory('All')" class="text-[10px] font-semibold text-slate-500 hover:underline">All</button>
+              </div>
+              <div class="flex flex-wrap gap-1" id="subCategoryChips"></div>
             </div>
           </div>
-          <div class="flex flex-wrap gap-1.5" id="categoryChips"></div>
+        </aside>
+
+        <div class="lg:col-span-9">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <h2 class="text-base font-bold text-slate-800" id="resultsHeading">Popular Picks Across India</h2>
+            <span class="text-xs text-slate-500" id="resultsCount">0 options</span>
+          </div>
+          <div id="cardsGrid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4"></div>
         </div>
       </div>
-
-      <!-- Results Summary -->
-      <div class="flex items-center justify-between mb-4">
-        <h2 class="text-base font-bold text-slate-800" id="resultsHeading">Showing Verified & Indicative Options</h2>
-        <span class="text-xs text-slate-500" id="resultsCount">0 options</span>
-      </div>
-
-      <!-- Cards Grid -->
-      <div id="cardsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
     </section>
 
     <!-- COMPARE VIEW -->
@@ -162,8 +142,8 @@
       <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
         <div class="flex items-center justify-between mb-4">
           <div>
-            <h2 class="text-lg font-bold text-slate-900">Side-by-Side Comparison</h2>
-            <p class="text-xs text-slate-500">Select up to 3 cards from Discover to compare rates, tenures, coverage, and jump straight to each official portal.</p>
+            <h2 class="text-lg font-bold text-slate-900">Side-by-Side Product &amp; Seller Comparison</h2>
+            <p class="text-xs text-slate-500">Compare up to 3 products, plans, or services side-by-side.</p>
           </div>
           <button onclick="clearCompare()" class="text-xs font-semibold text-rose-600 hover:underline">Clear All</button>
         </div>
@@ -171,15 +151,15 @@
       </div>
     </section>
 
-    <!-- SUBMIT / SUGGEST OPTION VIEW -->
+    <!-- SUBMIT VIEW -->
     <section id="view-submit" class="hidden">
       <div class="max-w-xl mx-auto bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
-        <h2 class="text-lg font-bold text-slate-900 mb-1">Suggest a Public Plan, Scheme, Auction, Hotel, Temple, Service or Helpline</h2>
-        <p class="text-xs text-slate-500 mb-4">Help keep TickRight updated across any hub or category. Do not enter personal phone numbers, Aadhaar, or account passwords.</p>
+        <h2 class="text-lg font-bold text-slate-900 mb-1">Suggest a Product, Plan, Scheme, or Portal</h2>
+        <p class="text-xs text-slate-500 mb-4">Do not enter personal phone numbers, Aadhaar, or passwords.</p>
         <form onsubmit="handleUserSubmit(event)" class="space-y-3">
           <div>
-            <label class="block text-xs font-semibold text-slate-700 mb-1">Title / Plan / Portal / Property Name *</label>
-            <input id="subTitle" required type="text" placeholder="e.g., TN RERA Project Check or Local AC Repair Service" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm" />
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Title *</label>
+            <input id="subTitle" required type="text" placeholder="e.g., Redmi Note 14 Pro 5G" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm" />
           </div>
           <div class="grid grid-cols-2 gap-3">
             <div>
@@ -188,66 +168,60 @@
             </div>
             <div>
               <label class="block text-xs font-semibold text-slate-700 mb-1">Category</label>
-              <input id="subCategory" type="text" placeholder="e.g., Home Services & Repairs" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm" />
+              <input id="subCategory" type="text" placeholder="e.g., Mobile Phones & 5G" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm" />
             </div>
           </div>
           <div class="grid grid-cols-2 gap-3">
             <div>
-              <label class="block text-xs font-semibold text-slate-700 mb-1">Indicative Fee / Tariff / Benefit *</label>
-              <input id="subPrice" required type="text" placeholder="e.g., ₹299 Visit Fee or Free Govt Service" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm" />
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Indicative Price / Fee *</label>
+              <input id="subPrice" required type="text" placeholder="e.g., ₹18,999 (Amazon)" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm" />
             </div>
             <div>
-              <label class="block text-xs font-semibold text-slate-700 mb-1">Tenure / Agreement / Validity</label>
-              <input id="subTenure" type="text" placeholder="e.g., Same-Day Slot / Annual" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm" />
-            </div>
-          </div>
-          <div class="grid grid-cols-2 gap-3">
-            <div>
-              <label class="block text-xs font-semibold text-slate-700 mb-1">Eligibility / Key Spec</label>
-              <input id="subNetwork" type="text" placeholder="e.g., Verified Technicians" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm" />
-            </div>
-            <div>
-              <label class="block text-xs font-semibold text-slate-700 mb-1">State / City / Pincode</label>
-              <input id="subRegion" type="text" placeholder="e.g., Tamil Nadu or 600001" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm" />
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Region</label>
+              <input id="subRegion" type="text" value="All India" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm" />
             </div>
           </div>
           <div>
-            <label class="block text-xs font-semibold text-slate-700 mb-1">Official Website URL</label>
-            <input id="subUrl" type="url" placeholder="https://..." class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm" />
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Official / Affiliate URL</label>
+            <input id="subUrl" type="url" placeholder="https://www.amazon.in/..." class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm" />
           </div>
           <div>
-            <label class="block text-xs font-semibold text-slate-700 mb-1">Key Highlights & Comparison Notes</label>
-            <textarea id="subSummary" rows="3" placeholder="Include key benefits, steps to verify, or trade-offs..." class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm"></textarea>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Summary</label>
+            <textarea id="subSummary" rows="2" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm"></textarea>
           </div>
-          <button type="submit" class="w-full py-2.5 bg-emerald-600 text-white font-semibold rounded-xl text-sm hover:bg-emerald-700 transition">Submit for Review</button>
+          <button type="submit" class="w-full py-2.5 bg-emerald-600 text-white font-semibold rounded-xl text-sm hover:bg-emerald-700">Add to Local Catalog</button>
         </form>
       </div>
     </section>
 
-    <!-- ADMIN CONSOLE VIEW -->
-    <section id="view-admin" class="hidden space-y-6">
-      <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
-        <div class="flex flex-wrap items-center justify-between gap-4 mb-4">
-          <div>
-            <span class="inline-block text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 mb-1">Go-Live Control Panel</span>
-            <h2 class="text-lg font-bold text-slate-900">Database & Catalog Sync (Supabase)</h2>
-            <p class="text-xs text-slate-500">Note: Affiliate dashboards (Amazon Associates, Cuelinks) are account portals — they do not appear as cards unless you attach approved links to eligible retail/travel/service cards.</p>
-          </div>
-          <div class="flex flex-wrap gap-2">
-            <button onclick="forceResetCatalog()" class="px-3.5 py-2.5 bg-indigo-600 text-white font-semibold rounded-xl text-xs hover:bg-indigo-700 shadow-sm transition">Reset Local Pack</button>
-            <button onclick="pushCardsToSupabase()" class="px-4 py-2.5 bg-emerald-600 text-white font-semibold rounded-xl text-xs hover:bg-emerald-700 shadow-sm transition">1. Push Cards to Supabase</button>
-            <button onclick="syncWithSupabaseNow()" class="px-4 py-2.5 bg-slate-900 text-white font-semibold rounded-xl text-xs hover:bg-slate-800 shadow-sm transition">2. Test & Sync Now</button>
-          </div>
+    <!-- ADMIN VIEW -->
+    <section id="view-admin" class="hidden">
+      <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-5">
+        <div>
+          <h2 class="text-lg font-bold text-slate-900">Admin &amp; Affiliate Link Controls</h2>
+          <p class="text-xs text-slate-500">Reset local catalog, update affiliate URLs, or push cards to Supabase.</p>
         </div>
-        <div id="adminSyncLog" class="bg-slate-50 border border-slate-200 rounded-xl p-3 text-xs text-slate-700 font-mono">
-          Status: Ready.
+        <div class="flex flex-wrap gap-2">
+          <button onclick="forceResetCatalog()" class="px-4 py-2 rounded-xl bg-slate-900 text-white text-xs font-semibold hover:bg-slate-800">Reset Local Pack</button>
+          <button onclick="pushCardsToSupabase()" class="px-4 py-2 rounded-xl bg-emerald-600 text-white text-xs font-semibold hover:bg-emerald-700">1. Push Cards to Supabase</button>
+          <button onclick="syncWithSupabaseNow()" class="px-4 py-2 rounded-xl bg-blue-600 text-white text-xs font-semibold hover:bg-blue-700">2. Test &amp; Sync Now</button>
         </div>
+        <div class="border-t border-slate-100 pt-4 space-y-2 max-w-2xl">
+          <div class="text-xs font-bold text-slate-800">Quick Affiliate Link Updater</div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-2">
+            <select id="affCardSelect" class="px-3 py-2 rounded-xl border border-slate-300 text-xs bg-white"></select>
+            <input id="affPriceInput" type="text" placeholder="Updated price (optional)" class="px-3 py-2 rounded-xl border border-slate-300 text-xs" />
+            <input id="affUrlInput" type="url" placeholder="Paste Amazon/Cuelinks URL" class="px-3 py-2 rounded-xl border border-slate-300 text-xs" />
+          </div>
+          <button onclick="applyAffiliateLink()" class="px-4 py-2 rounded-xl bg-amber-600 text-white text-xs font-semibold hover:bg-amber-700">Save Affiliate Update</button>
+        </div>
+        <div id="adminSyncLog" class="text-xs font-mono bg-slate-950 text-emerald-300 p-3 rounded-xl">Ready.</div>
       </div>
     </section>
   </main>
 
-  <!-- Supabase Connection Modal -->
-  <div id="supabaseModal" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-center justify-center p-4">
+  <!-- Supabase Modal -->
+  <div id="supabaseModal" class="hidden fixed inset-0 z-50 bg-slate-900/50 flex items-center justify-center p-4">
     <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-xl border border-slate-200">
       <div class="flex items-center justify-between mb-3">
         <h3 class="text-base font-bold text-slate-900">Connect Supabase Database</h3>
@@ -264,26 +238,8 @@
         </div>
         <div class="flex gap-2 pt-2">
           <button onclick="saveSupabaseConfig()" class="flex-1 py-2 bg-emerald-600 text-white font-semibold rounded-xl text-xs hover:bg-emerald-700">Save Connection</button>
-          <button onclick="syncWithSupabaseNow()" class="flex-1 py-2 bg-slate-900 text-white font-semibold rounded-xl text-xs hover:bg-slate-800">Test & Sync Now</button>
+          <button onclick="syncWithSupabaseNow()" class="flex-1 py-2 bg-slate-900 text-white font-semibold rounded-xl text-xs hover:bg-slate-800">Test &amp; Sync Now</button>
         </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- In-Page Quick Comparison Modal -->
-  <div id="quickCompareModal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
-    <div class="bg-white rounded-t-2xl sm:rounded-2xl max-w-5xl w-full max-h-[88vh] flex flex-col shadow-2xl border border-slate-200 overflow-hidden">
-      <div class="px-5 py-4 border-b border-slate-200 flex items-start justify-between gap-3 bg-slate-50">
-        <div>
-          <span id="qcBadge" class="inline-block text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 mb-1">In-Page Comparison</span>
-          <h3 id="qcTitle" class="text-base sm:text-lg font-extrabold text-slate-900 leading-snug">Compare Options</h3>
-          <p id="qcSubtitle" class="text-xs text-slate-500 mt-0.5"></p>
-        </div>
-        <button onclick="closeQuickCompare()" class="text-slate-400 hover:text-slate-800 text-2xl font-bold leading-none px-1">&times;</button>
-      </div>
-      <div id="qcBody" class="p-4 sm:p-5 overflow-y-auto space-y-4"></div>
-      <div class="px-5 py-3 border-t border-slate-200 bg-slate-50 flex justify-end gap-2">
-        <button onclick="closeQuickCompare()" class="px-3.5 py-1.5 rounded-lg text-xs font-semibold border border-slate-300 bg-white text-slate-700 hover:bg-slate-100">Close</button>
       </div>
     </div>
   </div>
@@ -291,6 +247,7 @@
   <script>
     const HUBS = [
       "All Hubs",
+      "Shopping & Electronics",
       "Telecom & Internet",
       "Insurance & Protection",
       "Govt Schemes & Citizen Services",
@@ -308,30 +265,158 @@
     ];
 
     const STARTER_CARDS = [
-      { id: "c1", title: "BSNL Bharat Fibre Basic Plus", hub: "Telecom & Internet", category: "Fiber Broadband", provider: "BSNL", price: "₹499 / month + GST", tenure: "Monthly / 6M / 12M", network_or_spec: "Up to 60 Mbps till 3300 GB", region: "All India", pincodes: ["625001","600001","641001"], summary: "Compare monthly vs 6M/12M fiber plans.", official_url: "https://portal.bsnl.in", verified: true },
-      { id: "c2", title: "JioFiber 30 Mbps Plans", hub: "Telecom & Internet", category: "Fiber Broadband", provider: "Reliance Jio", price: "₹399 / month + GST", tenure: "Monthly / 6M / 12M", network_or_spec: "30 Mbps symmetric unlimited", region: "All India", pincodes: ["625001","600001"], summary: "Check local FTTH feasibility & OTT options.", official_url: "https://www.jio.com/fiber", verified: true },
-      { id: "c3", title: "Ayushman Bharat PM-JAY Health Cover", hub: "Insurance & Protection", category: "Health Insurance", provider: "NHA (Govt)", price: "Free (Eligible Families)", tenure: "Annual", network_or_spec: "Empanelled hospitals", region: "All India", pincodes: ["625001","600001"], summary: "Official govt health coverage lookup.", official_url: "https://beneficiary.nha.gov.in", verified: true },
-      { id: "c4", title: "Retail Family Floater Health Insurance", hub: "Insurance & Protection", category: "Family Health Cover", provider: "Star / HDFC ERGO / PSU", price: "₹9,500 – ₹18,500 / yr", tenure: "Annual / Multi-Year", network_or_spec: "Cashless hospital network", region: "All India", pincodes: ["625001","600001"], summary: "Compare room rent limits & waiting periods.", official_url: "https://www.irdai.gov.in", verified: true },
-      { id: "c5", title: "CMCHIS Tamil Nadu Health Scheme", hub: "Govt Schemes & Citizen Services", category: "State Health Scheme", provider: "Govt of Tamil Nadu", price: "Free (Eligible)", tenure: "Annual", network_or_spec: "Empanelled TN hospitals", region: "Tamil Nadu", pincodes: ["625001","600001","641001"], summary: "Official state health scheme — no affiliate links.", official_url: "https://www.cmchistn.com", verified: true },
-      { id: "c6", title: "IBAPI Bank e-Auctions", hub: "Banking & Loans", category: "Bank Vehicle & Asset Auctions", provider: "IBA / PSU Banks", price: "Reserve Price + 10% EMD", tenure: "Scheduled Auction", network_or_spec: "Inspect RC & encumbrances", region: "All India", pincodes: ["625001","600001"], summary: "Verify bank auction notices directly.", official_url: "https://ibapi.in", verified: true },
-      { id: "c7", title: "PM Surya Ghar Rooftop Solar", hub: "Utilities & Solar", category: "Rooftop Solar Subsidy", provider: "MNRE", price: "Up to ₹78,000 Subsidy", tenure: "25-Yr Panel Life", network_or_spec: "Net-metering required", region: "All India", pincodes: ["625001","600001"], summary: "Compare 1kW, 2kW & 3kW solar subsidy tiers.", official_url: "https://pmsuryaghar.gov.in", verified: true },
-      { id: "c8", title: "BEE 5-Star AC & Fan Savings Guide", hub: "Utilities & Solar", category: "Energy-Efficient Appliances", provider: "BEE / Amazon.in", price: "Lower Monthly Bill", tenure: "Multi-Year Running Cost", network_or_spec: "Eligible for Amazon Associates links", region: "All India", pincodes: ["625001","600001"], summary: "Eligible retail comparison card for approved Amazon/Cuelinks links.", official_url: "https://www.beeindia.gov.in", verified: true },
-      { id: "c9", title: "Janaushadhi Generic Medicines", hub: "Healthcare & Diagnostics", category: "Generic Medicines", provider: "PMBI", price: "50%–80% Below MRP", tenure: "Per Prescription", network_or_spec: "14,000+ Kendras", region: "All India", pincodes: ["625001","600001"], summary: "Compare generic medicine availability.", official_url: "https://janaushadhi.gov.in", verified: true },
-      { id: "c10", title: "Skill India Digital & PMKVY", hub: "Education & Skill", category: "Skill Training & Certification", provider: "MSDE", price: "Free Govt Training", tenure: "1–6 Months", network_or_spec: "NSQF courses", region: "All India", pincodes: ["625001","600001"], summary: "Official skill & certification portal.", official_url: "https://www.skillindiadigital.gov.in", verified: true },
-      { id: "c11", title: "PM E-DRIVE EV Two-Wheeler Incentive", hub: "Transport & EV", category: "EV Subsidy", provider: "Heavy Industries", price: "Demand Incentive", tenure: "Scheme Window", network_or_spec: "Approved e-2W models", region: "All India", pincodes: ["625001","600001"], summary: "Verify eligible EV models & incentives.", official_url: "https://pmedrive.heavyindustries.gov.in", verified: true },
-      { id: "c12", title: "Amul Preferred Outlet Franchise", hub: "Business & Franchise", category: "Food & Dairy Franchise", provider: "GCMMF", price: "₹2L–₹6L Indicative", tenure: "Zero Royalty", network_or_spec: "100–300 sq.ft shop", region: "All India", pincodes: ["625001","600001"], summary: "Apply only on Amul official portal.", official_url: "https://amul.com/m/amul-parlour", verified: true },
-      { id: "c13", title: "TNRERA Project Verification", hub: "Real Estate & Property", category: "RERA Project Verification", provider: "TNRERA", price: "Free Verification", tenure: "Before Booking", network_or_spec: "Sanctioned layout check", region: "Tamil Nadu", pincodes: ["625001","600001"], summary: "Verify builder registration before advance.", official_url: "https://rera.tn.gov.in", verified: true },
-      { id: "c14", title: "National Career Service (NCS)", hub: "Jobs & Exams", category: "Job Portals", provider: "MoLE", price: "Free Registration", tenure: "Ongoing", network_or_spec: "Verified jobs & fairs", region: "All India", pincodes: ["625001","600001"], summary: "Official job & career portal.", official_url: "https://www.ncs.gov.in", verified: true },
-      { id: "c15", title: "Cyber Crime Helpline 1930", hub: "Consumer Rights & Cyber Safety", category: "Cyber Crime Reporting", provider: "MHA (I4C)", price: "Free 24x7", tenure: "Immediate Freeze", network_or_spec: "UPI & bank fraud", region: "All India", pincodes: ["625001","600001"], summary: "Report fraud immediately.", official_url: "https://cybercrime.gov.in", verified: true },
-      { id: "c16", title: "TTD Tirupati Darshan Booking", hub: "Travel, Hotels & Dining", category: "Temple Darshan & Worship", provider: "TTD Trust", price: "₹0 / ₹300 Official", tenure: "Monthly Quota", network_or_spec: "ID proof required", region: "Andhra Pradesh", pincodes: ["517504"], summary: "Official darshan portal — no affiliate links.", official_url: "https://ttdevasthanams.ap.gov.in", verified: true },
-      { id: "c17", title: "Grocery & Quick Commerce Compare", hub: "Home, Grocery & Events", category: "Grocery & Essentials Delivery", provider: "BigBasket / Blinkit / JioMart", price: "MRP Discounts", tenure: "10-Min / Scheduled", network_or_spec: "Eligible for Cuelinks/Amazon links", region: "All India", pincodes: ["625001","600001"], summary: "Compare instant vs scheduled grocery baskets.", official_url: "https://www.bigbasket.com", verified: true }
+      {
+        id: "mob1",
+        title: "Samsung Galaxy M35 5G (6GB / 128GB)",
+        hub: "Shopping & Electronics",
+        category: "Mobile Phones & 5G",
+        subcategory: "Mid-Range 5G",
+        provider: "Samsung",
+        price: "₹16,999 (Amazon) • ₹17,499 (Flipkart) • ₹17,999 (Official)",
+        tenure: "1-Yr Warranty • 6000mAh",
+        network_or_spec: "120Hz sAMOLED • 50MP OIS",
+        region: "All India",
+        pincodes: ["625001", "600001", "641001", "624001"],
+        affiliate_network: "Amazon Associates",
+        cta_label: "Order on Amazon ↗",
+        summary: "Compare Amazon, Flipkart, Croma & Samsung official pricing before ordering.",
+        official_url: "https://www.amazon.in/s?k=Samsung+Galaxy+M35+5G&tag=tickrightin-21",
+        sellers: [
+          { seller: "Amazon.in", price: "₹16,999", badge: "Lowest", url: "https://www.amazon.in/s?k=Samsung+Galaxy+M35+5G&tag=tickrightin-21" },
+          { seller: "Flipkart (Cuelinks)", price: "₹17,499", badge: "Exchange", url: "https://www.flipkart.com/search?q=Samsung%20Galaxy%20M35%205G" },
+          { seller: "Croma (Cuelinks)", price: "₹17,699", badge: "Pickup", url: "https://www.croma.com/searchB?q=Samsung%20Galaxy%20M35%205G" },
+          { seller: "Samsung India", price: "₹17,999", badge: "Official", url: "https://www.samsung.com/in/" }
+        ],
+        verified: true
+      },
+      {
+        id: "mob2",
+        title: "OnePlus Nord CE4 Lite 5G (8GB / 128GB)",
+        hub: "Shopping & Electronics",
+        category: "Mobile Phones & 5G",
+        subcategory: "Mid-Range 5G",
+        provider: "OnePlus",
+        price: "₹17,999 (Amazon) • ₹18,499 (Flipkart)",
+        tenure: "1-Yr Warranty • 80W Charger",
+        network_or_spec: "120Hz AMOLED • 5500mAh",
+        region: "All India",
+        pincodes: ["625001", "600001", "624001"],
+        affiliate_network: "Amazon Associates",
+        cta_label: "Order on Amazon ↗",
+        summary: "Includes 80W charger in box; compare seller bank offers.",
+        official_url: "https://www.amazon.in/s?k=OnePlus+Nord+CE4+Lite+5G&tag=tickrightin-21",
+        sellers: [
+          { seller: "Amazon.in", price: "₹17,999", badge: "Lowest", url: "https://www.amazon.in/s?k=OnePlus+Nord+CE4+Lite+5G&tag=tickrightin-21" },
+          { seller: "Flipkart (Cuelinks)", price: "₹18,499", badge: "Bank Offer", url: "https://www.flipkart.com/search?q=OnePlus%20Nord%20CE4%20Lite%205G" }
+        ],
+        verified: true
+      },
+      {
+        id: "clo1",
+        title: "Handloom & Art Silk Sarees",
+        hub: "Shopping & Electronics",
+        category: "Clothing, Sarees & Footwear",
+        subcategory: "Festive & Silk Sarees",
+        provider: "Meesho / Amazon / Flipkart / Myntra / Ajio",
+        price: "₹549 (Meesho) • ₹799 (Amazon) • ₹899 (Flipkart) • ₹949 (Myntra)",
+        tenure: "Easy Return / Exchange",
+        network_or_spec: "Zari Woven • Unstitched Blouse",
+        region: "All India",
+        pincodes: ["625001", "600001", "624001"],
+        affiliate_network: "Amazon Associates",
+        cta_label: "Compare on Amazon ↗",
+        summary: "Compare budget ethnic picks on Meesho vs brand/return policies on Amazon, Flipkart, Myntra & Ajio.",
+        official_url: "https://www.amazon.in/s?k=kanchipuram+silk+cotton+sarees&tag=tickrightin-21",
+        sellers: [
+          { seller: "Meesho", price: "From ₹549", badge: "Budget", url: "https://www.meesho.com/search?q=silk%20saree" },
+          { seller: "Amazon.in", price: "From ₹799", badge: "Fast", url: "https://www.amazon.in/s?k=kanchipuram+silk+cotton+sarees&tag=tickrightin-21" },
+          { seller: "Flipkart", price: "From ₹899", badge: "Coins", url: "https://www.flipkart.com/search?q=silk%20saree" },
+          { seller: "Myntra", price: "From ₹949", badge: "Curated", url: "https://www.myntra.com/sarees" },
+          { seller: "Ajio", price: "From ₹879", badge: "Coupons", url: "https://www.ajio.com/s/sarees" }
+        ],
+        verified: true
+      },
+      {
+        id: "tv1",
+        title: "Sony Bravia 55\" 4K Smart Google TV",
+        hub: "Shopping & Electronics",
+        category: "Smart TVs & Soundbars",
+        subcategory: "4K Smart TVs",
+        provider: "Sony",
+        price: "₹52,990 (Amazon) • ₹54,990 (Croma)",
+        tenure: "1-Yr Warranty",
+        network_or_spec: "X1 4K • Dolby Audio",
+        region: "All India",
+        pincodes: ["625001", "600001"],
+        affiliate_network: "Amazon Associates",
+        cta_label: "Order on Amazon ↗",
+        summary: "Compare online vs store demo pricing across sellers.",
+        official_url: "https://www.amazon.in/s?k=Sony+Bravia+55+4K+Google+TV&tag=tickrightin-21",
+        sellers: [
+          { seller: "Amazon.in", price: "₹52,990", badge: "Lowest", url: "https://www.amazon.in/s?k=Sony+Bravia+55+4K+Google+TV&tag=tickrightin-21" },
+          { seller: "Croma (Cuelinks)", price: "₹54,990", badge: "In-Store", url: "https://www.croma.com/searchB?q=Sony%20Bravia%2055%204K" }
+        ],
+        verified: true
+      },
+      {
+        id: "wch1",
+        title: "Titan / Casio Analog & G-Shock Watches",
+        hub: "Shopping & Electronics",
+        category: "Watches, Eyewear & Jewellery",
+        subcategory: "Wristwatches",
+        provider: "Titan / Casio",
+        price: "₹2,495 (Amazon) • ₹2,599 (Myntra)",
+        tenure: "2-Yr Warranty",
+        network_or_spec: "Quartz / Solar",
+        region: "All India",
+        pincodes: ["625001", "600001"],
+        affiliate_network: "Amazon Associates",
+        cta_label: "Compare Watches ↗",
+        summary: "Compare everyday & gifting watches across sellers.",
+        official_url: "https://www.amazon.in/s?k=Titan+Casio+watches&tag=tickrightin-21",
+        verified: true
+      },
+      {
+        id: "c5",
+        title: "CMCHIS Tamil Nadu Comprehensive Health Scheme",
+        hub: "Govt Schemes & Citizen Services",
+        category: "State Health Scheme",
+        subcategory: "Official Welfare",
+        provider: "Govt of Tamil Nadu",
+        price: "Free (Eligible Families)",
+        tenure: "Annual",
+        network_or_spec: "Official Portal Only",
+        region: "Tamil Nadu",
+        pincodes: ["625001", "600001", "624001"],
+        summary: "Official govt health coverage — zero affiliate links.",
+        official_url: "https://www.cmchistn.com",
+        verified: true
+      },
+      {
+        id: "c15",
+        title: "National Cyber Crime Helpline 1930",
+        hub: "Consumer Rights & Cyber Safety",
+        category: "Cyber Crime Reporting",
+        subcategory: "Emergency",
+        provider: "MHA (I4C)",
+        price: "Free 24x7",
+        tenure: "Immediate",
+        network_or_spec: "Official Portal Only",
+        region: "All India",
+        pincodes: ["625001", "600001"],
+        summary: "Report fraud immediately on cybercrime.gov.in.",
+        official_url: "https://cybercrime.gov.in",
+        verified: true
+      }
     ];
 
     let state = {
       cards: JSON.parse(localStorage.getItem("tr_cards") || "null") || [...STARTER_CARDS],
       activeHub: "All Hubs",
       activeCategory: "All",
+      activeSubCategory: "All",
       compareIds: [],
+      openSellers: {},
       resolvedLocation: null,
       sbUrl: localStorage.getItem("tr_sb_url") || "https://baaupkdaxoascvjesead.supabase.co",
       sbKey: localStorage.getItem("tr_sb_key") || ""
@@ -341,8 +426,8 @@
       const el = document.getElementById("toast");
       el.textContent = msg;
       el.classList.remove("hidden");
-      clearTimeout(window._toastTimer);
-      window._toastTimer = setTimeout(() => el.classList.add("hidden"), 4500);
+      clearTimeout(window._t);
+      window._t = setTimeout(() => el.classList.add("hidden"), 4000);
     }
 
     function logAdmin(msg) {
@@ -371,43 +456,68 @@
       hubContainer.innerHTML = HUBS.map(hub => {
         const count = hub === "All Hubs" ? state.cards.length : state.cards.filter(c => c.hub === hub).length;
         const active = state.activeHub === hub;
-        return `<button onclick="selectHub('${hub.replace(/'/g, "\\'")}')" class="px-3 py-1.5 rounded-xl text-xs font-semibold border transition ${
-          active ? "bg-slate-900 text-white border-slate-900" : "bg-white text-slate-700 border-slate-200 hover:border-emerald-500"
-        }">${hub} <span class="opacity-70">(${count})</span></button>`;
+        return `<button onclick="selectHub('${hub.replace(/'/g, "\\'")}')" class="w-full flex items-center justify-between px-3 py-2 rounded-xl text-xs font-semibold border transition text-left ${
+          active ? "bg-slate-900 text-white border-slate-900" : "bg-white text-slate-700 border-transparent hover:bg-slate-100"
+        }"><span class="truncate">${hub}</span><span class="ml-2 opacity-70 shrink-0">${count}</span></button>`;
       }).join("");
 
-      const filteredByHub = state.activeHub === "All Hubs"
-        ? state.cards
-        : state.cards.filter(c => c.hub === state.activeHub);
+      const catPanel = document.getElementById("categoryPanel");
+      if (state.activeHub === "All Hubs") {
+        catPanel.classList.add("hidden");
+        state.activeCategory = "All";
+        state.activeSubCategory = "All";
+        return;
+      }
 
-      const categories = ["All", ...new Set(filteredByHub.map(c => c.category).filter(Boolean))];
-      if (!categories.includes(state.activeCategory)) state.activeCategory = "All";
+      catPanel.classList.remove("hidden");
+      document.getElementById("selectedHubLabel").textContent = state.activeHub;
 
-      const dd = document.getElementById("categoryDropdown");
-      dd.innerHTML = categories.map(cat => `<option value="${cat}" ${state.activeCategory === cat ? "selected" : ""}>${cat === "All" ? "All Categories" : cat}</option>`).join("");
+      const byHub = state.cards.filter(c => c.hub === state.activeHub);
+      const cats = ["All", ...new Set(byHub.map(c => c.category).filter(Boolean))];
+      if (!cats.includes(state.activeCategory)) state.activeCategory = "All";
 
-      const catContainer = document.getElementById("categoryChips");
-      catContainer.innerHTML = categories.map(cat => `
-        <button onclick="selectCategory('${cat.replace(/'/g, "\\'")}')" class="px-2.5 py-1 rounded-lg text-xs font-medium transition ${
+      document.getElementById("categoryChips").innerHTML = cats.map(cat => `
+        <button onclick="selectCategory('${cat.replace(/'/g, "\\'")}')" class="px-2.5 py-1 rounded-lg text-[11px] font-medium transition ${
           state.activeCategory === cat ? "bg-emerald-600 text-white" : "bg-emerald-50 text-emerald-900 hover:bg-emerald-100"
         }">${cat}</button>
       `).join("");
 
-      const clearCatBtn = document.getElementById("clearCategoryBtn");
-      if (clearCatBtn) clearCatBtn.classList.toggle("hidden", state.activeCategory === "All");
+      document.getElementById("clearCategoryBtn").classList.toggle("hidden", state.activeCategory === "All");
 
-      document.getElementById("categorySummaryCount").textContent = `${Math.max(0, categories.length - 1)} categories`;
+      const subWrap = document.getElementById("subCategoryWrap");
+      const subPool = state.activeCategory === "All" ? byHub : byHub.filter(c => c.category === state.activeCategory);
+      const subs = [...new Set(subPool.map(c => c.subcategory).filter(Boolean))];
+      if (subs.length) {
+        subWrap.classList.remove("hidden");
+        if (state.activeSubCategory !== "All" && !subs.includes(state.activeSubCategory)) state.activeSubCategory = "All";
+        document.getElementById("subCategoryChips").innerHTML = ["All", ...subs].map(sub => `
+          <button onclick="selectSubCategory('${sub.replace(/'/g, "\\'")}')" class="px-2 py-0.5 rounded-md text-[10px] font-medium transition ${
+            state.activeSubCategory === sub ? "bg-slate-800 text-white" : "bg-slate-100 text-slate-700 hover:bg-slate-200"
+          }">${sub}</button>
+        `).join("");
+      } else {
+        subWrap.classList.add("hidden");
+        state.activeSubCategory = "All";
+      }
     }
 
     function selectHub(hub) {
       state.activeHub = hub;
       state.activeCategory = "All";
+      state.activeSubCategory = "All";
       renderHubsAndCategories();
       renderCards();
     }
 
     function selectCategory(cat) {
       state.activeCategory = cat;
+      state.activeSubCategory = "All";
+      renderHubsAndCategories();
+      renderCards();
+    }
+
+    function selectSubCategory(sub) {
+      state.activeSubCategory = sub;
       renderHubsAndCategories();
       renderCards();
     }
@@ -415,14 +525,44 @@
     function clearSelection() {
       state.activeHub = "All Hubs";
       state.activeCategory = "All";
+      state.activeSubCategory = "All";
       document.getElementById("searchInput").value = "";
       document.getElementById("locationInput").value = "";
       document.getElementById("regionSelect").value = "ALL";
       state.resolvedLocation = null;
-      document.getElementById("resolvedLocationText").textContent = "Pan-India (Enter a 6-digit PIN like 625001 or city name to localize)";
+      document.getElementById("resolvedLocationText").textContent = "Pan-India (6-digit PIN, City, or GPS)";
       renderHubsAndCategories();
       renderCards();
-      showToast("Selection cleared — showing all hubs & categories.");
+      showToast("Selection cleared.");
+    }
+
+    function detectGpsLocation() {
+      if (!navigator.geolocation) {
+        showToast("GPS not supported — enter a 6-digit PIN.");
+        return;
+      }
+      document.getElementById("resolvedLocationText").textContent = "Detecting GPS...";
+      navigator.geolocation.getCurrentPosition(
+        async (pos) => {
+          try {
+            const res = await fetch(`https://nominatim.openstreetmap.org/reverse?format=json&lat=${pos.coords.latitude}&lon=${pos.coords.longitude}`);
+            const data = await res.json();
+            const pin = (data.address?.postcode || "").replace(/\D/g, "").slice(0, 6);
+            const city = data.address?.city || data.address?.town || data.address?.county || "Nearby";
+            if (/^\d{6}$/.test(pin)) {
+              document.getElementById("locationInput").value = pin;
+              resolveIndianPincode(pin);
+            } else {
+              state.resolvedLocation = { query: city, district: city, state: data.address?.state || "", pincode: "" };
+              document.getElementById("resolvedLocationText").textContent = `${city} (GPS)`;
+              renderCards();
+            }
+          } catch (e) {
+            document.getElementById("resolvedLocationText").textContent = "GPS active";
+          }
+        },
+        () => showToast("GPS permission denied — enter a 6-digit PIN.")
+      );
     }
 
     function handleLocationInput(val) {
@@ -430,7 +570,7 @@
       if (/^\d{6}$/.test(clean)) resolveIndianPincode(clean);
       else if (clean.length >= 3) {
         state.resolvedLocation = { query: clean, district: clean, state: "", pincode: "" };
-        document.getElementById("resolvedLocationText").textContent = `Filtering by city/town keyword: "${clean}"`;
+        document.getElementById("resolvedLocationText").textContent = `City/town: "${clean}"`;
         renderCards();
       } else if (!clean) clearLocation();
     }
@@ -439,25 +579,25 @@
       const val = document.getElementById("locationInput").value.trim();
       if (/^\d{6}$/.test(val)) resolveIndianPincode(val);
       else if (val) handleLocationInput(val);
-      else showToast("Enter a 6-digit Indian pincode (e.g., 625001) or city name.");
+      else showToast("Enter a 6-digit PIN or city.");
     }
 
     async function resolveIndianPincode(pin) {
-      const statusEl = document.getElementById("resolvedLocationText");
-      statusEl.textContent = `Looking up Indian Pincode ${pin}...`;
+      const el = document.getElementById("resolvedLocationText");
+      el.textContent = `Looking up ${pin}...`;
       try {
         const res = await fetch(`https://api.postalpincode.in/pincode/${pin}`);
         const data = await res.json();
         if (Array.isArray(data) && data[0]?.Status === "Success" && data[0]?.PostOffice?.length) {
           const po = data[0].PostOffice[0];
-          state.resolvedLocation = { pincode: pin, postOffice: po.Name, district: po.District, state: po.State };
-          statusEl.textContent = `${po.Name}, ${po.District}, ${po.State} (${pin}) — Showing local + Pan-India matches`;
+          state.resolvedLocation = { pincode: pin, district: po.District, state: po.State };
+          el.textContent = `${po.Name}, ${po.District}, ${po.State} (${pin})`;
           renderCards();
           return;
         }
       } catch (e) {}
-      state.resolvedLocation = { pincode: pin, postOffice: "PIN " + pin, district: "", state: "" };
-      statusEl.textContent = `Pincode ${pin} active`;
+      state.resolvedLocation = { pincode: pin, district: "", state: "" };
+      el.textContent = `PIN ${pin}`;
       renderCards();
     }
 
@@ -465,75 +605,95 @@
       document.getElementById("locationInput").value = "";
       document.getElementById("regionSelect").value = "ALL";
       state.resolvedLocation = null;
-      document.getElementById("resolvedLocationText").textContent = "Pan-India (Enter a 6-digit PIN like 625001 or city name to localize)";
+      document.getElementById("resolvedLocationText").textContent = "Pan-India (6-digit PIN, City, or GPS)";
       renderCards();
     }
 
-    function getWhatsAppShareUrl(card) {
-      const text = `TickRight ✓ All-n-1 — ${card.title}\nRate/Benefit: ${card.price}\nProvider: ${card.provider}\nhttps://tickright.in/`;
-      return `https://wa.me/?text=${encodeURIComponent(text)}`;
+    function toggleSellers(id) {
+      state.openSellers[id] = !state.openSellers[id];
+      renderCards();
     }
 
     function renderCards() {
       const query = document.getElementById("searchInput").value.trim().toLowerCase();
       const region = document.getElementById("regionSelect").value;
       const loc = state.resolvedLocation;
+      const isDefault = state.activeHub === "All Hubs" && state.activeCategory === "All" && state.activeSubCategory === "All" && !query && region === "ALL" && !loc;
 
       let list = state.cards.filter(card => {
         if (state.activeHub !== "All Hubs" && card.hub !== state.activeHub) return false;
         if (state.activeCategory !== "All" && card.category !== state.activeCategory) return false;
+        if (state.activeSubCategory !== "All" && (card.subcategory || "") !== state.activeSubCategory) return false;
         if (region !== "ALL") {
-          const cardReg = (card.region || "All India").toLowerCase();
-          if (cardReg !== "all india" && cardReg !== region.toLowerCase()) return false;
+          const r = (card.region || "All India").toLowerCase();
+          if (r !== "all india" && r !== region.toLowerCase()) return false;
         }
         if (query) {
-          const hay = `${card.title} ${card.provider} ${card.category} ${card.hub} ${card.summary || ""} ${card.region || ""}`.toLowerCase();
+          const hay = `${card.title} ${card.provider} ${card.category} ${card.subcategory || ""} ${card.hub} ${card.summary || ""}`.toLowerCase();
           if (!hay.includes(query)) return false;
         }
         return true;
       });
 
-      if (loc) {
-        list.sort((a, b) => {
-          const aMatch = (loc.pincode && (a.pincodes || []).includes(loc.pincode)) || (loc.state && a.region?.toLowerCase() === loc.state.toLowerCase()) ? 1 : 0;
-          const bMatch = (loc.pincode && (b.pincodes || []).includes(loc.pincode)) || (loc.state && b.region?.toLowerCase() === loc.state.toLowerCase()) ? 1 : 0;
-          return bMatch - aMatch;
-        });
-      }
+      const shown = isDefault ? list.slice(0, 6) : list;
+      document.getElementById("resultsHeading").textContent = isDefault
+        ? "Featured Comparisons (Select a Hub on the Left)"
+        : `${state.activeHub}${state.activeCategory !== "All" ? " • " + state.activeCategory : ""}${state.activeSubCategory !== "All" ? " • " + state.activeSubCategory : ""}`;
+      document.getElementById("resultsCount").textContent = `${shown.length} of ${list.length} options`;
 
-      document.getElementById("resultsCount").textContent = `${list.length} option${list.length === 1 ? "" : "s"}`;
       const grid = document.getElementById("cardsGrid");
-
-      if (!list.length) {
-        grid.innerHTML = `<div class="col-span-full bg-white rounded-2xl border border-slate-200 p-8 text-center text-sm text-slate-500">No matching options found.</div>`;
+      if (!shown.length) {
+        grid.innerHTML = `<div class="col-span-full bg-white rounded-2xl border border-slate-200 p-8 text-center text-sm text-slate-500">No matching cards.</div>`;
         return;
       }
 
-      grid.innerHTML = list.map(card => {
+      grid.innerHTML = shown.map(card => {
         const isCompared = state.compareIds.includes(card.id);
+        const isAffiliate = Boolean(card.affiliate_network);
+        const expanded = Boolean(state.openSellers[card.id]);
+        const sellersHtml = (card.sellers && card.sellers.length) ? `
+          <div class="mb-3">
+            <button onclick="toggleSellers('${card.id}')" class="w-full flex items-center justify-between px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-semibold text-slate-800">
+              <span>Compare ${card.sellers.length} Sellers</span>
+              <span>${expanded ? "▴" : "▾"}</span>
+            </button>
+            ${expanded ? `
+              <div class="mt-2 space-y-1.5 border border-slate-200 rounded-xl p-2 bg-slate-50">
+                ${card.sellers.map(s => `
+                  <div class="flex items-center justify-between gap-2 text-xs bg-white p-2 rounded-lg border border-slate-100">
+                    <div>
+                      <div class="font-semibold text-slate-900">${s.seller}</div>
+                      <div class="text-[11px] text-emerald-700 font-bold">${s.price} <span class="font-normal text-slate-400">• ${s.badge}</span></div>
+                    </div>
+                    <a href="${s.url}" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-md text-[11px] font-semibold bg-slate-900 text-white hover:bg-emerald-700">Order ↗</a>
+                  </div>
+                `).join("")}
+              </div>
+            ` : ""}
+          </div>
+        ` : "";
+
         return `
-          <article class="bg-white rounded-2xl border border-slate-200 p-5 shadow-xs hover:shadow-md transition flex flex-col justify-between">
+          <article class="bg-white rounded-2xl border ${isAffiliate ? "border-amber-200" : "border-slate-200"} p-5 shadow-xs flex flex-col justify-between">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2">
                 <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700">${card.category}</span>
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-blue-50 text-blue-700">${card.region || "All India"}</span>
+                ${isAffiliate
+                  ? `<span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-100 text-amber-900">${card.affiliate_network}</span>`
+                  : `<span class="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-blue-50 text-blue-700">${card.region || "All India"}</span>`}
               </div>
-              <h3 class="font-bold text-base text-slate-900 leading-snug mb-1">${card.title}</h3>
+              <h3 class="font-bold text-base text-slate-900 mb-1">${card.title}</h3>
               <div class="text-xs text-slate-500 mb-3">Provider: <span class="font-medium text-slate-700">${card.provider}</span></div>
-              <div class="bg-emerald-50/70 border border-emerald-100 rounded-xl px-3 py-2 mb-2.5">
-                <div class="text-[10px] uppercase tracking-wider font-semibold text-emerald-700">Indicative Rate / Benefit</div>
-                <div class="text-sm font-extrabold text-emerald-900">${card.price}</div>
+              <div class="bg-emerald-50/70 border border-emerald-100 rounded-xl px-3 py-2 mb-3">
+                <div class="text-[10px] uppercase font-semibold text-emerald-700">Price / Benefit</div>
+                <div class="text-xs font-extrabold text-emerald-900">${card.price}</div>
               </div>
-              <p class="text-xs text-slate-600 leading-relaxed mb-4">${card.summary || ""}</p>
+              <p class="text-xs text-slate-600 mb-3">${card.summary || ""}</p>
+              ${sellersHtml}
             </div>
-            <div class="pt-3 border-t border-slate-100 flex items-center justify-between gap-2 flex-wrap">
-              <div class="flex items-center gap-1.5 flex-wrap">
-                <a href="${card.official_url || "#"}" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-600 text-white hover:bg-emerald-700 transition">Official Portal ↗</a>
-                <button onclick="toggleCompare('${card.id}')" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold border transition ${
-                  isCompared ? "bg-slate-900 text-white border-slate-900" : "bg-white text-slate-700 border-slate-300 hover:bg-slate-50"
-                }">${isCompared ? "✔ Added" : "+ Board"}</button>
-              </div>
-              <a href="${getWhatsAppShareUrl(card)}" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-slate-600 hover:text-emerald-700 transition">Share</a>
+            <div class="pt-3 border-t border-slate-100 flex items-center justify-between gap-2">
+              <a href="${card.official_url || "#"}" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg text-xs font-semibold ${isAffiliate ? "bg-amber-600 hover:bg-amber-700" : "bg-emerald-600 hover:bg-emerald-700"} text-white">${card.cta_label || "Official ↗"}</a>
+              <button onclick="toggleCompare('${card.id}')" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold border ${isCompared ? "bg-slate-900 text-white border-slate-900" : "bg-white text-slate-700 border-slate-300"}">${isCompared ? "✔ Compare" : "+ Compare"}</button>
             </div>
           </article>
         `;
@@ -543,7 +703,7 @@
     function toggleCompare(id) {
       if (state.compareIds.includes(id)) state.compareIds = state.compareIds.filter(x => x !== id);
       else {
-        if (state.compareIds.length >= 3) { showToast("Max 3 options in Compare Board."); return; }
+        if (state.compareIds.length >= 3) { showToast("Max 3 items in Compare."); return; }
         state.compareIds.push(id);
       }
       document.getElementById("compareCount").textContent = state.compareIds.length;
@@ -561,48 +721,62 @@
       const container = document.getElementById("compareContainer");
       const items = state.cards.filter(c => state.compareIds.includes(c.id));
       if (!items.length) {
-        container.innerHTML = `<div class="text-sm text-slate-500 py-8 text-center">No cards selected yet.</div>`;
+        container.innerHTML = `<div class="text-sm text-slate-500 py-8 text-center">Click <strong>+ Compare</strong> on up to 3 cards in Discover.</div>`;
         return;
       }
       container.innerHTML = `<div class="grid grid-cols-1 md:grid-cols-${items.length} gap-4">${items.map(c => `
         <div class="border border-slate-200 rounded-xl p-4 bg-slate-50">
-          <div class="text-xs font-semibold text-emerald-700 mb-1">${c.hub} • ${c.category}</div>
+          <div class="text-xs font-semibold text-emerald-700 mb-1">${c.category}</div>
           <h4 class="font-bold text-base text-slate-900 mb-2">${c.title}</h4>
-          <div class="text-xs space-y-1.5">
-            <div><span class="text-slate-500">Provider:</span> <strong>${c.provider}</strong></div>
-            <div><span class="text-slate-500">Rate:</span> <strong class="text-emerald-800">${c.price}</strong></div>
-            <p class="text-slate-600 pt-2 border-t border-slate-200">${c.summary || ""}</p>
-          </div>
+          <div class="text-xs font-bold text-emerald-800 mb-2">${c.price}</div>
+          <p class="text-xs text-slate-600 mb-3">${c.summary || ""}</p>
+          <a href="${c.official_url}" target="_blank" rel="noopener noreferrer" class="inline-block px-3 py-1.5 rounded-lg bg-slate-900 text-white text-xs font-semibold">Open ↗</a>
         </div>
       `).join("")}</div>`;
     }
 
-    function populateSubmitHubs() {
+    function populateAdminAndSubmit() {
       document.getElementById("subHub").innerHTML = HUBS.filter(h => h !== "All Hubs").map(h => `<option value="${h}">${h}</option>`).join("");
+      document.getElementById("affCardSelect").innerHTML = state.cards.filter(c => !(c.official_url || "").includes(".gov.in")).map(c => `<option value="${c.id}">[${c.category}] ${c.title}</option>`).join("");
+    }
+
+    function applyAffiliateLink() {
+      const id = document.getElementById("affCardSelect").value;
+      const price = document.getElementById("affPriceInput").value.trim();
+      const url = document.getElementById("affUrlInput").value.trim();
+      const card = state.cards.find(c => c.id === id);
+      if (!card || (!price && !url)) { showToast("Enter price or URL."); return; }
+      if (price) card.price = price;
+      if (url) {
+        card.official_url = url;
+        card.affiliate_network = url.includes("amazon.in") ? "Amazon Associates" : "Cuelinks";
+      }
+      localStorage.setItem("tr_cards", JSON.stringify(state.cards));
+      renderCards();
+      logAdmin(`Updated ${card.title}`);
+      showToast("Saved!");
     }
 
     function handleUserSubmit(e) {
       e.preventDefault();
-      const newCard = {
+      state.cards.unshift({
         id: "card-" + Date.now(),
         title: document.getElementById("subTitle").value.trim(),
         hub: document.getElementById("subHub").value,
-        category: document.getElementById("subCategory").value.trim() || "Community Suggested",
-        provider: "Community / Public Listing",
+        category: document.getElementById("subCategory").value.trim() || "Suggested",
+        provider: "Community",
         price: document.getElementById("subPrice").value.trim(),
         region: document.getElementById("subRegion").value.trim() || "All India",
-        pincodes: [],
-        summary: document.getElementById("subSummary").value.trim() || "",
+        summary: document.getElementById("subSummary").value.trim(),
         official_url: document.getElementById("subUrl").value.trim() || "#",
         verified: false
-      };
-      state.cards.unshift(newCard);
+      });
       localStorage.setItem("tr_cards", JSON.stringify(state.cards));
       e.target.reset();
       renderHubsAndCategories();
       renderCards();
       switchTab("discover");
-      showToast("Option added locally! Push to Supabase in Admin.");
+      showToast("Added locally!");
     }
 
     function forceResetCatalog() {
@@ -610,8 +784,9 @@
       state.cards = [...STARTER_CARDS];
       renderHubsAndCategories();
       renderCards();
-      logAdmin(`Reset local pack to ${state.cards.length} cards.`);
-      showToast("Local catalog reset.");
+      populateAdminAndSubmit();
+      logAdmin(`Reset to ${state.cards.length} starter cards.`);
+      showToast("Catalog reset.");
     }
 
     function openSupabaseModal() {
@@ -631,31 +806,31 @@
       localStorage.setItem("tr_sb_key", state.sbKey);
       updateSbIndicator();
       closeSupabaseModal();
-      showToast("Supabase saved!");
+      showToast("Supabase saved.");
     }
 
     async function pushCardsToSupabase() {
       if (!state.sbUrl || !state.sbKey) { openSupabaseModal(); return; }
-      logAdmin(`Pushing ${state.cards.length} cards to Supabase...`);
+      logAdmin("Pushing cards...");
       try {
+        const payload = state.cards.map(({ sellers, tenure, network_or_spec, subcategory, affiliate_network, cta_label, ...db }) => db);
         const res = await fetch(`${state.sbUrl}/rest/v1/cards`, {
           method: "POST",
           headers: { "Content-Type": "application/json", "apikey": state.sbKey, "Authorization": `Bearer ${state.sbKey}`, "Prefer": "resolution=merge-duplicates,return=representation" },
-          body: JSON.stringify(state.cards)
+          body: JSON.stringify(payload)
         });
         if (!res.ok) throw new Error(await res.text());
         const saved = await res.json();
-        logAdmin(`Success! ${saved.length} cards stored in Supabase.`);
-        showToast(`Pushed ${saved.length} cards to Supabase.`);
+        logAdmin(`Pushed ${saved.length} cards.`);
+        showToast(`Pushed ${saved.length} cards.`);
       } catch (e) {
-        logAdmin(`Push error: ${e.message}`);
-        showToast("Push failed — check Admin log.");
+        logAdmin(`Error: ${e.message}`);
       }
     }
 
     async function syncWithSupabaseNow() {
       if (!state.sbUrl || !state.sbKey) { openSupabaseModal(); return; }
-      logAdmin("Syncing cards from Supabase...");
+      logAdmin("Syncing...");
       try {
         const res = await fetch(`${state.sbUrl}/rest/v1/cards?select=*`, {
           headers: { "apikey": state.sbKey, "Authorization": `Bearer ${state.sbKey}` }
@@ -667,21 +842,21 @@
           localStorage.setItem("tr_cards", JSON.stringify(state.cards));
           renderHubsAndCategories();
           renderCards();
-          logAdmin(`Synced ${rows.length} cards from Supabase.`);
-          showToast(`Synced ${rows.length} cards!`);
+          logAdmin(`Synced ${rows.length} cards.`);
+          showToast(`Synced ${rows.length} cards.`);
         }
         closeSupabaseModal();
       } catch (e) {
-        logAdmin(`Sync error: ${e.message}`);
+        logAdmin(`Error: ${e.message}`);
       }
     }
 
     function changeLanguage(lang) {
-      showToast(`Language set to ${lang.toUpperCase()}.`);
+      showToast(`Language: ${lang.toUpperCase()}`);
     }
 
     updateSbIndicator();
-    populateSubmitHubs();
+    populateAdminAndSubmit();
     renderHubsAndCategories();
     renderCards();
   </script>
