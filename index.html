@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TickRight ✔ All-n-1 | India Everyday Choice & Comparison</title>
+  <meta name="cuelinks-verification" content="VERIFY-CL-UXITOVP9" />
+  <title>TickRight ✓ All-n-1 | India Everyday Choice & Comparison</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
@@ -19,7 +20,7 @@
     <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
       <div class="flex items-center gap-2">
         <span class="inline-flex items-center px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 font-semibold">Non-Transactional Mediator</span>
-        <span>TickRight compares public & indicative info only. Always verify final rates/terms on official provider portals.</span>
+        <span>TickRight compares public & indicative info only. Always verify final rates, auction notices, franchise terms, hotel tariffs & eligibility on official portals.</span>
       </div>
       <div class="text-slate-400">No Aadhaar, PAN, OTP, or bank credentials collected.</div>
     </div>
@@ -29,10 +30,14 @@
   <header class="bg-white border-b border-slate-200 sticky top-0 z-30">
     <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
       <div class="flex items-center gap-2.5">
-        <div class="w-9 h-9 rounded-xl bg-emerald-600 text-white flex items-center justify-center font-extrabold text-lg shadow-sm">✔</div>
+        <div class="w-9 h-9 rounded-xl bg-emerald-600 text-white flex items-center justify-center font-extrabold text-sm tracking-tight shadow-sm">TR</div>
         <div>
-          <div class="font-extrabold text-lg tracking-tight text-slate-900 leading-none">TickRight <span class="text-emerald-600">All-n-1</span></div>
-          <div class="text-[11px] text-slate-500 font-medium mt-0.5">Smart Everyday Choices Across India</div>
+          <div class="font-extrabold text-lg tracking-tight text-slate-900 leading-none flex items-center gap-1.5">
+            <span>TickRight</span>
+            <span class="text-emerald-600 font-black">✓</span>
+            <span class="text-emerald-600">All-n-1</span>
+          </div>
+          <div class="text-[11px] text-slate-500 font-medium mt-0.5">No blind ticks. Just facts.</div>
         </div>
       </div>
 
@@ -79,13 +84,13 @@
       <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm mb-6">
         <div class="grid grid-cols-1 md:grid-cols-12 gap-3">
           <div class="md:col-span-5">
-            <label class="block text-[11px] font-semibold uppercase tracking-wider text-slate-500 mb-1">Search Service, Plan, or Scheme</label>
-            <input id="searchInput" oninput="renderCards()" type="text" placeholder="e.g., Fiber broadband, Health insurance, PM Surya Ghar..." class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+            <label class="block text-[11px] font-semibold uppercase tracking-wider text-slate-500 mb-1">Search Service, Plan, Scheme, Grocery, Repair, Hotel or Helpline</label>
+            <input id="searchInput" oninput="renderCards()" type="text" placeholder="e.g., Two Wheeler Insurance, Home Loan, Blinkit, Marriage Hall, TTD..." class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" />
           </div>
           <div class="md:col-span-4">
             <label class="block text-[11px] font-semibold uppercase tracking-wider text-slate-500 mb-1">6-Digit Pincode or City / Town</label>
             <div class="flex gap-2">
-              <input id="locationInput" oninput="handleLocationInput(this.value)" type="text" placeholder="e.g., 625001 or Madurai" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+              <input id="locationInput" oninput="handleLocationInput(this.value)" type="text" placeholder="e.g., 641001 or Chennai" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" />
               <button onclick="resolveLocationNow()" class="px-3 py-2 bg-emerald-600 text-white rounded-xl text-xs font-semibold hover:bg-emerald-700 shrink-0">Locate</button>
             </div>
           </div>
@@ -101,6 +106,7 @@
               <option value="Kerala">Kerala</option>
               <option value="West Bengal">West Bengal</option>
               <option value="Gujarat">Gujarat</option>
+              <option value="Andhra Pradesh">Andhra Pradesh</option>
             </select>
           </div>
         </div>
@@ -115,7 +121,7 @@
         </div>
       </div>
 
-      <!-- 8 Hubs Selector -->
+      <!-- 14 Hubs Selector -->
       <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-2 mb-4" id="hubTabs"></div>
 
       <!-- Category Chips -->
@@ -137,7 +143,7 @@
         <div class="flex items-center justify-between mb-4">
           <div>
             <h2 class="text-lg font-bold text-slate-900">Side-by-Side Comparison</h2>
-            <p class="text-xs text-slate-500">Select up to 3 cards from Discover to compare fees, features, and official sources.</p>
+            <p class="text-xs text-slate-500">Select up to 3 cards from Discover to compare rates, tenures, investment/space needs, network coverage, and jump straight to each official portal.</p>
           </div>
           <button onclick="clearCompare()" class="text-xs font-semibold text-rose-600 hover:underline">Clear All</button>
         </div>
@@ -148,12 +154,12 @@
     <!-- SUBMIT / SUGGEST OPTION VIEW -->
     <section id="view-submit" class="hidden">
       <div class="max-w-xl mx-auto bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
-        <h2 class="text-lg font-bold text-slate-900 mb-1">Suggest a Public Plan, Scheme, or Local Service</h2>
-        <p class="text-xs text-slate-500 mb-4">Help keep TickRight updated. Do not enter personal phone numbers, Aadhaar, or account passwords.</p>
+        <h2 class="text-lg font-bold text-slate-900 mb-1">Suggest a Public Plan, Scheme, Auction, Hotel, Temple, Service or Helpline</h2>
+        <p class="text-xs text-slate-500 mb-4">Help keep TickRight updated across any hub or category. Do not enter personal phone numbers, Aadhaar, or account passwords.</p>
         <form onsubmit="handleUserSubmit(event)" class="space-y-3">
           <div>
-            <label class="block text-xs font-semibold text-slate-700 mb-1">Title / Plan Name *</label>
-            <input id="subTitle" required type="text" placeholder="e.g., BSNL Bharat Fibre Basic 60 Mbps" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm" />
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Title / Plan / Portal / Property Name *</label>
+            <input id="subTitle" required type="text" placeholder="e.g., TN RERA Project Check or Local AC Repair Service" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm" />
           </div>
           <div class="grid grid-cols-2 gap-3">
             <div>
@@ -161,23 +167,37 @@
               <select id="subHub" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm bg-white"></select>
             </div>
             <div>
-              <label class="block text-xs font-semibold text-slate-700 mb-1">Indicative Fee / Rate *</label>
-              <input id="subPrice" required type="text" placeholder="e.g., ₹499/month or Free" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm" />
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Category</label>
+              <input id="subCategory" type="text" placeholder="e.g., Home Services & Repairs, Grocery Delivery" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm" />
             </div>
           </div>
           <div class="grid grid-cols-2 gap-3">
             <div>
-              <label class="block text-xs font-semibold text-slate-700 mb-1">State / City / Pincode</label>
-              <input id="subRegion" type="text" placeholder="e.g., Tamil Nadu or 625001" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm" />
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Indicative Fee / Tariff / Benefit *</label>
+              <input id="subPrice" required type="text" placeholder="e.g., ₹299 Visit Fee or Free Govt Service" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm" />
             </div>
             <div>
-              <label class="block text-xs font-semibold text-slate-700 mb-1">Official Website URL</label>
-              <input id="subUrl" type="url" placeholder="https://..." class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm" />
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Tenure / Agreement / Validity</label>
+              <input id="subTenure" type="text" placeholder="e.g., 10-Min Delivery / Same-Day Slot / Annual" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm" />
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Eligibility / Key Spec</label>
+              <input id="subNetwork" type="text" placeholder="e.g., Verified Technicians, Warranty Check" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1">State / City / Pincode</label>
+              <input id="subRegion" type="text" placeholder="e.g., Tamil Nadu or 600001" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm" />
             </div>
           </div>
           <div>
-            <label class="block text-xs font-semibold text-slate-700 mb-1">Key Highlights</label>
-            <textarea id="subSummary" rows="3" placeholder="Brief summary of eligibility, speed, coverage, or documents required..." class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm"></textarea>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Official Website URL</label>
+            <input id="subUrl" type="url" placeholder="https://..." class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Key Highlights & Comparison Notes</label>
+            <textarea id="subSummary" rows="3" placeholder="Include key benefits, steps to verify, or trade-offs..." class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm"></textarea>
           </div>
           <button type="submit" class="w-full py-2.5 bg-emerald-600 text-white font-semibold rounded-xl text-sm hover:bg-emerald-700 transition">Submit for Review</button>
         </form>
@@ -192,7 +212,7 @@
           <div>
             <span class="inline-block text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 mb-1">Go-Live Control Panel</span>
             <h2 class="text-lg font-bold text-slate-900">Database & Catalog Sync (Supabase)</h2>
-            <p class="text-xs text-slate-500">Use these two buttons to send your starter cards to Supabase and verify the live connection.</p>
+            <p class="text-xs text-slate-500">Push your complete <strong>122-card catalog (14 Hubs)</strong> to Supabase or pull live cards automatically.</p>
           </div>
           <div class="flex flex-wrap gap-2">
             <button onclick="pushCardsToSupabase()" class="px-4 py-2.5 bg-emerald-600 text-white font-semibold rounded-xl text-xs hover:bg-emerald-700 shadow-sm transition">1. Push Cards to Supabase</button>
@@ -201,23 +221,52 @@
         </div>
 
         <div id="adminSyncLog" class="bg-slate-50 border border-slate-200 rounded-xl p-3 text-xs text-slate-700 font-mono">
-          Status: Ready. Paste the combined SQL in Supabase SQL Editor first, then click "1. Push Cards to Supabase".
+          Status: Ready. Click "Load Official India Expanded Pack (122 Cards)" then "1. Push Cards to Supabase" to store all 122 cards in the cloud.
         </div>
       </div>
 
-      <!-- Fetch from Open Govt / Public JSON API -->
+      <!-- One-Click Live EV Chargers Sync -->
       <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
-        <span class="inline-block text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-blue-100 text-blue-800 mb-1">Open Network & Govt Data Feed</span>
-        <h3 class="text-base font-bold text-slate-900 mb-1">Fetch Cards from Official Open Data / Public JSON URL</h3>
-        <p class="text-xs text-slate-500 mb-3">Connect any CORS-enabled public JSON endpoint (such as a <code>data.gov.in</code> resource API or public scheme JSON feed) to convert records into TickRight cards automatically.</p>
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 mb-1">Live Real-Time API</span>
+        <h3 class="text-base font-bold text-slate-900 mb-1">Fetch Live EV Charging Stations (Open Charge Map)</h3>
+        <p class="text-xs text-slate-500 mb-3">Pull real-time public EV charging stations directly into <strong>Transport & EV</strong> by city/latitude (optional free API key improves rate limits).</p>
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-2">
+          <select id="liveEvCitySelect" class="md:col-span-4 px-3 py-2 rounded-xl border border-slate-300 text-xs bg-white">
+            <option value="9.9252,78.1198,Madurai,Tamil Nadu">Madurai, Tamil Nadu</option>
+            <option value="11.0168,76.9558,Coimbatore,Tamil Nadu">Coimbatore, Tamil Nadu</option>
+            <option value="13.0827,80.2707,Chennai,Tamil Nadu">Chennai, Tamil Nadu</option>
+            <option value="12.9716,77.5946,Bengaluru,Karnataka">Bengaluru, Karnataka</option>
+            <option value="17.3850,78.4867,Hyderabad,Telangana">Hyderabad, Telangana</option>
+            <option value="19.0760,72.8777,Mumbai,Maharashtra">Mumbai, Maharashtra</option>
+            <option value="28.6139,77.2090,Delhi NCR,Delhi NCR">Delhi NCR</option>
+          </select>
+          <input id="ocmApiKeyInput" type="text" placeholder="Optional Open Charge Map API Key" class="md:col-span-5 px-3 py-2 rounded-xl border border-slate-300 text-xs" />
+          <button onclick="fetchLiveEvChargers()" class="md:col-span-3 px-4 py-2 bg-emerald-600 text-white text-xs font-semibold rounded-xl hover:bg-emerald-700">Fetch Live EV Chargers</button>
+        </div>
+      </div>
+
+      <!-- Automated Feed & Affiliate / Open Data Bridge -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-blue-100 text-blue-800 mb-1">Automated Data & Affiliate Feed Bridge</span>
+        <h3 class="text-base font-bold text-slate-900 mb-1">Auto-Fetch Cards from Open Govt APIs, Bank Auction Feeds, or Affiliate Product JSON</h3>
+        <p class="text-xs text-slate-500 mb-3">Paste any CORS-enabled JSON feed URL (e.g., <code>data.gov.in</code> API, bank auction JSON feed, or affiliate hotel/travel JSON) to convert records into TickRight cards automatically.</p>
         <div class="grid grid-cols-1 md:grid-cols-12 gap-2 mb-3">
           <input id="openApiUrlInput" type="url" placeholder="https://api.data.gov.in/resource/...?api-key=...&format=json" class="md:col-span-7 px-3 py-2 rounded-xl border border-slate-300 text-xs" />
           <select id="openApiHubSelect" class="md:col-span-3 px-3 py-2 rounded-xl border border-slate-300 text-xs bg-white">
+            <option value="Home, Grocery & Events">Home, Grocery & Events</option>
+            <option value="Travel, Hotels & Dining">Travel, Hotels & Dining</option>
+            <option value="Consumer Rights & Cyber Safety">Consumer Rights & Cyber Safety</option>
+            <option value="Real Estate & Property">Real Estate & Property</option>
+            <option value="Jobs & Exams">Jobs & Exams</option>
+            <option value="Business & Franchise">Business & Franchise</option>
             <option value="Govt Schemes & Citizen Services">Govt Schemes & Citizen Services</option>
+            <option value="Banking & Loans">Banking & Loans</option>
+            <option value="Transport & EV">Transport & EV</option>
             <option value="Telecom & Internet">Telecom & Internet</option>
             <option value="Insurance & Protection">Insurance & Protection</option>
-            <option value="Healthcare & Diagnostics">Healthcare & Diagnostics</option>
             <option value="Utilities & Solar">Utilities & Solar</option>
+            <option value="Healthcare & Diagnostics">Healthcare & Diagnostics</option>
+            <option value="Education & Skill">Education & Skill</option>
           </select>
           <button onclick="fetchFromOpenGovtApi()" class="md:col-span-2 px-4 py-2 bg-blue-600 text-white text-xs font-semibold rounded-xl hover:bg-blue-700">Fetch & Add</button>
         </div>
@@ -226,11 +275,11 @@
       <!-- Bulk API / JSON Ingestion -->
       <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
         <h3 class="text-base font-bold text-slate-900 mb-1">Auto-Populate Cards (Official Baseline + JSON Import)</h3>
-        <p class="text-xs text-slate-500 mb-3">Ensures users never see empty categories. Load built-in official Indian baseline cards or paste a JSON array.</p>
+        <p class="text-xs text-slate-500 mb-3">Load all <strong>122 built-in Indian options across 14 Hubs</strong> or paste a JSON array.</p>
         <div class="flex flex-wrap gap-2 mb-3">
-          <button onclick="loadOfficialBaselinePack()" class="px-3.5 py-2 bg-indigo-600 text-white text-xs font-semibold rounded-xl hover:bg-indigo-700">Load Official India Starter Pack (+12 Cards)</button>
+          <button onclick="loadOfficialBaselinePack()" class="px-3.5 py-2 bg-indigo-600 text-white text-xs font-semibold rounded-xl hover:bg-indigo-700">Load Official India Expanded Pack (122 Cards)</button>
         </div>
-        <textarea id="bulkJsonInput" rows="3" placeholder='[{"title":"Example Fiber 100Mbps","hub":"Telecom & Internet","category":"Fiber Broadband","provider":"BSNL","price":"₹599/mo","region":"All India","summary":"Unlimited data up to 100 Mbps","official_url":"https://bsnl.co.in"}]' class="w-full p-3 rounded-xl border border-slate-300 text-xs font-mono mb-2"></textarea>
+        <textarea id="bulkJsonInput" rows="3" placeholder='[{"title":"Urban Company Home Repairs","hub":"Home, Grocery & Events","category":"Home Services & Repairs","provider":"Urban Company / NoBroker","price":"₹249–₹999 Visit","tenure":"Same-Day Slot","network_or_spec":"Electrician, Plumber, AC & Pest Control","region":"All India","summary":"Compare verified home service rates.","official_url":"https://www.urbancompany.com"}]' class="w-full p-3 rounded-xl border border-slate-300 text-xs font-mono mb-2"></textarea>
         <button onclick="importCustomJson()" class="px-4 py-2 bg-slate-800 text-white text-xs font-semibold rounded-xl hover:bg-slate-900">Import JSON Cards</button>
       </div>
     </section>
@@ -262,6 +311,28 @@
     </div>
   </div>
 
+  <!-- In-Page Quick Comparison Drawer / Modal -->
+  <div id="quickCompareModal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
+    <div class="bg-white rounded-t-2xl sm:rounded-2xl max-w-5xl w-full max-h-[88vh] flex flex-col shadow-2xl border border-slate-200 overflow-hidden">
+      <div class="px-5 py-4 border-b border-slate-200 flex items-start justify-between gap-3 bg-slate-50">
+        <div>
+          <span id="qcBadge" class="inline-block text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 mb-1">In-Page Comparison</span>
+          <h3 id="qcTitle" class="text-base sm:text-lg font-extrabold text-slate-900 leading-snug">Compare Options</h3>
+          <p id="qcSubtitle" class="text-xs text-slate-500 mt-0.5">Side-by-side breakdown inside TickRight — click any provider link below to open their live page.</p>
+        </div>
+        <button onclick="closeQuickCompare()" class="text-slate-400 hover:text-slate-800 text-2xl font-bold leading-none px-1">&times;</button>
+      </div>
+      <div id="qcBody" class="p-4 sm:p-5 overflow-y-auto space-y-4"></div>
+      <div class="px-5 py-3 border-t border-slate-200 bg-slate-50 flex flex-wrap items-center justify-between gap-2">
+        <span class="text-[11px] text-slate-500">Indicative comparison • Verify final terms, GST & availability on each provider's live page.</span>
+        <div class="flex items-center gap-2">
+          <button onclick="closeQuickCompare()" class="px-3.5 py-1.5 rounded-lg text-xs font-semibold border border-slate-300 bg-white text-slate-700 hover:bg-slate-100">Close</button>
+          <button onclick="closeQuickCompare(); switchTab('compare');" class="px-4 py-1.5 rounded-lg text-xs font-semibold bg-slate-900 text-white hover:bg-slate-800">Open Compare Board</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <script>
     const HUBS = [
       "All Hubs",
@@ -272,118 +343,337 @@
       "Utilities & Solar",
       "Healthcare & Diagnostics",
       "Education & Skill",
-      "Transport & EV"
+      "Transport & EV",
+      "Business & Franchise",
+      "Real Estate & Property",
+      "Jobs & Exams",
+      "Consumer Rights & Cyber Safety",
+      "Travel, Hotels & Dining",
+      "Home, Grocery & Events"
     ];
 
     const INITIAL_CARDS = [
+      // ==================== 1. TELECOM & INTERNET ====================
       {
-        id: "card-bsnl-fiber-499",
-        title: "BSNL Bharat Fibre Basic Plus",
+        id: "card-bsnl-fiber-60",
+        title: "BSNL Bharat Fibre 60 Mbps — Monthly, 6M & 12M Plans",
         hub: "Telecom & Internet",
         category: "Fiber Broadband",
         provider: "BSNL (Govt of India)",
-        price: "₹499 / month + GST",
+        price: "₹499/mo • ₹2,794/6mo • ₹5,390/yr",
+        tenure: "Monthly / Semi-Annual (6M) / Annual (12M)",
+        network_or_spec: "Up to 60 Mbps till 3300 GB/mo (4 Mbps after); unlimited voice calls",
         region: "All India",
-        pincodes: ["625001", "600001", "560001", "110001", "400001"],
-        summary: "Up to 60 Mbps speed till 3300 GB, unlimited local/STD calls across India.",
+        pincodes: ["625001", "600001", "641001", "560001", "110001", "400001"],
+        summary: "Compare monthly flexibility vs. 6-month (~₹466/mo equiv.) and 12-month (~₹449/mo equiv.) advance tenures. Verify local FTTH feasibility & GST.",
         official_url: "https://portal.bsnl.in",
         source_type: "official_baseline",
         verified: true
       },
       {
-        id: "card-jio-fiber-399",
-        title: "JioFiber Postpaid / Prepaid 30 Mbps",
+        id: "card-bsnl-spark-rural-entry",
+        title: "BSNL Spark & Rural/Entry FTTH — Budget Monthly & Term Plans",
+        hub: "Telecom & Internet",
+        category: "Fiber Broadband",
+        provider: "BSNL (Govt of India)",
+        price: "₹249–₹299/mo (Voice/Entry) • ₹399/mo (50 Mbps Spark / 40 Mbps Home WiFi)",
+        tenure: "Monthly / Quarterly / Half-Yearly Committed Options",
+        network_or_spec: "25–50 Mbps tiers; 1000–3300 GB FUP depending on plan & 24x7 voice",
+        region: "All India",
+        pincodes: ["625001", "625531", "600001", "620001", "641001"],
+        summary: "Entry and rural-friendly FTTH/Home WiFi plans; compare monthly vs. committed multi-month terms and check eligibility/GST on BSNL portal.",
+        official_url: "https://portal.bsnl.in",
+        source_type: "official_baseline",
+        verified: true
+      },
+      {
+        id: "card-bsnl-fiber-100-ott",
+        title: "BSNL Bharat Fibre 100–200 Mbps — Monthly, 6M & 12M + OTT",
+        hub: "Telecom & Internet",
+        category: "Fiber + OTT Bundle",
+        provider: "BSNL (Govt of India)",
+        price: "₹599–₹699/mo (100 Mbps) • ₹849–₹999/mo (150–200 Mbps) • 6M/12M Bundles",
+        tenure: "Monthly / Semi-Annual (6M) / Annual (12M)",
+        network_or_spec: "100–200 Mbps till 4000–5000 GB; bundled OTT & voice on select packs",
+        region: "All India",
+        pincodes: ["625001", "600001", "641001", "560001", "110001"],
+        summary: "Compare higher-speed BSNL fiber tiers and OTT bundles across monthly, semi-annual, and annual cycles; check GST & ONT terms.",
+        official_url: "https://portal.bsnl.in",
+        source_type: "official_baseline",
+        verified: true
+      },
+      {
+        id: "card-jio-fiber-multi",
+        title: "JioFiber 30 Mbps — Monthly, Semi-Annual & Annual Options",
         hub: "Telecom & Internet",
         category: "Fiber Broadband",
         provider: "Reliance Jio",
-        price: "₹399 / month + GST",
+        price: "₹399/mo • ₹2,394/6mo • ₹4,788/yr",
+        tenure: "Monthly / Semi-Annual (6M) / Annual (12M)",
+        network_or_spec: "30 Mbps symmetric speed; unlimited data & free voice",
         region: "All India",
-        pincodes: ["625001", "600001", "560001", "400001", "500001"],
-        summary: "Symmetric 30 Mbps upload & download speed with unlimited data and free voice.",
+        pincodes: ["625001", "600001", "641001", "560001", "400001", "500001"],
+        summary: "Compare rolling monthly rental against 6-month and 12-month recharge cycles; check gateway/installation terms & GST on official portal.",
         official_url: "https://www.jio.com/fiber",
         source_type: "official_baseline",
         verified: true
       },
       {
-        id: "card-airtel-xstream-499",
-        title: "Airtel Xstream Fiber Basic 40 Mbps",
+        id: "card-jio-fiber-100-ott",
+        title: "JioFiber 100 Mbps + OTT — Monthly, 6M & 12M Plans",
+        hub: "Telecom & Internet",
+        category: "Fiber + OTT Bundle",
+        provider: "Reliance Jio",
+        price: "₹899/mo • ₹5,394/6mo • ₹10,788/yr",
+        tenure: "Monthly / Semi-Annual (6M) / Annual (12M)",
+        network_or_spec: "100 Mbps symmetric + 4K Set-Top Box & bundled OTT apps",
+        region: "All India",
+        pincodes: ["625001", "600001", "641001", "560001", "400001"],
+        summary: "Compare 100 Mbps entertainment fiber across 1-month, 6-month, and 12-month billing cycles; verify included OTT app list & GST.",
+        official_url: "https://www.jio.com/fiber",
+        source_type: "official_baseline",
+        verified: true
+      },
+      {
+        id: "card-jio-airfiber-5g",
+        title: "Jio AirFiber (5G Fixed Wireless) — Monthly, 6M & 12M Plans",
+        hub: "Telecom & Internet",
+        category: "AirFiber / 5G Wireless",
+        provider: "Reliance Jio",
+        price: "₹599/mo (30 Mbps) • ₹899/mo (100 Mbps) • ₹1,199/mo (300 Mbps) • 6M/12M",
+        tenure: "Monthly / Semi-Annual (6M) / Annual (12M)",
+        network_or_spec: "Wireless 5G FWA (no fiber cable drilling); 1 TB high-speed quota & OTTs",
+        region: "All India",
+        pincodes: ["625001", "600001", "641001", "560001", "400001", "110001"],
+        summary: "Ideal where wired FTTH cables aren't laid; compare monthly vs. 6M/12M advance plans, device/installation terms & post-quota speed.",
+        official_url: "https://www.jio.com/airfiber",
+        source_type: "official_baseline",
+        verified: true
+      },
+      {
+        id: "card-airtel-xstream-multi",
+        title: "Airtel Xstream Fiber 40 Mbps — Monthly, 6M & 12M Plans",
         hub: "Telecom & Internet",
         category: "Fiber Broadband",
         provider: "Bharti Airtel",
-        price: "₹499 / month + GST",
+        price: "₹499/mo • ₹2,994/6mo • ₹5,988/yr (Annual Advance Discounts Apply)",
+        tenure: "Monthly / Semi-Annual (6M) / Annual (12M)",
+        network_or_spec: "40 Mbps unlimited broadband; Wi-Fi router & bundled OTT/digital perks",
         region: "All India",
-        pincodes: ["625001", "600001", "560001", "110001"],
-        summary: "40 Mbps high-speed broadband with Airtel Thanks benefits and router inclusion on advance rental.",
+        pincodes: ["625001", "600001", "641001", "560001", "110001"],
+        summary: "Compare monthly vs. 6-month and annual advance billing options, bundled OTT/digital perks, and local pincode availability.",
         official_url: "https://www.airtel.in/broadband",
         source_type: "official_baseline",
         verified: true
       },
       {
+        id: "card-airtel-xstream-100-airfiber",
+        title: "Airtel Xstream Fiber & AirFiber 100 Mbps — Monthly, 6M & 12M",
+        hub: "Telecom & Internet",
+        category: "Fiber + OTT Bundle",
+        provider: "Bharti Airtel",
+        price: "₹799–₹999/mo • 6M & 12M Advance Plans",
+        tenure: "Monthly / Semi-Annual (6M) / Annual (12M)",
+        network_or_spec: "Up to 100 Mbps unlimited/1TB FWA; TV channels & OTT apps on select tiers",
+        region: "All India",
+        pincodes: ["625001", "600001", "641001", "560001", "400001"],
+        summary: "Compare 100 Mbps wired fiber vs. 5G AirFiber across monthly, semi-annual, and annual advance tenures; verify GST & TV/OTT inclusions.",
+        official_url: "https://www.airtel.in/plans/broadband",
+        source_type: "official_baseline",
+        verified: true
+      },
+      {
+        id: "card-act-fibernet-multi",
+        title: "ACT Fibernet 75–150 Mbps — Monthly, 6M & 12M Plans",
+        hub: "Telecom & Internet",
+        category: "Fiber Broadband",
+        provider: "ACT Fibernet",
+        price: "₹549–₹899/mo • 6M & 12M Bonus Months",
+        tenure: "Monthly / Semi-Annual (6M) / Annual (12M)",
+        network_or_spec: "High-speed fiber; extra free months on 6M/12M advance packs in select cities",
+        region: "Tamil Nadu",
+        pincodes: ["625001", "600001", "641001", "560001", "500001"],
+        summary: "Available in Chennai, Madurai, Coimbatore, Bengaluru, Hyderabad & more; compare 6M vs. 12M bonus validity and router terms.",
+        official_url: "https://www.actcorp.in",
+        source_type: "official_baseline",
+        verified: true
+      },
+      {
+        id: "card-mobile-prepaid-annual",
+        title: "Mobile Prepaid — Monthly (28d), Quarterly (84d) & Annual (365d)",
+        hub: "Telecom & Internet",
+        category: "Mobile Prepaid Plans",
+        provider: "Jio / Airtel / Vi / BSNL",
+        price: "₹299–₹349 (28d) • ₹799–₹859 (84d) • ₹2,999–₹3,599 (365d)",
+        tenure: "Monthly (28d) / Quarterly (84d) / Annual (365d)",
+        network_or_spec: "1.5–2 GB/day 4G/5G data, unlimited calls & SMS; compare daily cost",
+        region: "All India",
+        pincodes: ["625001", "600001", "641001", "560001", "110001", "400001"],
+        summary: "Compare effective daily cost across 28-day, 84-day, and 365-day mobile recharges and check local 4G/5G/BSNL tower coverage.",
+        official_url: "https://www.trai.gov.in",
+        source_type: "official_baseline",
+        verified: true
+      },
+      {
+        id: "card-mobile-voice-only-validity",
+        title: "Voice & SMS / Long-Validity Packs — Monthly vs. Annual",
+        hub: "Telecom & Internet",
+        category: "Mobile Prepaid Plans",
+        provider: "TRAI / Telecom Operators",
+        price: "Indicative Monthly, Quarterly & 365-Day Validity Packs",
+        tenure: "Monthly / 84–90 Days / Annual (365 Days)",
+        network_or_spec: "Ideal for secondary SIMs, feature phones, or low-data users; check data cap",
+        region: "All India",
+        pincodes: ["625001", "600001", "641001", "560001", "110001"],
+        summary: "Compare low-data/voice-focused recharges across monthly and annual cycles so you don't overpay for unused high-speed data.",
+        official_url: "https://www.trai.gov.in",
+        source_type: "official_baseline",
+        verified: true
+      },
+
+      // ==================== 2. INSURANCE & PROTECTION ====================
+      {
         id: "card-pmjay-health",
-        title: "Ayushman Bharat PM-JAY Health Cover",
+        title: "Ayushman Bharat PM-JAY Health Cover (₹5 Lakh)",
         hub: "Insurance & Protection",
         category: "Health Insurance",
         provider: "National Health Authority (Govt)",
-        price: "Free (Eligible Families)",
+        price: "Free (Eligible Families & Universal 70+ Senior Cover)",
+        tenure: "Annual Policy Entitlement",
+        network_or_spec: "30,000+ empanelled govt & private network hospitals; 1,900+ packages",
         region: "All India",
-        pincodes: ["625001", "625531", "600001", "110001"],
-        summary: "₹5 Lakh annual cashless secondary & tertiary hospitalisation cover per eligible family.",
+        pincodes: ["625001", "625531", "600001", "641001", "110001"],
+        summary: "₹5 Lakh annual cashless hospitalisation cover across empanelled network hospitals; check beneficiary card & hospital list.",
         official_url: "https://beneficiary.nha.gov.in",
         source_type: "official_govt",
         verified: true
       },
       {
+        id: "card-retail-family-floater",
+        title: "Retail Family Floater Health Insurance (₹5L–₹15L)",
+        hub: "Insurance & Protection",
+        category: "Family Health Cover",
+        provider: "Star / HDFC ERGO / Niva Bupa / PSU Insurers",
+        price: "₹9,500 – ₹18,500 / year (Indicative Young Family)",
+        tenure: "Annual / 2-Year / 3-Year Multi-Year Discount",
+        network_or_spec: "10,000–14,000+ cashless network hospitals; check PED wait & room rent",
+        region: "All India",
+        pincodes: ["625001", "600001", "641001", "560001", "400001", "110001"],
+        summary: "Compare cashless network hospitals in your city, pre-existing disease waiting period, restoration/NCB features & multi-year discounts.",
+        official_url: "https://bimabharosa.irdai.gov.in",
+        source_type: "official_baseline",
+        verified: true
+      },
+      {
+        id: "card-super-topup-health",
+        title: "Super Top-Up Health Insurance (₹10L–₹50L High Cover)",
+        hub: "Insurance & Protection",
+        category: "Health Insurance",
+        provider: "General & Standalone Health Insurers",
+        price: "₹3,500 – ₹9,500 / year (Indicative with Deductible)",
+        tenure: "Annual / Multi-Year Renewal",
+        network_or_spec: "Cashless network hospitals above deductible limit (e.g., ₹3L–₹5L)",
+        region: "All India",
+        pincodes: ["625001", "600001", "641001", "560001", "400001"],
+        summary: "Boost major hospitalisation protection affordably above a deductible or employer/base cover; check aggregate vs. per-claim deductible rules.",
+        official_url: "https://www.irdai.gov.in",
+        source_type: "official_baseline",
+        verified: true
+      },
+      {
+        id: "card-senior-citizen-health",
+        title: "Senior Citizen Health Insurance & Top-Up Plans (60+)",
+        hub: "Insurance & Protection",
+        category: "Senior Citizen Health",
+        provider: "PSU & Private Health Insurers",
+        price: "₹14,000 – ₹32,000 / year (Indicative)",
+        tenure: "Annual / Multi-Year Renewal",
+        network_or_spec: "Local cashless network hospitals; compare co-payment (0% vs 10–20%)",
+        region: "All India",
+        pincodes: ["625001", "600001", "641001", "560001", "400001"],
+        summary: "Compare co-payment %, cataract/joint/day-care sub-limits, waiting periods, and local cashless network hospitals.",
+        official_url: "https://www.irdai.gov.in",
+        source_type: "official_baseline",
+        verified: true
+      },
+      {
         id: "card-pmjjby-life",
-        title: "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+        title: "Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)",
         hub: "Insurance & Protection",
         category: "Term Life Insurance",
         provider: "DFS / Public & Private Banks",
         price: "₹436 / year",
+        tenure: "Annual (Auto-debit renewal)",
+        network_or_spec: "₹2 Lakh life cover (Ages 18–50); bank branch/nominee settlement",
         region: "All India",
-        pincodes: ["625001", "560001", "400001"],
-        summary: "₹2 Lakh life cover for ages 18–50 renewable annually via bank auto-debit.",
+        pincodes: ["625001", "641001", "560001", "400001"],
+        summary: "Simple annual term life cover for eligible bank account holders aged 18–50; check 30-day lien clause & nominee update.",
         official_url: "https://jansuraksha.gov.in",
         source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-pure-term-life",
+        title: "Pure Term Life Protection Plan (₹50 Lakh – ₹1 Crore)",
+        hub: "Insurance & Protection",
+        category: "Term Life Insurance",
+        provider: "LIC / HDFC Life / ICICI Pru / SBI Life",
+        price: "₹6,500 – ₹14,000 / year (Indicative Non-Smoker)",
+        tenure: "10 to 40 Years Policy Term (Monthly / Annual Pay)",
+        network_or_spec: "Compare Claim Settlement Ratio (CSR), terminal illness & rider options",
+        region: "All India",
+        pincodes: ["625001", "600001", "641001", "560001", "110001"],
+        summary: "Pure income replacement cover for dependents; compare claim settlement track record, rider costs, and policy term up to age 60–65.",
+        official_url: "https://www.irdai.gov.in",
+        source_type: "official_baseline",
         verified: true
       },
       {
         id: "card-pmsby-accident",
-        title: "Pradhan Mantri Suraksha Bima Yojana",
+        title: "Pradhan Mantri Suraksha Bima Yojana (PMSBY)",
         hub: "Insurance & Protection",
         category: "Accident Insurance",
         provider: "DFS / Public Insurers",
         price: "₹20 / year",
+        tenure: "Annual (Auto-debit renewal)",
+        network_or_spec: "₹2 Lakh accidental death / full disability; ₹1 Lakh partial (Ages 18–70)",
         region: "All India",
-        pincodes: ["625001", "600001", "560001"],
-        summary: "₹2 Lakh accidental death and full disability cover for ages 18–70.",
+        pincodes: ["625001", "600001", "641001", "560001"],
+        summary: "Low-cost annual personal accident protection for ages 18–70; verify disability definitions & claim documentation.",
         official_url: "https://jansuraksha.gov.in",
         source_type: "official_govt",
         verified: true
       },
       {
-        id: "card-pm-surya-ghar",
-        title: "PM Surya Ghar: Muft Bijli Yojana (Rooftop Solar)",
-        hub: "Utilities & Solar",
-        category: "Rooftop Solar Subsidy",
-        provider: "MNRE, Govt of India",
-        price: "Up to ₹78,000 Subsidy",
+        id: "card-motor-comprehensive",
+        title: "Two-Wheeler & Car Insurance (Third-Party vs. Comprehensive)",
+        hub: "Insurance & Protection",
+        category: "Motor Insurance",
+        provider: "PSU & Private General Insurers",
+        price: "Statutory TP Tariff • Custom IDV (Comprehensive)",
+        tenure: "1-Year / 3-Year / 5-Year Bundled Policy",
+        network_or_spec: "Cashless network garages, Zero-Dep add-on & No-Claim Bonus (NCB)",
         region: "All India",
-        pincodes: ["625001", "600001", "380001", "560001"],
-        summary: "Central subsidy of ₹30,000 for 1kW, ₹60,000 for 2kW, and ₹78,000 for 3kW+ residential solar.",
-        official_url: "https://pmsuryaghar.gov.in",
-        source_type: "official_govt",
+        pincodes: ["625001", "600001", "641001", "560001", "400001"],
+        summary: "Compare mandatory Third-Party cover vs. Own-Damage with Zero Depreciation, Engine/Return-to-Invoice add-ons & cashless garages.",
+        official_url: "https://www.irdai.gov.in",
+        source_type: "official_baseline",
         verified: true
       },
+
+      // ==================== 3. GOVT SCHEMES & CITIZEN SERVICES ====================
       {
         id: "card-tn-cmchis",
         title: "Chief Minister's Comprehensive Health Insurance (CMCHIS)",
         hub: "Govt Schemes & Citizen Services",
         category: "State Health Scheme",
         provider: "Govt of Tamil Nadu",
-        price: "Free (Income < ₹1.2L/yr)",
+        price: "Free (Annual Family Income < ₹1.2L)",
+        tenure: "Annual Policy Coverage",
+        network_or_spec: "Empanelled Govt & Private Network Hospitals in Tamil Nadu",
         region: "Tamil Nadu",
         pincodes: ["625001", "625002", "625020", "600001", "641001"],
-        summary: "Cashless medical and surgical treatment up to ₹5 Lakh per family per year in empanelled TN hospitals.",
+        summary: "Cashless medical and surgical treatment up to ₹5 Lakh per family per year at empanelled network hospitals in Tamil Nadu.",
         official_url: "https://www.cmchistn.com",
         source_type: "official_govt",
         verified: true
@@ -395,10 +685,206 @@
         category: "Women Welfare Grant",
         provider: "Govt of Tamil Nadu",
         price: "₹1,000 / month Direct Benefit",
+        tenure: "Monthly Direct Bank Transfer",
+        network_or_spec: "Eligible women family heads in Tamil Nadu per scheme norms",
         region: "Tamil Nadu",
-        pincodes: ["625001", "625531", "600001", "620001"],
-        summary: "Monthly ₹1,000 basic income support credited directly to eligible women family heads in Tamil Nadu.",
+        pincodes: ["625001", "625531", "600001", "620001", "641001"],
+        summary: "Monthly ₹1,000 direct bank benefit for eligible women family heads in Tamil Nadu; verify ration card & eligibility criteria.",
         official_url: "https://kmut.tn.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-pm-kisan",
+        title: "PM-KISAN Samman Nidhi (Farmer Income Support)",
+        hub: "Govt Schemes & Citizen Services",
+        category: "Agriculture & Farmer Welfare",
+        provider: "Ministry of Agriculture, Govt of India",
+        price: "₹6,000 / year (₹2,000 every 4 months)",
+        tenure: "3 Installments per Year (Direct Benefit Transfer)",
+        network_or_spec: "Eligible landholding farmer families; e-KYC & land/Farmer ID rules",
+        region: "All India",
+        pincodes: ["625001", "625531", "620001", "641001", "560001"],
+        summary: "Direct income support of ₹6,000/year in three installments of ₹2,000; check beneficiary status, e-KYC & land records.",
+        official_url: "https://pmkisan.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-pm-awas-housing",
+        title: "Pradhan Mantri Awas Yojana (PMAY-U / PMAY-G Housing)",
+        hub: "Govt Schemes & Citizen Services",
+        category: "Housing Subsidy",
+        provider: "MoHUA / Ministry of Rural Development",
+        price: "Subsidy / Housing Assistance per Scheme Stream",
+        tenure: "One-Time Housing Assistance",
+        network_or_spec: "Eligible urban & rural EWS/LIG/MIG or houseless/kutcha households",
+        region: "All India",
+        pincodes: ["625001", "600001", "641001", "560001", "110001"],
+        summary: "Compare urban vs. rural housing assistance streams, income/house-ownership eligibility, and required documents.",
+        official_url: "https://pmaymis.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-tn-esevai-certificates",
+        title: "TN e-Sevai & DigiLocker Citizen Certificates",
+        hub: "Govt Schemes & Citizen Services",
+        category: "Digital Citizen Services",
+        provider: "TNeGA / MeitY",
+        price: "Nominal Service Fee (or Free via DigiLocker)",
+        tenure: "Lifetime / Valid per Certificate Type",
+        network_or_spec: "Income, Community, Nativity, First Graduate & Legal Heir certificates",
+        region: "Tamil Nadu",
+        pincodes: ["625001", "600001", "641001", "620001"],
+        summary: "Apply online or at e-Sevai centers for digitally signed state certificates and fetch verified copies via DigiLocker.",
+        official_url: "https://www.tnesevai.tn.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-ration-nfsa-onesnation",
+        title: "NFSA Ration Entitlement & One Nation One Ration Card (ONORC)",
+        hub: "Govt Schemes & Citizen Services",
+        category: "Food Security & Portability",
+        provider: "Dept. of Food & Public Distribution",
+        price: "Free / Subsidised Foodgrains per Entitlement Category",
+        tenure: "Monthly Entitlement / Pan-India Fair Price Portability",
+        network_or_spec: "Fair Price Shops (FPS) across states with Aadhaar/biometric e-PoS",
+        region: "All India",
+        pincodes: ["625001", "625531", "600001", "641001", "110001"],
+        summary: "Check eligible foodgrain entitlement and access Fair Price Shops across India using One Nation One Ration Card portability.",
+        official_url: "https://nfsa.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-pm-vishwakarma-artisan",
+        title: "PM Vishwakarma Scheme (Artisans, Toolkits & 5% Credit Support)",
+        hub: "Govt Schemes & Citizen Services",
+        category: "Artisan & Livelihood Support",
+        provider: "Ministry of MSME, Govt of India",
+        price: "₹15,000 Toolkit E-Voucher + Up to ₹3L Collateral-Free Loan at 5%",
+        tenure: "Skill Training + 18-Month & 30-Month Credit Tranches",
+        network_or_spec: "Covers 18 traditional trades (carpenter, tailor, mason, goldsmith, potter, etc.)",
+        region: "All India",
+        pincodes: ["625001", "600001", "641001", "560001", "110001"],
+        summary: "Compare skill stipend (₹500/day), ₹15,000 toolkit grant, and concessional 5% enterprise loan for registered traditional artisans.",
+        official_url: "https://pmvishwakarma.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-umang-digilocker-services",
+        title: "UMANG & DigiLocker — 1,700+ Central & State Citizen Services",
+        hub: "Govt Schemes & Citizen Services",
+        category: "Digital Citizen Services",
+        provider: "MeitY / NeGD, Govt of India",
+        price: "Free Unified Portal & App Access",
+        tenure: "24x7 Digital Document & Service Access",
+        network_or_spec: "EPFO, Pension, Ration, Driving License, RC, CBSE/State Marksheets & Bills",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "400001", "110001"],
+        summary: "Access EPFO passbook, Jeevan Pramaan pension certificate, RC/DL in DigiLocker, and state utility/welfare services in one place.",
+        official_url: "https://web.umang.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-passport-voter-id-eci",
+        title: "Passport Seva & Voters' Services Portal (ECI)",
+        hub: "Govt Schemes & Citizen Services",
+        category: "Passport, Voter ID & DL",
+        provider: "MEA / Election Commission of India",
+        price: "Official Govt Passport Fee • Free Voter ID Registration",
+        tenure: "10-Year Passport Validity / Lifetime EPIC",
+        network_or_spec: "New/renewal passport booking, PSK slot tracker, Form 6/8 Voter ID update",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "400001", "110001"],
+        summary: "Book official Passport Seva appointments directly (no agent markup) and download/update your digital Voter ID (e-EPIC) free.",
+        official_url: "https://www.passportindia.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-mparivahan-digital-dl-rc",
+        title: "mParivahan — Digital RC, Driving Licence & Traffic e-Challan",
+        hub: "Govt Schemes & Citizen Services",
+        category: "Passport, Voter ID & DL",
+        provider: "MoRTH, Govt of India",
+        price: "Free Official App & Portal",
+        tenure: "Legally Valid Digital Documents Across India",
+        network_or_spec: "Virtual RC/DL accepted by traffic police, insurance check & e-Challan pay",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "400001", "110001"],
+        summary: "Carry legally valid digital RC and Driving Licence on your phone and verify any pending vehicle e-Challan online.",
+        official_url: "https://parivahan.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+
+      // ==================== 4. BANKING & LOANS ====================
+      {
+        id: "card-ibapi-bank-auctions",
+        title: "IBAPI & Public Sector Bank e-Auctions (Vehicles, Gold & Property)",
+        hub: "Banking & Loans",
+        category: "Bank Vehicle & Asset Auctions",
+        provider: "Indian Banks Auctions Properties Information (IBA / DFS)",
+        price: "Reserve Price + 10% EMD (Indicative Bid Deposit)",
+        tenure: "Scheduled Online e-Auction Window",
+        network_or_spec: "As-Is-Where-Is basis; inspect RC, chassis/engine no., encumbrances & possession",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "400001", "110001"],
+        summary: "Official aggregator portal for Indian public sector bank e-auctions; always verify physical asset inspection date, RC/hypothecation status & EMD refund rules.",
+        official_url: "https://ibapi.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-foreclosureindia-bank-auctions",
+        title: "ForeclosureIndia.com — Bank & Financial Institution Vehicle / Asset Auctions",
+        hub: "Banking & Loans",
+        category: "Bank Vehicle & Asset Auctions",
+        provider: "ForeclosureIndia.com (Bank & FI Auction Aggregator)",
+        price: "Bank Reserve Price + 10% EMD (Indicative Auction Bid)",
+        tenure: "Upcoming & Live Bank/FI e-Auction Dates",
+        network_or_spec: "Cars, commercial vehicles, machinery & SARFAESI properties across PSU/Private Banks & NBFCs",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "400001", "110001"],
+        summary: "Browse upcoming bank and financial institution vehicle & asset auction notices by city, bank, and reserve price; cross-check sale notice & yard inspection on the issuing bank's official portal.",
+        official_url: "https://www.foreclosureindia.com",
+        source_type: "official_baseline",
+        verified: true
+      },
+      {
+        id: "card-bank-car-repo-eauction",
+        title: "Bank & NBFC Repossessed Car / Commercial Vehicle e-Auctions",
+        hub: "Banking & Loans",
+        category: "Bank Vehicle & Asset Auctions",
+        provider: "SBI / Bank of Baroda / Canara / HDFC / Shriram e-Auction Portals",
+        price: "Reserve Price (Typically 15%–35% Below Retail Market; 10% EMD)",
+        tenure: "Live / Upcoming 1–3 Day Online Bidding Slot",
+        network_or_spec: "Check yard location, RC/NOC availability, pending RTO tax/challans & battery/tyre condition",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "400001"],
+        summary: "Compare bank/NBFC seized car & LCV auctions across official e-auction portals; inspect vehicle in yard before paying EMD and factor in RTO transfer/repair costs.",
+        official_url: "https://www.bankeauctions.com",
+        source_type: "official_baseline",
+        verified: true
+      },
+      {
+        id: "card-mstc-govt-bank-vehicle-auction",
+        title: "MSTC e-Commerce Govt & Bank Surplus Vehicle Auctions",
+        hub: "Banking & Loans",
+        category: "Bank Vehicle & Asset Auctions",
+        provider: "MSTC Limited (Govt of India Enterprise)",
+        price: "Lot Reserve Price + Pre-Bid EMD",
+        tenure: "Scheduled e-Auction Event",
+        network_or_spec: "Govt department, PSU & bank-seized cars, jeeps, two-wheelers & commercial vehicles",
+        region: "All India",
+        pincodes: ["600001", "641001", "700001", "110001", "400001", "560001"],
+        summary: "Compare central/state PSU and bank vehicle auction lots on MSTC; verify whether RC is transferable or scrap-only before bidding.",
+        official_url: "https://www.mstcecommerce.com",
         source_type: "official_govt",
         verified: true
       },
@@ -407,41 +893,1299 @@
         title: "Pradhan Mantri MUDRA Yojana (Shishu / Kishore / Tarun)",
         hub: "Banking & Loans",
         category: "Micro Business Loan",
-        provider: "MUDRA / Scheduled Banks",
-        price: "Up to ₹10–20 Lakh (No Collateral)",
+        provider: "MUDRA / Scheduled Banks & NBFCs",
+        price: "Up to ₹50k • ₹50k–₹5L • ₹5L–₹20L Tiers",
+        tenure: "1 to 5 Years Repayment Tenure (Bank-Specific)",
+        network_or_spec: "Collateral-free micro enterprise credit via participating banks/MFIs",
         region: "All India",
-        pincodes: ["625001", "560001", "400001", "110001"],
-        summary: "Collateral-free working capital and equipment loans for micro & small enterprises.",
+        pincodes: ["625001", "641001", "560001", "400001", "110001"],
+        summary: "Compare Shishu, Kishore, and Tarun credit limits (including expanded ₹20L tier), interest/processing terms & business proofs.",
         official_url: "https://www.mudra.org.in",
         source_type: "official_govt",
         verified: true
       },
+      {
+        id: "card-pm-svanidhi",
+        title: "PM SVANidhi Street Vendor Working Capital Loan",
+        hub: "Banking & Loans",
+        category: "Street Vendor Micro-Credit",
+        provider: "MoHUA / Lending Institutions",
+        price: "Progressive Tranches + 7% Interest Subsidy",
+        tenure: "12 to 36 Months Repayment",
+        network_or_spec: "Collateral-free working capital + digital transaction cashback incentives",
+        region: "All India",
+        pincodes: ["625001", "600001", "641001", "560001", "110001"],
+        summary: "Progressive working capital support for eligible urban street vendors with interest subsidy on timely repayment.",
+        official_url: "https://pmsvanidhi.mohua.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-home-loan-compare",
+        title: "Home Loan Comparison (PSU Banks vs. Private Banks/HFCs)",
+        hub: "Banking & Loans",
+        category: "Home Loan",
+        provider: "SBI / Bank of Baroda / HDFC / ICICI",
+        price: "Floating Repo-Linked Rates (Indicative ~8.35%–9.25% p.a.)",
+        tenure: "Up to 30 Years (Zero Prepayment Penalty on Floating)",
+        network_or_spec: "Compare spread, processing/legal/valuation fees & LTV ratio",
+        region: "All India",
+        pincodes: ["625001", "600001", "641001", "560001", "400001"],
+        summary: "Compare repo-linked interest spreads, LTV ratio, processing/legal charges, and balance-transfer / prepayment rules.",
+        official_url: "https://www.rbi.org.in",
+        source_type: "official_baseline",
+        verified: true
+      },
+      {
+        id: "card-credit-card-upi-rupay",
+        title: "Lifetime-Free & RuPay UPI Credit Card Comparison",
+        hub: "Banking & Loans",
+        category: "Credit Cards & Cashback",
+        provider: "HDFC / SBI / ICICI / Axis / Kotak / IDFC FIRST",
+        price: "₹0 Annual Fee (LTF) to ₹499–₹999 + GST (Reward/Cashback Tiers)",
+        tenure: "Revolving Monthly Billing Cycle (45–50 Days Interest-Free)",
+        network_or_spec: "RuPay UPI scan-and-pay, fuel surcharge waiver & cashback caps",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "400001", "110001"],
+        summary: "Compare lifetime-free vs. paid reward cards, RuPay UPI merchant acceptance, and monthly cashback caps before applying.",
+        official_url: "https://www.npci.org.in",
+        source_type: "official_baseline",
+        verified: true
+      },
+      {
+        id: "card-gold-loan-vs-personal-loan",
+        title: "Gold Loan vs. Personal Loan (Interest & Processing Comparison)",
+        hub: "Banking & Loans",
+        category: "Personal & Gold Loans",
+        provider: "PSU Banks / Private Banks / Muthoot / Manappuram",
+        price: "Gold Loan ~8.8%–12% p.a. • Personal Loan ~10.5%–16% p.a. (Indicative)",
+        tenure: "3 Months to 5 Years",
+        network_or_spec: "Compare collateral requirement, per-gram LTV, processing & foreclosure fees",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "400001"],
+        summary: "Compare secured gold loans against unsecured personal loans on total APR, foreclosure charges, and disbursal speed.",
+        official_url: "https://www.rbi.org.in",
+        source_type: "official_baseline",
+        verified: true
+      },
+      {
+        id: "card-small-savings-ssa-ppf",
+        title: "Small Savings Schemes (PPF / Sukanya Samriddhi / SCSS)",
+        hub: "Banking & Loans",
+        category: "Govt-Backed Savings & Pension",
+        provider: "India Post / Authorised Banks",
+        price: "Quarterly Govt-Notified Interest Rates (PPF, SSY, SCSS)",
+        tenure: "5-Year (SCSS) / 15-Year (PPF) / 21-Year (SSY)",
+        network_or_spec: "Sovereign-backed savings; compare lock-in, payout frequency & tax rules",
+        region: "All India",
+        pincodes: ["625001", "600001", "641001", "560001", "110001"],
+        summary: "Compare lock-in periods, quarterly senior citizen payouts (SCSS) vs. long-term compounding (PPF & Sukanya Samriddhi).",
+        official_url: "https://www.indiapost.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-nps-vatsalya-apy",
+        title: "NPS Vatsalya (Minors) & Atal Pension Yojana (APY)",
+        hub: "Banking & Loans",
+        category: "Retirement & Minor Savings",
+        provider: "PFRDA / Banks & POPs",
+        price: "Low Minimum Contribution (Starts ₹250–₹1,000/yr or Monthly Slab)",
+        tenure: "Up to Age 18/60+ Long-Term Horizon",
+        network_or_spec: "NPS Vatsalya for minors (<18 yrs); APY for ages 18–40 pension slabs",
+        region: "All India",
+        pincodes: ["625001", "600001", "641001", "560001", "110001"],
+        summary: "Compare NPS Vatsalya long-term compounding for children with Atal Pension Yojana fixed monthly pension slabs for ages 18–40.",
+        official_url: "https://www.npscra.nsdl.co.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-incometax-epan-efiling",
+        title: "Income Tax e-Filing, Instant e-PAN & PAN–Aadhaar Link",
+        hub: "Banking & Loans",
+        category: "Taxes, PAN & EPFO",
+        provider: "Income Tax Dept, Govt of India",
+        price: "Free Official e-Filing & Instant e-PAN",
+        tenure: "Annual ITR Filing Cycle (FY)",
+        network_or_spec: "Download e-PAN, verify AIS/Form 26AS, link PAN–Aadhaar & track refunds",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "400001", "110001"],
+        summary: "File your ITR, download instant e-PAN, check TDS credits (Form 26AS/AIS), and track refund status directly on the official tax portal.",
+        official_url: "https://www.incometax.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-epfo-uan-passbook-claim",
+        title: "EPFO Unified Portal — UAN Passbook, PF Transfer & Online Claim",
+        hub: "Banking & Loans",
+        category: "Taxes, PAN & EPFO",
+        provider: "EPFO (Ministry of Labour & Employment)",
+        price: "Free Govt Portal (Zero Agent Fee)",
+        tenure: "Ongoing Provident Fund & Pension Account",
+        network_or_spec: "Check PF balance passbook, update KYC/nominee, transfer & withdraw online",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "400001", "110001"],
+        summary: "Check your monthly EPF/EPS passbook, merge old PF accounts on job change, and submit advance or final withdrawal claims online.",
+        official_url: "https://unifiedportal-mem.epfindia.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+
+      // ==================== 5. UTILITIES & SOLAR ====================
+      {
+        id: "card-pm-surya-ghar",
+        title: "PM Surya Ghar: Muft Bijli Yojana (Rooftop Solar)",
+        hub: "Utilities & Solar",
+        category: "Rooftop Solar Subsidy",
+        provider: "MNRE, Govt of India",
+        price: "₹30,000 (1kW) • ₹60,000 (2kW) • ₹78,000 (3kW+)",
+        tenure: "25-Year Typical Panel Life / Net-Metering",
+        network_or_spec: "Empanelled vendors & DISCOM net-metering approval required",
+        region: "All India",
+        pincodes: ["625001", "600001", "641001", "380001", "560001"],
+        summary: "Compare 1kW, 2kW, and 3kW+ residential rooftop solar subsidy tiers, roof area needs, and empanelled vendor quotes.",
+        official_url: "https://pmsuryaghar.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-tangedco-domestic-tariff",
+        title: "Tamil Nadu Domestic Electricity Tariff Slabs (TANGEDCO)",
+        hub: "Utilities & Solar",
+        category: "Electricity Tariff Guide",
+        provider: "TANGEDCO / TNERC",
+        price: "First 100 Units Free • Bi-Monthly Slab Rates",
+        tenure: "Bi-Monthly (60-Day) Billing Cycle",
+        network_or_spec: "Compare 0–100, 101–200, 201–400, 401–500 & 500+ unit slabs",
+        region: "Tamil Nadu",
+        pincodes: ["625001", "600001", "641001", "620001"],
+        summary: "Understand bi-monthly unit slabs, free 100-unit domestic allowance, and when rooftop solar saves the highest slab charges.",
+        official_url: "https://www.tangedco.org",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-bbps-utility-bill-pay",
+        title: "Bharat Connect (BBPS) — Electricity, Water, Gas & Municipal Bills",
+        hub: "Utilities & Solar",
+        category: "Bill Payment & Utility Portals",
+        provider: "NPCI Bharat BillPay / Official DISCOMs",
+        price: "Zero Convenience Fee on Official Portals / Cashback via Apps",
+        tenure: "Monthly / Bi-Monthly Due Cycle",
+        network_or_spec: "Unified bill fetch & instant receipt for electricity, piped gas, water & property tax",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "400001", "110001"],
+        summary: "Compare official DISCOM portals (zero fee) with BBPS apps to avoid late penalties and track monthly utility receipts.",
+        official_url: "https://www.bharatbillpay.com",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-pm-ujjwala-lpg",
+        title: "Pradhan Mantri Ujjwala Yojana (LPG Connection & Refill)",
+        hub: "Utilities & Solar",
+        category: "Clean Cooking Fuel",
+        provider: "MoPNG / IOCL, BPCL, HPCL",
+        price: "Subsidised Connection + Targeted Refill Support",
+        tenure: "Ongoing Domestic LPG Supply",
+        network_or_spec: "14.2 kg or 5 kg DBC cylinder options via local gas distributors",
+        region: "All India",
+        pincodes: ["625001", "625531", "600001", "641001", "110001"],
+        summary: "Compare eligible household LPG connection support, cylinder size options, and local distributor delivery coverage.",
+        official_url: "https://www.pmuy.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-bee-star-appliances",
+        title: "BEE 5-Star vs. 3-Star AC, Refrigerator & Fan Power Savings",
+        hub: "Utilities & Solar",
+        category: "Energy-Efficient Appliances",
+        provider: "Bureau of Energy Efficiency (BEE)",
+        price: "Higher Upfront Price vs. Lower Monthly Electricity Bill",
+        tenure: "Annual / Multi-Year Appliance Running Cost",
+        network_or_spec: "Compare ISEER / Star rating & annual kWh power consumption",
+        region: "All India",
+        pincodes: ["625001", "600001", "641001", "560001", "400001"],
+        summary: "Compare upfront cost difference vs. annual electricity savings for high-run appliances like ACs, refrigerators, and BLDC fans.",
+        official_url: "https://www.beeindia.gov.in",
+        source_type: "official_baseline",
+        verified: true
+      },
+
+      // ==================== 6. HEALTHCARE & DIAGNOSTICS ====================
       {
         id: "card-janaushadhi",
         title: "Pradhan Mantri Bhartiya Janaushadhi Kendra",
         hub: "Healthcare & Diagnostics",
         category: "Generic Medicines",
         provider: "PMBI, Govt of India",
-        price: "50%–80% Lower MRP",
+        price: "50%–80% Lower than Branded MRP",
+        tenure: "Per Prescription / Purchase",
+        network_or_spec: "14,000+ Janaushadhi Kendras & 2,000+ generic medicines/surgicals",
         region: "All India",
-        pincodes: ["625001", "600001", "560001", "700001"],
-        summary: "Quality generic medicines and surgical essentials at affordable prices across 10,000+ kendras.",
+        pincodes: ["625001", "600001", "641001", "560001", "700001"],
+        summary: "Compare generic medicine & surgical prices against standard MRP across local Janaushadhi Kendras; follow doctor advice.",
         official_url: "https://janaushadhi.gov.in",
         source_type: "official_govt",
         verified: true
       },
+      {
+        id: "card-esanjeevani-telemedicine",
+        title: "eSanjeevani National Telemedicine OPD (Free Doctor Consult)",
+        hub: "Healthcare & Diagnostics",
+        category: "Telemedicine & OPD",
+        provider: "Ministry of Health & Family Welfare",
+        price: "Free Online Consultation",
+        tenure: "On-Demand / Scheduled OPD Hours",
+        network_or_spec: "General & specialist doctors + e-prescription generation",
+        region: "All India",
+        pincodes: ["625001", "600001", "641001", "560001", "110001"],
+        summary: "Free government tele-consultation for non-emergency medical advice and digital prescriptions without travel.",
+        official_url: "https://esanjeevani.mohfw.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-preventive-health-checkup",
+        title: "Full-Body Preventive Diagnostic Packages (NABL Labs)",
+        hub: "Healthcare & Diagnostics",
+        category: "Diagnostics & Lab Tests",
+        provider: "Govt Labs / NABL Accredited Private Labs",
+        price: "Free (Govt OPD/PHC) • Indicative Paid Lab Packages",
+        tenure: "One-Time / Annual Preventive Checkup",
+        network_or_spec: "CBC, HbA1c, Lipid, Thyroid, Liver & Kidney panels; NABL accreditation",
+        region: "All India",
+        pincodes: ["625001", "600001", "641001", "560001", "400001"],
+        summary: "Compare test parameter counts, NABL lab accreditation, fasting requirements, and home-collection fees.",
+        official_url: "https://www.nabl-india.org",
+        source_type: "official_baseline",
+        verified: true
+      },
+      {
+        id: "card-abha-digital-health-id",
+        title: "ABHA (Ayushman Bharat Health Account) Digital Health ID",
+        hub: "Healthcare & Diagnostics",
+        category: "Digital Health Records",
+        provider: "National Health Authority (ABDM)",
+        price: "Free 14-Digit Health ID",
+        tenure: "Lifetime Digital Health Record Linking",
+        network_or_spec: "Link prescriptions, lab reports & scan records across ABDM hospitals",
+        region: "All India",
+        pincodes: ["625001", "600001", "641001", "560001", "110001"],
+        summary: "Create a consent-driven ABHA ID to store and share diagnostic reports and prescriptions across participating clinics & hospitals.",
+        official_url: "https://abha.abdm.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-eraktkosh-blood-bank-emergency",
+        title: "e-RaktKosh Live Blood Bank Availability & 108/102 Ambulance",
+        hub: "Healthcare & Diagnostics",
+        category: "Emergency & Blood Banks",
+        provider: "Ministry of Health / State Health Mission",
+        price: "Free Emergency Ambulance (108) • Govt/Licensed Blood Bank Rates",
+        tenure: "24x7 Live Stock & Emergency Dispatch",
+        network_or_spec: "Real-time blood group stock across licensed blood banks + 108 ambulance",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "110001"],
+        summary: "Check real-time blood group availability by district/pincode on e-RaktKosh and access 24x7 state emergency medical ambulance services.",
+        official_url: "https://www.eraktkosh.in",
+        source_type: "official_govt",
+        verified: true
+      },
+
+      // ==================== 7. EDUCATION & SKILL ====================
+      {
+        id: "card-pm-vidyalaxmi-edu",
+        title: "PM Vidyalaxmi & National Scholarship Portal (NSP)",
+        hub: "Education & Skill",
+        category: "Scholarships & Education Finance",
+        provider: "MoE / National Scholarship Portal",
+        price: "Need- & Merit-Based Grants / Education Loan Support",
+        tenure: "Academic Year / Course Duration",
+        network_or_spec: "Central & state scholarships + interest subvention for eligible students",
+        region: "All India",
+        pincodes: ["625001", "600001", "641001", "560001", "110001"],
+        summary: "Compare central/state scholarships, interest subvention, and PM-Vidyalaxmi education loans by income and course stage.",
+        official_url: "https://scholarships.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-skill-india-pmkvy",
+        title: "Skill India Digital Hub & PMKVY 4.0 Free Certification",
+        hub: "Education & Skill",
+        category: "Skill Training & Certification",
+        provider: "MSDE / NSDC",
+        price: "Free Govt-Funded Training & Assessment",
+        tenure: "Short-Term (1–6 Months) Online & Center-Based",
+        network_or_spec: "IT, Electronics, Healthcare, EV, Retail & Green Jobs NSQF courses",
+        region: "All India",
+        pincodes: ["625001", "600001", "641001", "560001", "110001"],
+        summary: "Compare NSQF-aligned vocational courses, nearby training centers, online modules, and placement assistance.",
+        official_url: "https://www.skillindiadigital.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-tn-naan-mudhalvan",
+        title: "Naan Mudhalvan & TN Free Competitive Exam Coaching",
+        hub: "Education & Skill",
+        category: "Career & Exam Readiness",
+        provider: "Govt of Tamil Nadu",
+        price: "Free / Govt-Sponsored Student Programs",
+        tenure: "Semester / Exam Cycle",
+        network_or_spec: "Industry skill tracks, UPSC/TNPSC coaching & placement drives",
+        region: "Tamil Nadu",
+        pincodes: ["625001", "600001", "641001", "620001"],
+        summary: "Compare college skill tracks, language/coding modules, and state-supported competitive exam coaching programs.",
+        official_url: "https://www.naanmudhalvan.tn.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-swayam-nptel-courses",
+        title: "SWAYAM & NPTEL Online Degree / Certificate Courses",
+        hub: "Education & Skill",
+        category: "Online Courses & Certifications",
+        provider: "Ministry of Education / IITs & IISc",
+        price: "Free Course Learning • Nominal Exam Fee for Proctored Credit",
+        tenure: "4 / 8 / 12-Week Semester Courses",
+        network_or_spec: "Engineering, management, commerce, arts & credit-transferable courses",
+        region: "All India",
+        pincodes: ["625001", "600001", "641001", "560001", "110001"],
+        summary: "Compare self-paced/semester online courses from top Indian institutes with optional proctored certification exams.",
+        official_url: "https://swayam.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+
+      // ==================== 8. TRANSPORT & EV ====================
       {
         id: "card-pm-ev-drive",
         title: "PM E-DRIVE Electric Two-Wheeler Incentive",
         hub: "Transport & EV",
         category: "EV Subsidy",
         provider: "Ministry of Heavy Industries",
-        price: "Up to ₹10,000 Purchase Incentive",
+        price: "Demand Incentive per Eligible kWh / Vehicle Category",
+        tenure: "Upfront Purchase Incentive (Scheme Window)",
+        network_or_spec: "Approved e-2W models with battery warranty & safety norms",
         region: "All India",
-        pincodes: ["625001", "560001", "411001", "110001"],
-        summary: "Upfront demand incentive on eligible electric two-wheelers with advanced batteries.",
+        pincodes: ["625001", "641001", "560001", "411001", "110001"],
+        summary: "Compare eligible electric two-wheeler models, upfront incentive caps, battery warranty terms, and dealer/charging availability.",
         official_url: "https://pmedrive.heavyindustries.gov.in",
         source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-ev-vs-petrol-commute",
+        title: "Electric Scooter vs. Petrol Commuter (5-Year Running Cost)",
+        hub: "Transport & EV",
+        category: "EV vs. ICE Comparison",
+        provider: "OEMs / BEE / State Transport",
+        price: "Lower Cost/km (EV) vs. Higher Fuel/Service Cost (Petrol)",
+        tenure: "3–8 Year Battery Warranty / Daily Commute",
+        network_or_spec: "Compare real range, home vs. public charging & service intervals",
+        region: "All India",
+        pincodes: ["625001", "600001", "641001", "560001", "400001"],
+        summary: "Compare upfront price after incentives, battery warranty, and monthly electricity vs. petrol cost for daily commuters.",
+        official_url: "https://e-amrit.niti.gov.in",
+        source_type: "official_baseline",
+        verified: true
+      },
+      {
+        id: "card-tnstc-bus-pass",
+        title: "TNSTC / MTC Monthly & Student Bus Pass Options",
+        hub: "Transport & EV",
+        category: "Public Transit & Passes",
+        provider: "Govt of Tamil Nadu Transport Undertakings",
+        price: "Free (Eligible Women / Students) • Monthly Commuter Passes",
+        tenure: "Monthly / Academic Year Pass",
+        network_or_spec: "Ordinary city buses, town buses & monthly commuter pass options",
+        region: "Tamil Nadu",
+        pincodes: ["625001", "600001", "641001", "620001"],
+        summary: "Compare zero-ticket ordinary town bus travel for women, student concessions, and monthly commuter passes.",
+        official_url: "https://www.tnstc.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-irctc-rail-concessions-pass",
+        title: "Indian Railways Season Tickets (MST) & Senior/Divyang Support",
+        hub: "Transport & EV",
+        category: "Rail Commute & Passes",
+        provider: "Indian Railways / UTS",
+        price: "Monthly/Quarterly Season Ticket Discount vs. Single Fare",
+        tenure: "Monthly / Quarterly Suburban & Corridor Pass",
+        network_or_spec: "Daily rail commuters, students & eligible concession categories",
+        region: "All India",
+        pincodes: ["625001", "600001", "641001", "400001", "110001"],
+        summary: "Compare single-journey train tickets against Monthly Season Tickets (MST) and check eligible passenger concession categories.",
+        official_url: "https://www.irctc.co.in",
+        source_type: "official_baseline",
+        verified: true
+      },
+      {
+        id: "card-metro-digiyatra-smart-pass",
+        title: "Metro Rail Smart Card / QR Passes & DigiYatra Airport Entry",
+        hub: "Transport & EV",
+        category: "Public Transit & Passes",
+        provider: "CMRL / BMRCL / DMRC / DigiYatra",
+        price: "10%–20% Smart Card Discount • Free DigiYatra Paperless Gate",
+        tenure: "Per Trip / Monthly Commuter & Air Travel Pass",
+        network_or_spec: "Chennai, Bengaluru, Delhi, Hyderabad & Kochi Metro + DigiYatra airports",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "500001", "110001"],
+        summary: "Compare single QR tickets vs. discounted Metro Smart Cards and enable DigiYatra for faster contactless airport boarding.",
+        official_url: "https://chennaimetrorail.org",
+        source_type: "official_baseline",
+        verified: true
+      },
+      {
+        id: "card-eamrit-ev-charging-directory",
+        title: "e-Amrit National EV Charging Station Directory & Tariff Guide",
+        hub: "Transport & EV",
+        category: "EV Charging Stations",
+        provider: "NITI Aayog / Bureau of Energy Efficiency (BEE)",
+        price: "Public AC/DC Charging Tariff (₹8–₹22 / kWh Indicative)",
+        tenure: "Pay-Per-Use / Session-Based Public Charging",
+        network_or_spec: "CCS2, Type-2 AC, Bharat DC-001 & CHAdeMO chargers across highways & cities",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "400001", "110001"],
+        summary: "Locate public EV charging stations by city/highway, compare AC slow vs. DC fast charger connectors (CCS2/Type-2), and check state EV tariffs.",
+        official_url: "https://e-amrit.niti.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-tata-power-ez-charge",
+        title: "Tata Power EZ Charge — Pan-India & Highway EV Charging Network",
+        hub: "Transport & EV",
+        category: "EV Charging Stations",
+        provider: "Tata Power Renewable Energy",
+        price: "Pay-Per-kWh + App Wallet / Fleet Tariff Plans",
+        tenure: "On-Demand / RFID & Mobile App Session",
+        network_or_spec: "5,500+ public & semi-public chargers; 25kW–120kW DC fast & Type-2 AC",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "400001", "110001"],
+        summary: "Compare charger availability at malls, hotels, Tata dealerships & highway corridors; verify CCS2 fast-charger kW rating & per-unit tariff.",
+        official_url: "https://www.tatapower.com/ezcharge",
+        source_type: "official_baseline",
+        verified: true
+      },
+      {
+        id: "card-zeon-statiq-relux-charging",
+        title: "Zeon, Relux & Statiq Fast EV Charging Networks (South & Pan-India)",
+        hub: "Transport & EV",
+        category: "EV Charging Stations",
+        provider: "Zeon Charging / Relux Electric / Statiq / ChargeZone",
+        price: "₹14–₹24 / kWh (DC Fast) • ₹10–₹15 / kWh (AC)",
+        tenure: "Pay-As-You-Go / Roaming Network Apps",
+        network_or_spec: "High-speed 30kW–240kW CCS2 highway hubs across TN, KA, KL, MH & Delhi NCR",
+        region: "Tamil Nadu",
+        pincodes: ["600001", "625001", "641001", "620001", "560001"],
+        summary: "Compare highway DC fast-charging hubs across Chennai, Madurai, Coimbatore, Trichy & Bengaluru; check live bay status, amenity stops & GST tariff.",
+        official_url: "https://zeoncharging.com",
+        source_type: "official_baseline",
+        verified: true
+      },
+      {
+        id: "card-petrol-fuel-stations-loyalty",
+        title: "Petrol, Diesel & CNG Stations — Price & Fleet/Loyalty Programs",
+        hub: "Transport & EV",
+        category: "Fuel & CNG Stations",
+        provider: "IndianOil (IOCL) / BPCL / HPCL / CGD Networks",
+        price: "Daily State Retail Fuel & CNG Tariff + 1%–5% Reward Points",
+        tenure: "Per Refill / Co-Branded Fuel Card & App Rewards",
+        network_or_spec: "IOCL XTRAREWARDS, BPCL SmartDrive, HP Pay & City Gas (CNG) pumps",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "400001", "110001"],
+        summary: "Compare daily city petrol/diesel/CNG rates, 24x7 highway pumps, air/PUC facilities, and loyalty cashback across IOCL, BPCL & HPCL.",
+        official_url: "https://iocl.com",
+        source_type: "official_baseline",
+        verified: true
+      },
+      {
+        id: "card-fastag-nhai-toll-pass",
+        title: "FASTag & NHAI Monthly / Local Toll Plaza Pass Comparison",
+        hub: "Transport & EV",
+        category: "Highway Tolls & FASTag",
+        provider: "IHMCL / NHAI / Issuing Banks",
+        price: "Standard Plaza Tariff vs. Local Non-Commercial Monthly Pass",
+        tenure: "Per Trip / Monthly Local Resident Pass",
+        network_or_spec: "Valid across National & State Highway plazas; local pass within 20 km radius",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "400001"],
+        summary: "Compare standard single/return toll rates against discounted monthly local passes for residents living within 20 km of an NHAI toll plaza.",
+        official_url: "https://ihmcl.co.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-parivahan-vahan-sarathi",
+        title: "Parivahan (Vahan & Sarathi) — RC, DL, Challan & Fitness Check",
+        hub: "Transport & EV",
+        category: "RTO & Vehicle Services",
+        provider: "MoRTH, Govt of India",
+        price: "Official Govt RTO Fee Schedule (Zero Middleman Markup)",
+        tenure: "Per Service / 15–20 Year Registration & DL Validity",
+        network_or_spec: "Pending e-Challan lookup, RC transfer, hypothecation removal & NOC",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "400001", "110001"],
+        summary: "Verify vehicle RC status, pending traffic challans, and bank hypothecation before buying a used or bank-auctioned car.",
+        official_url: "https://parivahan.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-live-map-navigation-india",
+        title: "Live Map, Traffic & Navigation — Google Maps, Mappls & OpenStreetMap",
+        hub: "Transport & EV",
+        category: "Live Maps & Navigation",
+        provider: "Google Maps / Mappls (MapmyIndia) / OpenStreetMap",
+        price: "Free Public Live Map & Turn-by-Turn Navigation",
+        tenure: "24x7 Real-Time GPS, Traffic & Route Updates",
+        network_or_spec: "Live traffic, EV chargers, petrol pumps, hospitals, speed cameras & DigiPIN/eLoc",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "400001", "110001"],
+        summary: "Open live city and highway maps for real-time traffic, route distance, toll estimates, nearby EV charging stations, and fuel pumps.",
+        official_url: "https://www.google.com/maps",
+        source_type: "official_baseline",
+        verified: true
+      },
+
+      // ==================== 9. BUSINESS & FRANCHISE ====================
+      {
+        id: "card-amul-parlour-franchise",
+        title: "Amul Preferred Outlet & Ice Cream Scooping Parlour Franchise",
+        hub: "Business & Franchise",
+        category: "Food & Dairy Franchise",
+        provider: "GCMMF (Amul)",
+        price: "₹2L – ₹6L Indicative Setup (Refundable Security Deposit Included)",
+        tenure: "Zero Royalty / Gross Margin 2.5%–20% by Product",
+        network_or_spec: "100–300 sq.ft. ground-floor shop in high-footfall residential/market area",
+        region: "All India",
+        pincodes: ["625001", "600001", "641001", "560001", "400001", "110001"],
+        summary: "Compare Amul Preferred Outlet (₹2L) vs. Scooping Parlour (₹6L) formats. Zero royalty, zero profit sharing; apply strictly on Amul's official site.",
+        official_url: "https://amul.com/m/amul-parlour",
+        source_type: "official_baseline",
+        verified: true
+      },
+      {
+        id: "card-courier-logistics-franchise",
+        title: "Courier & Parcel Hub Franchise (DTDC, Delhivery, Blue Dart, India Post)",
+        hub: "Business & Franchise",
+        category: "Courier & Logistics Franchise",
+        provider: "DTDC / Delhivery / Shadowfax / India Post",
+        price: "₹50,000 – ₹3L Indicative Setup & Security Deposit",
+        tenure: "1–3 Year Agreement • Commission per Parcel/Booking",
+        network_or_spec: "150–400 sq.ft. ground-floor space, PC, printer & delivery staff",
+        region: "All India",
+        pincodes: ["625001", "600001", "641001", "560001", "400001", "110001"],
+        summary: "Compare pin-code booking & last-mile delivery partner models across major Indian courier networks; verify exclusivity radius before signing.",
+        official_url: "https://www.dtdc.in/franchisee.asp",
+        source_type: "official_baseline",
+        verified: true
+      },
+      {
+        id: "card-ev-charging-station-franchise",
+        title: "Public EV Charging Station Dealership / Host Franchise",
+        hub: "Business & Franchise",
+        category: "EV Charging Franchise",
+        provider: "Tata Power EZ Charge / Zeon / Statiq / ChargeZone",
+        price: "₹2L (AC Host) to ₹15L–₹35L+ (DC Fast Hub) Indicative",
+        tenure: "Revenue-Share / Pay-Per-kWh • 3–5 Year ROI Horizon",
+        network_or_spec: "2–4 parking bays, dedicated 3-phase LT/HT power & highway/mall frontage",
+        region: "All India",
+        pincodes: ["625001", "600001", "641001", "560001", "400001"],
+        summary: "Compare land-host revenue-share vs. CAPEX dealer-owned EV fast-charging hubs; verify state DISCOM EV tariff and charger uptime SLA.",
+        official_url: "https://www.tatapower.com/ezcharge",
+        source_type: "official_baseline",
+        verified: true
+      },
+      {
+        id: "card-pharmacy-diagnostic-franchise",
+        title: "Pharmacy & Diagnostic Collection Center Franchise",
+        hub: "Business & Franchise",
+        category: "Healthcare & Pharmacy Franchise",
+        provider: "Apollo Pharmacy / MedPlus / Janaushadhi / Dr Lal PathLabs / Thyrocare",
+        price: "₹1L–₹5L (Lab Collection) • ₹10L–₹25L (Pharmacy) Indicative",
+        tenure: "3–5 Year Franchise Term • Margin / Test-Share Model",
+        network_or_spec: "150–400 sq.ft. commercial shop; Drug License & registered pharmacist for pharmacy",
+        region: "All India",
+        pincodes: ["625001", "600001", "641001", "560001", "400001", "110001"],
+        summary: "Compare low-investment diagnostic sample collection centers against branded & Janaushadhi generic pharmacy retail outlets.",
+        official_url: "https://janaushadhi.gov.in",
+        source_type: "official_baseline",
+        verified: true
+      },
+      {
+        id: "card-grocery-supermarket-franchise",
+        title: "Grocery, Supermarket & Quick-Retail Franchise Opportunities",
+        hub: "Business & Franchise",
+        category: "Retail & Grocery Franchise",
+        provider: "Reliance Smart Point / Kirana King / 7-Eleven / Super99",
+        price: "₹5L – ₹30L Indicative Setup & Inventory Deposit",
+        tenure: "3–5 Year Retail Agreement • Margin on FMCG/Staples",
+        network_or_spec: "300–1,500 sq.ft. ground-floor retail space in residential catchment",
+        region: "All India",
+        pincodes: ["625001", "600001", "641001", "560001", "400001"],
+        summary: "Compare convenience store, mini-mart, and value retail franchise formats on inventory support, billing software, and net margin.",
+        official_url: "https://www.franchiseindia.com",
+        source_type: "official_baseline",
+        verified: true
+      },
+      {
+        id: "card-csc-esevai-bank-csp",
+        title: "Govt CSC (Common Service Centre), TN e-Sevai & Bank CSP / BC",
+        hub: "Business & Franchise",
+        category: "Govt & Banking Kiosk",
+        provider: "CSC e-Governance / TNeGA / PSU & Private Banks",
+        price: "Low Setup (₹50,000 – ₹1.5L for PC, Printer, Biometric & Shop)",
+        tenure: "Authorized Service Center • Commission per Transaction",
+        network_or_spec: "Certificates, bill payments, Aadhaar/PAN, insurance & mini-ATM cash withdrawal",
+        region: "All India",
+        pincodes: ["625001", "600001", "641001", "560001", "110001"],
+        summary: "Official digital citizen & banking correspondent kiosk models with zero hefty brand franchise fees; apply only via official govt/bank portals.",
+        official_url: "https://register.csc.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-education-preschool-franchise",
+        title: "Preschool, Computer Training & Skill Center Franchise",
+        hub: "Business & Franchise",
+        category: "Education & Coaching Franchise",
+        provider: "Kidzee / EuroKids / NIIT / Aptech / NSDC Partners",
+        price: "₹5L – ₹20L Indicative (Preschool / Skill Center)",
+        tenure: "3–5 Year Agreement • Curriculum Fee / Royalty Model",
+        network_or_spec: "1,000–2,000 sq.ft. (ground floor preferred for preschool) + trained faculty",
+        region: "All India",
+        pincodes: ["625001", "600001", "641001", "560001", "400001"],
+        summary: "Compare curriculum support, territory exclusivity, teacher training, and seasonal admission cashflow before signing an education franchise.",
+        official_url: "https://www.franchiseindia.com",
+        source_type: "official_baseline",
+        verified: true
+      },
+      {
+        id: "card-franchise-india-directory",
+        title: "Franchise India & FranchiseBazar — Verified Multi-Brand Directory",
+        hub: "Business & Franchise",
+        category: "Franchise Directories & Aggregators",
+        provider: "Franchise India / FranchiseBazar",
+        price: "Free Browsing (Compare ₹1L to ₹1 Cr+ Brands)",
+        tenure: "Brand-Specific Agreements & Royalty Schedules",
+        network_or_spec: "Filter by investment budget, F&B, retail, auto, EV, education & healthcare",
+        region: "All India",
+        pincodes: ["625001", "600001", "641001", "560001", "400001", "110001"],
+        summary: "Discover and shortlist 1,000+ Indian & global franchise brands; always cross-verify fees & legal agreements directly with the parent brand.",
+        official_url: "https://www.franchiseindia.com",
+        source_type: "official_baseline",
+        verified: true
+      },
+      {
+        id: "card-udyam-msme-registration",
+        title: "Udyam Registration (Official Free Govt MSME Certificate)",
+        hub: "Business & Franchise",
+        category: "Business Registration & Licensing",
+        provider: "Ministry of MSME, Govt of India",
+        price: "₹0 (100% Free Official Govt Portal)",
+        tenure: "Lifetime Validity (Update Turnover/Investment Yearly)",
+        network_or_spec: "Unlocks MUDRA/CGTMSE loans, govt tender benefits & MSME subsidies",
+        region: "All India",
+        pincodes: ["625001", "600001", "641001", "560001", "400001", "110001"],
+        summary: "Register any new shop, franchise, or small business free on the official Udyam portal to qualify for bank credit and state subsidies.",
+        official_url: "https://udyamregistration.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-gem-seller-portal",
+        title: "GeM (Government e-Marketplace) — Become a Govt Supplier / Seller",
+        hub: "Business & Franchise",
+        category: "B2G & Seller Opportunities",
+        provider: "Ministry of Commerce & Industry, Govt of India",
+        price: "Free Registration (Caution Money Slab by Turnover)",
+        tenure: "Ongoing Central & State Govt Tender Access",
+        network_or_spec: "Sell products or services directly to ministries, PSUs, railways & defence",
+        region: "All India",
+        pincodes: ["625001", "600001", "641001", "560001", "400001", "110001"],
+        summary: "Direct B2G procurement platform for Indian businesses, MSMEs, startups & distributors with transparent online billing and payment terms.",
+        official_url: "https://gem.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+
+      // ==================== 10. REAL ESTATE & PROPERTY ====================
+      {
+        id: "card-tn-rera-check",
+        title: "TNRERA — Verify Registered Flats, Plots & Builder Projects",
+        hub: "Real Estate & Property",
+        category: "RERA Project Verification",
+        provider: "Tamil Nadu Real Estate Regulatory Authority",
+        price: "Free Public Verification",
+        tenure: "Before Paying Booking Advance",
+        network_or_spec: "Check RERA number, sanctioned layout, completion date & complaints",
+        region: "Tamil Nadu",
+        pincodes: ["600001", "625001", "641001", "620001"],
+        summary: "Verify builder registration, approved floor plans, and project status on the official TNRERA portal before buying any plot or apartment.",
+        official_url: "https://rera.tn.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-tnreginet-ec-guideline",
+        title: "TNREGINET — Encumbrance Certificate (EC) & Guideline Value",
+        hub: "Real Estate & Property",
+        category: "EC & Land Records",
+        provider: "Registration Department, Govt of Tamil Nadu",
+        price: "Free Online EC Search & Guideline Value",
+        tenure: "30-Year Title History Check Recommended",
+        network_or_spec: "Online EC view, stamp duty & registration fee calculator, document status",
+        region: "Tamil Nadu",
+        pincodes: ["600001", "625001", "641001", "620001"],
+        summary: "Check ownership transfer history, loans/mortgages on a property, and official street guideline value before signing a sale deed.",
+        official_url: "https://tnreginet.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-tn-eservices-patta-chitta",
+        title: "Tamil Nadu e-Services — Patta / Chitta & FMB Sketch Lookup",
+        hub: "Real Estate & Property",
+        category: "EC & Land Records",
+        provider: "Revenue & Disaster Management Dept, TN",
+        price: "Free Online Verification",
+        tenure: "Instant Digital Land Record Check",
+        network_or_spec: "Verify Patta owner name, survey number, land classification & FMB boundary",
+        region: "Tamil Nadu",
+        pincodes: ["625001", "625531", "600001", "641001", "620001"],
+        summary: "Cross-check official Patta/Chitta and A-Register extracts to confirm agricultural or residential land ownership before purchase.",
+        official_url: "https://eservices.tn.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-pan-india-rera-directory",
+        title: "State RERA Portals (Maharashtra, Karnataka, Telangana, Delhi NCR)",
+        hub: "Real Estate & Property",
+        category: "RERA Project Verification",
+        provider: "MoHUA / State RERA Authorities",
+        price: "Free Public Lookup",
+        tenure: "Mandatory Before Project Marketing",
+        network_or_spec: "MahaRERA, K-RERA, TS-RERA & state complaint filing portals",
+        region: "All India",
+        pincodes: ["400001", "560001", "500001", "110001", "380001"],
+        summary: "Always check the official state RERA registry to verify promoter track record, escrow compliance, and legal approvals.",
+        official_url: "https://mohua.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+
+      // ==================== 11. JOBS & EXAMS ====================
+      {
+        id: "card-ncs-national-career-service",
+        title: "National Career Service (NCS) — Govt & Private Jobs Portal",
+        hub: "Jobs & Exams",
+        category: "Job Portals",
+        provider: "Ministry of Labour & Employment, Govt of India",
+        price: "₹0 (100% Free Registration)",
+        tenure: "Ongoing Job Fairs & Listings",
+        network_or_spec: "Verified private jobs, state employment exchanges, career counselling & resume tools",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "400001", "110001"],
+        summary: "Free official national job portal connecting freshers, graduates, and skilled workers directly with verified employers and job fairs.",
+        official_url: "https://www.ncs.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-apprenticeship-india-naps",
+        title: "Apprenticeship India (NAPS) — Paid On-the-Job Training",
+        hub: "Jobs & Exams",
+        category: "Apprenticeships & Internships",
+        provider: "MSDE, Govt of India",
+        price: "Free Application • Monthly Stipend Paid",
+        tenure: "6 to 24 Months Paid Apprenticeship",
+        network_or_spec: "ITI, Diploma, Engineering, Graduate & service-sector corporate apprenticeships",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "400001", "110001"],
+        summary: "Find paid govt-approved apprenticeship openings with monthly stipends and official certification across Indian industries.",
+        official_url: "https://www.apprenticeshipindia.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-ssc-upsc-central-exams",
+        title: "SSC & UPSC — Official Central Government Exam Portals",
+        hub: "Jobs & Exams",
+        category: "Govt Exams",
+        provider: "Staff Selection Commission / UPSC",
+        price: "Low Exam Fee (Exemptions Apply)",
+        tenure: "Annual Notification Calendar",
+        network_or_spec: "CGL, CHSL, MTS, GD, Civil Services, NDA, CDS & Engineering Services",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "400001", "110001"],
+        summary: "Check official recruitment notifications, syllabus, admit cards, and results directly—never rely on unverified WhatsApp forwards.",
+        official_url: "https://ssc.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-tnpsc-tamil-nadu-exams",
+        title: "TNPSC — Tamil Nadu Public Service Commission Exams & Results",
+        hub: "Jobs & Exams",
+        category: "Govt Exams",
+        provider: "Tamil Nadu Public Service Commission",
+        price: "Nominal OTR & Exam Fee (Concessions Apply)",
+        tenure: "Annual Planner (Group 1, 2, 2A, 4, VAO)",
+        network_or_spec: "One-Time Registration (OTR), official notifications, hall tickets & answer keys",
+        region: "Tamil Nadu",
+        pincodes: ["600001", "625001", "641001", "620001"],
+        summary: "Official portal for Tamil Nadu state government job notifications, annual exam calendar, and verified selection lists.",
+        official_url: "https://www.tnpsc.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+
+      // ==================== 12. CONSUMER RIGHTS, CYBER SAFETY & HELPLINES ====================
+      {
+        id: "card-cybercrime-1930-portal",
+        title: "National Cyber Crime Reporting Portal & 1930 Fraud Helpline",
+        hub: "Consumer Rights & Cyber Safety",
+        category: "Cyber Crime Reporting",
+        provider: "Ministry of Home Affairs (I4C), Govt of India",
+        price: "Free 24x7 Emergency Helpline (Dial 1930)",
+        tenure: "Report Immediately (Golden Hour Freeze)",
+        network_or_spec: "UPI, bank transfer, OTP, job scam, sextortion & social media fraud",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "400001", "110001"],
+        summary: "Dial 1930 immediately if money is debited by fraudsters so banks can attempt to freeze the funds in transit.",
+        official_url: "https://cybercrime.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-sanchar-saathi-ceir",
+        title: "Sanchar Saathi / CEIR — Block Lost Phone & Check SIMs in Your Name",
+        hub: "Consumer Rights & Cyber Safety",
+        category: "Mobile & SIM Safety",
+        provider: "Dept. of Telecommunications (DoT), Govt of India",
+        price: "Free Official Service",
+        tenure: "Instant IMEI Block / SIM Audit",
+        network_or_spec: "CEIR phone blocking, TAFCOP active SIM check & Chakshu spam reporting",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "400001", "110001"],
+        summary: "Block stolen/lost phones across all Indian telecom networks and check how many mobile numbers are issued under your ID.",
+        official_url: "https://sancharsaathi.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-national-consumer-helpline-1915",
+        title: "National Consumer Helpline (NCH 1915) — Refunds, Warranty & Billing",
+        hub: "Consumer Rights & Cyber Safety",
+        category: "Consumer Rights & Complaints",
+        provider: "Dept. of Consumer Affairs, Govt of India",
+        price: "Free Grievance Filing (Dial 1915 / WhatsApp)",
+        tenure: "Pre-Litigation Dispute Resolution",
+        network_or_spec: "E-commerce refunds, defective products, telecom, banking & airline issues",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "400001", "110001"],
+        summary: "File official consumer complaints free against brands, delivery apps, or service providers before escalating to consumer court.",
+        official_url: "https://consumerhelpline.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-rbi-sachet-illegal-loan-apps",
+        title: "RBI Sachet Portal — Report Illegal Loan Apps & Deposit Scams",
+        hub: "Consumer Rights & Cyber Safety",
+        category: "Financial Fraud Check",
+        provider: "Reserve Bank of India (RBI) & SLCC",
+        price: "Free Public Verification & Reporting",
+        tenure: "24x7 Online Complaint Submission",
+        network_or_spec: "Verify regulated NBFC/banks, report Ponzi schemes & illegal loan app harassment",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "400001", "110001"],
+        summary: "Check whether a finance company or deposit scheme is legally registered and report unauthorized lending apps directly to regulators.",
+        official_url: "https://sachet.rbi.org.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-helpline-112-emergency",
+        title: "112 ERSS — All-in-One National Emergency Response Helpline",
+        hub: "Consumer Rights & Cyber Safety",
+        category: "Emergency Helplines",
+        provider: "Ministry of Home Affairs, Govt of India",
+        price: "Free 24x7 Toll-Free (Dial 112)",
+        tenure: "Immediate Police, Fire & Ambulance Dispatch",
+        network_or_spec: "Single Pan-India emergency number + 112 India SOS mobile app",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "400001", "110001"],
+        summary: "Dial 112 anywhere in India for urgent Police, Fire, Medical, or Women's Safety dispatch.",
+        official_url: "https://112.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-helpline-181-1091-women",
+        title: "Women Helpline (181 / 1091) & NCW Complaint Portal",
+        hub: "Consumer Rights & Cyber Safety",
+        category: "Women & Child Helplines",
+        provider: "MWCD / National Commission for Women (Govt of India)",
+        price: "Free 24x7 Toll-Free (Dial 181 or 1091)",
+        tenure: "24x7 Emergency, Legal & Shelter Support",
+        network_or_spec: "Domestic violence, harassment, rescue, counselling & One Stop Centre referral",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "400001", "110001"],
+        summary: "24x7 confidential government helpline for women in distress; dial 181 (all-India) or 1091 (Women Police), or file complaints online with NCW.",
+        official_url: "https://www.ncw.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-helpline-1098-childline",
+        title: "Childline India (1098) — Child Protection & Rescue Helpline",
+        hub: "Consumer Rights & Cyber Safety",
+        category: "Women & Child Helplines",
+        provider: "MWCD / Mission Vatsalya (Govt of India)",
+        price: "Free 24x7 Toll-Free (Dial 1098)",
+        tenure: "24x7 Child Emergency Response",
+        network_or_spec: "Missing children, child labour, abuse, medical aid & shelter support",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "400001", "110001"],
+        summary: "Official 24x7 national helpline integrated with 112 for protecting children in distress anywhere across India.",
+        official_url: "https://wcd.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-helpline-14567-elderline",
+        title: "Elder Line (14567) — National Helpline for Senior Citizens",
+        hub: "Consumer Rights & Cyber Safety",
+        category: "Elderly & Senior Support",
+        provider: "Ministry of Social Justice & Empowerment (Govt of India)",
+        price: "Free Toll-Free (Dial 14567 • 8 AM – 8 PM)",
+        tenure: "7 Days a Week Support",
+        network_or_spec: "Pension & legal guidance, abuse intervention, shelter & emotional support",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "400001", "110001"],
+        summary: "Dedicated national helpline providing free guidance, rescue support, and welfare info for senior citizens and their families.",
+        official_url: "https://elderline.dosje.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-helpline-14416-telemanas",
+        title: "Tele-MANAS (14416) — Govt 24x7 Mental Health Helpline",
+        hub: "Consumer Rights & Cyber Safety",
+        category: "Mental Health & NGO Helplines",
+        provider: "Ministry of Health & Family Welfare (NIMHANS)",
+        price: "Free 24x7 Toll-Free (Dial 14416 or 1-800-891-4416)",
+        tenure: "24x7 Confidential Multilingual Support",
+        network_or_spec: "Available in 20+ Indian languages; trained counsellors & psychiatrists",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "400001", "110001"],
+        summary: "Free, confidential national mental health tele-counselling service for stress, anxiety, depression, or emotional crisis.",
+        official_url: "https://telemanas.mohfw.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-helpline-verified-ngos",
+        title: "Vandrevala Foundation & HelpAge India — Verified NGO Support",
+        hub: "Consumer Rights & Cyber Safety",
+        category: "Mental Health & NGO Helplines",
+        provider: "Vandrevala Foundation / HelpAge India (Verified NGOs)",
+        price: "Free Confidential Support",
+        tenure: "24x7 Crisis Line / Senior Care Programs",
+        network_or_spec: "Mental health crisis counselling (+91 9999 666 555) & elderly care advocacy",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "400001", "110001"],
+        summary: "Trusted non-government support options complementing govt helplines for mental health crisis counselling and senior citizen care.",
+        official_url: "https://www.vandrevalafoundation.com",
+        source_type: "official_baseline",
+        verified: true
+      },
+      {
+        id: "card-nalsa-legal-aid-rti",
+        title: "NALSA Free Legal Aid (15100), Tele-Law & RTI Online",
+        hub: "Consumer Rights & Cyber Safety",
+        category: "Legal Aid & RTI",
+        provider: "NALSA / Dept. of Justice / DoPT, Govt of India",
+        price: "Free Legal Aid (Eligible Citizens) • ₹10 Official RTI Fee",
+        tenure: "24x7 Legal Helpline & 30-Day RTI Response",
+        network_or_spec: "Dial 15100 for free lawyer/Lok Adalat; file Right to Information online",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "400001", "110001"],
+        summary: "Get free legal advice for eligible citizens via NALSA (15100) / Tele-Law and file official RTI requests on rtionline.gov.in.",
+        official_url: "https://rtionline.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-helpline-139-1033-1077",
+        title: "Railway (139), NHAI Highway (1033) & Disaster (1077) Helplines",
+        hub: "Consumer Rights & Cyber Safety",
+        category: "Emergency Helplines",
+        provider: "Indian Railways / NHAI / NDMA, Govt of India",
+        price: "Free 24x7 Toll-Free (139 / 1033 / 1077 / 1078)",
+        tenure: "24x7 Travel & Disaster Emergency Support",
+        network_or_spec: "139 Rail Madad • 1033 Highway Ambulance/Tow • 1077/1078 Flood & Disaster Control",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "400001", "110001"],
+        summary: "Essential travel and emergency numbers: dial 139 for train complaints/security, 1033 for highway breakdowns/accidents, and 1077 for district disaster control.",
+        official_url: "https://railmadad.indianrailways.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+
+      // ==================== 13. TRAVEL, HOTELS & DINING ====================
+      {
+        id: "card-star-hotels-near-me",
+        title: "3, 4 & 5-Star Hotels by City & Pincode — Live Price Compare",
+        hub: "Travel, Hotels & Dining",
+        category: "Star Hotels",
+        provider: "Booking.com / MakeMyTrip / Agoda / Goibibo",
+        price: "₹2,500–₹18,000+ / night (Indicative 3★–5★)",
+        tenure: "Per Night / Flexible Cancellation Check",
+        network_or_spec: "Compare GST, breakfast inclusion, parking & free cancellation",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "400001", "110001", "500001"],
+        summary: "Compare 3-star, 4-star, and 5-star business & family hotels by city/pincode; always check final GST-inclusive tariff before booking.",
+        official_url: "https://www.booking.com",
+        source_type: "official_baseline",
+        verified: true
+      },
+      {
+        id: "card-resorts-homestays-compare",
+        title: "Hill, Beach & Eco Resorts / Verified Homestays",
+        hub: "Travel, Hotels & Dining",
+        category: "Resorts & Homestays",
+        provider: "MakeMyTrip / Agoda / Airbnb / NIDHI (Govt)",
+        price: "₹3,000–₹25,000+ / night (Indicative Weekend/Peak)",
+        tenure: "Per Night / Package Meals (MAP/AP)",
+        network_or_spec: "Ooty, Kodaikanal, Munnar, Coorg, Goa, Mahabalipuram & pan-India resorts",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "682001", "403001"],
+        summary: "Compare resort packages, meal plans (breakfast vs. all meals), and guest reviews across verified hill, beach, and heritage stays.",
+        official_url: "https://www.agoda.com",
+        source_type: "official_baseline",
+        verified: true
+      },
+      {
+        id: "card-restaurants-cafes-near-me",
+        title: "Top-Rated Restaurants, Veg/Family Dining & Cafes Near You",
+        hub: "Travel, Hotels & Dining",
+        category: "Restaurants & Cafes",
+        provider: "Google Maps / Zomato / Swiggy Dineout / EazyDiner",
+        price: "₹300–₹2,500+ for two (Indicative Menu Range)",
+        tenure: "Dine-In / Table Reserve / Live Rating Check",
+        network_or_spec: "Filter by pure veg, family dining, South/North Indian, parking & ratings",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "400001", "110001"],
+        summary: "Compare live customer ratings, menu prices, pure-veg & family seating options, and table discounts near your current pincode or city.",
+        official_url: "https://www.google.com/maps/search/restaurants+near+me",
+        source_type: "official_baseline",
+        verified: true
+      },
+      {
+        id: "card-ttdc-ktdc-govt-tourism-stays",
+        title: "Govt Tourism Hotels & Resorts — TTDC (TN), KTDC, ITDC & MTDC",
+        hub: "Travel, Hotels & Dining",
+        category: "Govt Tourism Stays",
+        provider: "Tamil Nadu Tourism (TTDC) / State Tourism Corps",
+        price: "₹1,200–₹6,500 / night (Official Govt Tariff)",
+        tenure: "Online Room & Tour Package Booking",
+        network_or_spec: "Prime locations in Madurai, Ooty, Kodaikanal, Rameswaram, Kanyakumari & India",
+        region: "Tamil Nadu",
+        pincodes: ["600001", "625001", "641001", "620001"],
+        summary: "Transparent government-run hotels, boat houses, and temple/hill tour packages with fixed tariffs and zero dynamic surge surprises.",
+        official_url: "https://www.ttdc.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-live-map-hotels-resorts-search",
+        title: "Live Map Search — Nearby Star Hotels, Resorts & Dining (Google Maps / Mappls)",
+        hub: "Travel, Hotels & Dining",
+        category: "Live Location Discovery",
+        provider: "Google Maps / Mappls (MapmyIndia)",
+        price: "Free Real-Time Map & Distance Lookup",
+        tenure: "24x7 Live GPS, Photos, Reviews & Directions",
+        network_or_spec: "Instant nearby search for 3–5 star hotels, resorts, restaurants & EV stays",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "400001", "110001"],
+        summary: "Open live map discovery to check exact distance, recent guest photos, parking, and directions for hotels, resorts, and dining around you.",
+        official_url: "https://www.google.com/maps/search/star+hotels+and+resorts+near+me",
+        source_type: "official_baseline",
+        verified: true
+      },
+      {
+        id: "card-ttd-tirupati-darshan",
+        title: "TTD Tirupati Balaji — Special Entry Darshan (₹300), Seva & Accommodation",
+        hub: "Travel, Hotels & Dining",
+        category: "Temple Darshan & Worship",
+        provider: "Tirumala Tirupati Devasthanams (Official Trust)",
+        price: "₹0 (Sarva Darshan) • ₹300 (Special Entry Darshan)",
+        tenure: "Advance Monthly Quota Release • Timed Slot",
+        network_or_spec: "Original Photo ID mandatory • Traditional dress code required",
+        region: "Andhra Pradesh",
+        pincodes: ["517504", "517501", "600001"],
+        summary: "Book official Tirumala Darshan, Arjitha Seva, and Tirumala/Tirupati rooms strictly via the official TTD portal—avoid touts and fake sites.",
+        official_url: "https://ttdevasthanams.ap.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-tn-hrce-temple-booking",
+        title: "TN HR&CE Temples — Palani, Madurai Meenakshi, Rameswaram & Tiruchendur",
+        hub: "Travel, Hotels & Dining",
+        category: "Temple Darshan & Worship",
+        provider: "HR&CE Department, Govt of Tamil Nadu",
+        price: "Free Darshan • Official Special Darshan & Pooja Tickets",
+        tenure: "Online Slot / Advance Pooja & Prasadam Booking",
+        network_or_spec: "Covers 40,000+ TN temples incl. Palani, Madurai, Rameswaram & Samayapuram",
+        region: "Tamil Nadu",
+        pincodes: ["625001", "624601", "623526", "628215", "600001"],
+        summary: "Book official darshan tickets, Archana, Abhishekam, and Annadhanam donations directly on the Tamil Nadu HR&CE portal.",
+        official_url: "https://hrce.tn.gov.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-sabarimala-virtual-q",
+        title: "Sabarimala Ayyappa Swami — Official Virtual-Q Darshan Booking",
+        hub: "Travel, Hotels & Dining",
+        category: "Temple Darshan & Worship",
+        provider: "Travancore Devaswom Board / Kerala Police",
+        price: "Free Virtual-Q Pass (Official Govt Portal)",
+        tenure: "Seasonal Mandala-Makaravilakku & Monthly Pooja Slots",
+        network_or_spec: "ID proof mandatory; optional online Aravana/Appam & Kanikka booking",
+        region: "Kerala",
+        pincodes: ["689662", "689663", "600001", "625001"],
+        summary: "Reserve mandatory Sabarimala Virtual-Q darshan time slots, check crowd advisories, and verify Pamba parking/route updates officially.",
+        official_url: "https://sabarimalaonline.org",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-vaishno-devi-yatra-slip",
+        title: "Shri Mata Vaishno Devi — Official Yatra Parchi, Helicopter & Battery Car",
+        hub: "Travel, Hotels & Dining",
+        category: "Temple Darshan & Worship",
+        provider: "Shri Mata Vaishno Devi Shrine Board (Official)",
+        price: "Free Yatra Slip • Official Helicopter/Ropeway Tariff",
+        tenure: "Advance Online Slot & RFID Yatra Card",
+        network_or_spec: "Katra to Bhawan RFID registration, helicopter, battery car & dormitories",
+        region: "All India",
+        pincodes: ["182301", "180001", "110001"],
+        summary: "Book official Vaishno Devi Yatra registration, Katra–Sanjichhat helicopter, Bhawan accommodation, and Aarti passes directly.",
+        official_url: "https://www.maavaishnodevi.org",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-kashi-vishwanath-booking",
+        title: "Shri Kashi Vishwanath Dham — Sugam Darshan, Aarti & Boat Booking",
+        hub: "Travel, Hotels & Dining",
+        category: "Temple Darshan & Worship",
+        provider: "Shri Kashi Vishwanath Temple Trust (Govt of UP)",
+        price: "Free General Darshan • Official Sugam Darshan & Aarti Tariff",
+        tenure: "Advance Online Timed Slot",
+        network_or_spec: "Mangala Aarti, Saptarshi Aarti, Rudrabhishek & Sugam Darshan passes",
+        region: "All India",
+        pincodes: ["221001", "110001"],
+        summary: "Reserve official Kashi Vishwanath Sugam Darshan, daily Aarti tickets, and authorised Rudrabhishek slots without middleman fees.",
+        official_url: "https://www.shrikashivishwanath.org",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-somnath-mahakaleshwar-booking",
+        title: "Somnath & Mahakaleshwar Jyotirlinga — Official Pooja & Darshan Booking",
+        hub: "Travel, Hotels & Dining",
+        category: "Temple Darshan & Worship",
+        provider: "Shree Somnath Trust / Mahakaleshwar Mandir Samiti",
+        price: "Free Darshan • Official Trust Pooja & Guest House Tariff",
+        tenure: "Online Booking Window (Bhasma Aarti Advance Slot)",
+        network_or_spec: "Official trust pooja booking, guest houses & e-Prasadam delivery",
+        region: "Gujarat",
+        pincodes: ["362268", "456001", "380001"],
+        summary: "Book official darshan, Aarti slots, and trust guest house stays directly through Shree Somnath Trust & Mahakaleshwar official portals.",
+        official_url: "https://somnath.org",
+        source_type: "official_govt",
+        verified: true
+      },
+
+      // ==================== 14. HOME, GROCERY & EVENTS ====================
+      {
+        id: "card-home-services-repairs",
+        title: "Home Services & Repairs — AC, Electrician, Plumber & Pest Control",
+        hub: "Home, Grocery & Events",
+        category: "Home Services & Repairs",
+        provider: "Urban Company / NoBroker / Local Verified Pros",
+        price: "₹199–₹999 Indicative Inspection / Service Fee",
+        tenure: "Same-Day / Scheduled Doorstep Slot",
+        network_or_spec: "AC service, plumbing, electrical, RO repair, carpentry & deep cleaning",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "400001", "110001", "500001"],
+        summary: "Compare transparent rate cards, service warranties (30–90 days), and customer ratings before booking doorstep repairs.",
+        official_url: "https://www.urbancompany.com",
+        source_type: "official_baseline",
+        verified: true
+      },
+      {
+        id: "card-grocery-quick-commerce",
+        title: "Grocery & Daily Essentials — BigBasket, Blinkit, Zepto & JioMart",
+        hub: "Home, Grocery & Events",
+        category: "Grocery & Essentials Delivery",
+        provider: "BigBasket / Blinkit / Zepto / Swiggy Instamart / JioMart",
+        price: "MRP Discounts + Handling / Delivery Fee Compare",
+        tenure: "10-Min Instant Delivery vs. Next-Day Scheduled Slot",
+        network_or_spec: "Fresh vegetables, milk, staples, household & personal care by pincode",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "400001", "110001", "500001"],
+        summary: "Compare instant 10-minute delivery apps against scheduled bulk grocery baskets to save on handling fees and monthly staples.",
+        official_url: "https://www.bigbasket.com",
+        source_type: "official_baseline",
+        verified: true
+      },
+      {
+        id: "card-lpg-gas-refill-booking",
+        title: "LPG Cooking Gas Refill Booking — Indane, Bharatgas & HP Gas",
+        hub: "Home, Grocery & Events",
+        category: "LPG Gas & Fuel Delivery",
+        provider: "IndianOil (Indane) / BPCL (Bharatgas) / HPCL (HP Gas)",
+        price: "Official Monthly Regulated / Non-Subsidised Tariff",
+        tenure: "Official App / Missed-Call / WhatsApp Refill Booking",
+        network_or_spec: "14.2 kg domestic cylinder refill, safety inspection & subsidy e-KYC",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "400001", "110001"],
+        summary: "Book LPG refills directly through official oil company portals—no extra booking charge; verify subsidy credit and regulator safety.",
+        official_url: "https://mylpg.in",
+        source_type: "official_govt",
+        verified: true
+      },
+      {
+        id: "card-events-wedding-catering",
+        title: "Event, Marriage Hall (Kalyana Mandapam) & Catering Discovery",
+        hub: "Home, Grocery & Events",
+        category: "Events, Weddings & Catering",
+        provider: "WedMeGood / WeddingWire / Google Maps Local Venues",
+        price: "₹25,000–₹3L+ Hall Rent • Per-Plate Catering Compare",
+        tenure: "Muhurtham / Advance Date Booking",
+        network_or_spec: "AC/Non-AC marriage halls, party lawns, veg/non-veg caterers & priests",
+        region: "All India",
+        pincodes: ["600001", "625001", "641001", "560001", "400001", "110001"],
+        summary: "Compare hall seating capacity, parking, dining hall size, generator backup, and per-plate catering rates near your city/pincode.",
+        official_url: "https://www.google.com/maps/search/marriage+halls+near+me",
+        source_type: "official_baseline",
         verified: true
       }
     ];
@@ -598,6 +2342,11 @@
       renderCards();
     }
 
+    function getWhatsAppShareUrl(card) {
+      const text = `TickRight ✓ All-n-1 — ${card.title}\nRate/Benefit: ${card.price}\nProvider: ${card.provider}\nCompare & Links: https://tickright.github.io/TickRight/`;
+      return `https://wa.me/?text=${encodeURIComponent(text)}`;
+    }
+
     function renderCards() {
       const query = document.getElementById("searchInput").value.trim().toLowerCase();
       const region = document.getElementById("regionSelect").value;
@@ -613,7 +2362,7 @@
         }
 
         if (query) {
-          const hay = `${card.title} ${card.provider} ${card.category} ${card.hub} ${card.summary} ${card.region}`.toLowerCase();
+          const hay = `${card.title} ${card.provider} ${card.category} ${card.hub} ${card.tenure || ""} ${card.network_or_spec || ""} ${card.summary} ${card.region}`.toLowerCase();
           if (!hay.includes(query)) return false;
         }
         return true;
@@ -649,23 +2398,251 @@
               </div>
               <h3 class="font-bold text-base text-slate-900 leading-snug mb-1">${card.title}</h3>
               <div class="text-xs text-slate-500 mb-3">Provider: <span class="font-medium text-slate-700">${card.provider}</span></div>
-              <div class="bg-emerald-50/70 border border-emerald-100 rounded-xl px-3 py-2 mb-3">
+              <div class="bg-emerald-50/70 border border-emerald-100 rounded-xl px-3 py-2 mb-2.5">
                 <div class="text-[10px] uppercase tracking-wider font-semibold text-emerald-700">Indicative Rate / Benefit</div>
                 <div class="text-sm font-extrabold text-emerald-900">${card.price}</div>
               </div>
+              ${card.tenure ? `<div class="text-[11px] text-slate-600 mb-1"><span class="font-semibold text-slate-700">Tenure / Cycle:</span> ${card.tenure}</div>` : ""}
+              ${card.network_or_spec ? `<div class="text-[11px] text-slate-600 mb-2.5"><span class="font-semibold text-slate-700">Specs / Details:</span> ${card.network_or_spec}</div>` : ""}
               <p class="text-xs text-slate-600 leading-relaxed mb-4">${card.summary}</p>
             </div>
-            <div class="pt-3 border-t border-slate-100 flex items-center justify-between gap-2">
-              <button onclick="toggleCompare('${card.id}')" class="px-3 py-1.5 rounded-lg text-xs font-semibold border transition ${
-                isCompared
-                  ? "bg-slate-900 text-white border-slate-900"
-                  : "bg-white text-slate-700 border-slate-300 hover:bg-slate-50"
-              }">${isCompared ? "✔ Added" : "+ Compare"}</button>
-              <a href="${card.official_url || "#"}" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-emerald-700 hover:text-emerald-800 hover:underline">Official Portal ↗</a>
+            <div class="pt-3 border-t border-slate-100 flex items-center justify-between gap-2 flex-wrap">
+              <div class="flex items-center gap-1.5 flex-wrap">
+                <button onclick="openQuickCompare('${card.id}')" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-600 text-white hover:bg-emerald-700 transition">Compare Suppliers ▾</button>
+                <button onclick="toggleCompare('${card.id}')" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold border transition ${
+                  isCompared
+                    ? "bg-slate-900 text-white border-slate-900"
+                    : "bg-white text-slate-700 border-slate-300 hover:bg-slate-50"
+                }">${isCompared ? "✔ Added" : "+ Board"}</button>
+              </div>
+              <a href="${getWhatsAppShareUrl(card)}" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-slate-600 hover:text-emerald-700 transition">Share</a>
             </div>
           </article>
         `;
       }).join("");
+    }
+
+    // ==================== COMPREHENSIVE SUPPLIER-BY-SUPPLIER COMPARISON TABLES (WITH PER-PROVIDER LIVE URLS) ====================
+    const IN_PAGE_COMPARISONS = {
+      // INSURANCE & PROTECTION
+      "card-motor-comprehensive": {
+        subtitle: "Side-by-side comparison across top Indian Two-Wheeler & Car insurers — click any provider link to land on their live page.",
+        columns: ["Insurer", "Cashless Garages", "Claim Settlement / Speed", "Key Add-Ons", "Best For", "Live Page"],
+        rows: [
+          ["Acko General", "Digital-First / Select Garages", "Fast App Claims (Zero Paperwork)", "Zero-Dep, RSA, Engine Cover", "Low premium, urban bikes & cars", "https://www.acko.com/two-wheeler-insurance/"],
+          ["HDFC ERGO", "8,000+ Network Garages", "High CSR • Strong Garage Network", "Zero-Dep, Return to Invoice", "Wide Pan-India cashless repair", "https://www.hdfcergo.com/two-wheeler-insurance"],
+          ["ICICI Lombard", "6,500+ Network Garages", "Video Inspection • Instant Renewal", "Zero-Dep, Consumables, NCB", "Balanced service & app experience", "https://www.icicilombard.com/two-wheeler-insurance"],
+          ["Bajaj Allianz", "4,500+ Network Garages", "24x7 Towing • Quick Approval", "Engine Protector, Key Lock", "Tier-2 & highway support", "https://www.bajajallianz.com/motor-insurance/two-wheeler-insurance.html"],
+          ["New India / United (PSU)", "Govt-Backed Network", "Transparent Statutory Tariff", "Third-Party & Comprehensive", "Long-term trust & TP reliability", "https://www.newindia.co.in/"]
+        ]
+      },
+      "card-retail-family-floater": {
+        subtitle: "Compare top Family Floater Health Insurance providers side-by-side and open each insurer's live page.",
+        columns: ["Insurer / Plan Type", "Cashless Hospitals", "PED Waiting Period", "Room Rent / Bonus", "Best For", "Live Page"],
+        rows: [
+          ["HDFC ERGO Optima Secure", "13,000+ Hospitals", "3 Years (Indicative)", "No Room Rent Cap • 2x–4x Cover", "All-round metro & family cover", "https://www.hdfcergo.com/health-insurance"],
+          ["Star Health Family Optima", "14,000+ Hospitals", "3 Years (Indicative)", "Wide South India Network", "Huge hospital network in TN/South", "https://www.starhealth.in/"],
+          ["Niva Bupa ReAssure 2.0", "10,000+ Hospitals", "3 Years (Indicative)", "Unlimited Restoration • Lock-the-Clock", "Young families & long-term growth", "https://www.nivabupa.com/health-insurance-plans.html"],
+          ["Care Health Supreme", "11,000+ Hospitals", "3–4 Years (Indicative)", "Cumulative Bonus up to 500%", "Budget-friendly high sum insured", "https://www.careinsurance.com/"],
+          ["New India / Oriental (PSU)", "Govt + Private Network", "3–4 Years (Indicative)", "Lower Base Premium (Sub-limits)", "PSU trust & basic cover", "https://www.newindia.co.in/"]
+        ]
+      },
+      "card-pure-term-life": {
+        subtitle: "Compare pure term life insurers on Claim Settlement Ratio (CSR), riders & live quote portals.",
+        columns: ["Insurer", "Indicative CSR", "Max Policy Age", "Key Riders", "Indicative ₹1 Cr/yr", "Live Page"],
+        rows: [
+          ["HDFC Life Click 2 Protect", "~99.5%+", "Up to 85 yrs", "Critical Illness, Accidental", "₹9,500 – ₹14,000", "https://www.hdfclife.com/term-insurance-plans"],
+          ["ICICI Pru iProtect Smart", "~99.1%+", "Up to 85 yrs", "Terminal Illness Built-In", "₹9,000 – ₹13,500", "https://www.iciciprulife.com/term-insurance-plans.html"],
+          ["Axis Max Life Smart Secure", "~99.5%+", "Up to 85 yrs", "Waiver of Premium, CI", "₹9,200 – ₹13,800", "https://www.axismaxlife.com/term-insurance-plans"],
+          ["SBI Life eShield Next", "~98.5%+", "Up to 85 yrs", "Increasing Cover Option", "₹9,800 – ₹14,500", "https://www.sbilife.co.in/en/term-insurance-plans"],
+          ["LIC Tech Term", "~98.6%+", "Up to 80 yrs", "Accidental Benefit Rider", "₹11,500 – ₹16,500", "https://licindia.in/"]
+        ]
+      },
+      // BANKING & LOANS
+      "card-home-loan-compare": {
+        subtitle: "Indicative floating repo-linked home loan rates across PSU & private banks — open each bank's live page.",
+        columns: ["Bank / HFC", "Indicative Rate (p.a.)", "Processing Fee", "Prepayment Penalty", "Best For", "Live Page"],
+        rows: [
+          ["SBI Home Loan", "8.50% – 9.15%", "Nil to ₹10,000 (Offers)", "Zero (Floating)", "Lowest long-term trust & transparency", "https://homeloans.sbi/"],
+          ["Bank of Baroda", "8.40% – 9.10%", "Low / Promotional Waiver", "Zero (Floating)", "Salaried & govt employees", "https://www.bankofbaroda.in/personal-banking/loans/home-loan"],
+          ["HDFC Bank", "8.60% – 9.35%", "0.5% or ₹3,000–₹10,000", "Zero (Floating)", "Fast processing & builder approvals", "https://www.hdfcbank.com/personal/borrow/popular-loans/home-loan"],
+          ["ICICI Bank", "8.65% – 9.40%", "0.5% + GST", "Zero (Floating)", "Digital approval & balance transfer", "https://www.icicibank.com/personal-banking/loans/home-loan"],
+          ["LIC Housing Finance", "8.50% – 9.25%", "Slab-Based", "Zero (Floating)", "PSU-backed housing finance", "https://www.lichousing.com/"]
+        ]
+      },
+      "card-credit-card-upi-rupay": {
+        subtitle: "Compare popular Indian Lifetime-Free (LTF) & RuPay UPI credit cards side-by-side.",
+        columns: ["Card / Bank", "Annual Fee", "Key Reward / Cashback", "UPI RuPay Support", "Best For", "Live Page"],
+        rows: [
+          ["Tata Neu Plus / Infinity (HDFC)", "₹499 / ₹1,499", "1%–5% NeuCoins on Tata/UPI", "Yes (RuPay)", "BigBasket, 1mg, Croma & UPI", "https://www.hdfcbank.com/personal/pay/cards/credit-cards"],
+          ["Amazon Pay ICICI", "₹0 (Lifetime Free)", "1%–5% Unlimited Cashback", "No (Visa)", "Prime shoppers & zero annual fee", "https://www.icicibank.com/personal-banking/cards/credit-card"],
+          ["IDFC FIRST Millennia / Classic", "₹0 (Lifetime Free)", "Up to 10x Reward Points", "Optional Add-on", "Low forex/interest & LTF perk", "https://www.idfcfirstbank.com/credit-card"],
+          ["SBI Cashback Card", "₹999 + GST", "5% Online / 1% Offline", "No (Visa)", "Pure online spenders", "https://www.sbicard.com/"],
+          ["Kiwi / Super.Money RuPay", "₹0 (Lifetime Free)", "1%–2%+ UPI Scan Cashback", "Yes (RuPay)", "Daily QR/UPI payments", "https://www.npci.org.in/"]
+        ]
+      },
+      // TRANSPORT & EV
+      "card-ev-vs-petrol-commute": {
+        subtitle: "Compare popular Indian Electric Scooters vs. Petrol Commuters on range, price & running cost.",
+        columns: ["Model / Type", "Indicative Ex-Showroom", "Real Range / Mileage", "Cost per km", "Battery / Engine Warranty", "Live Page"],
+        rows: [
+          ["Ather Rizta / 450X (EV)", "₹1.10L – ₹1.45L", "100–125 km / charge", "~₹0.25 / km", "3–5 yrs (8-yr optional)", "https://www.atherenergy.com/"],
+          ["TVS iQube (EV)", "₹1.05L – ₹1.40L", "100–145 km / charge", "~₹0.25 / km", "3 yrs / 50,000 km", "https://www.tvsmotor.com/tvs-iqube"],
+          ["Bajaj Chetak (EV)", "₹1.00L – ₹1.35L", "95–125 km / charge", "~₹0.25 / km", "3 yrs / 50,000 km", "https://www.chetak.com/"],
+          ["Ola S1 X / Air (EV)", "₹75,000 – ₹1.10L", "90–140 km / charge", "~₹0.22 / km", "3–8 yrs (Plan Dependent)", "https://olaelectric.com/"],
+          ["Honda Activa / Access (Petrol)", "₹78,000 – ₹92,000", "45–50 km / litre", "~₹2.20 / km", "3 yrs Standard Engine", "https://www.honda2wheelersindia.com/"]
+        ]
+      },
+      "card-zeon-statiq-relux-charging": {
+        subtitle: "Compare South & Pan-India DC Fast EV Charging networks on tariff, speed & highway presence.",
+        columns: ["Network", "Indicative DC Tariff", "Typical Speed", "Strong Corridors", "App / Payment", "Live Page"],
+        rows: [
+          ["Tata Power EZ Charge", "₹15–₹22 / kWh", "25kW – 120kW CCS2", "Pan-India Cities & Hotels", "EZ Charge App + RFID", "https://www.tatapower.com/ezcharge"],
+          ["Zeon Charging", "₹18–₹24 / kWh", "30kW – 240kW CCS2", "TN, KA, KL Highways", "Zeon App (Live Bays)", "https://zeoncharging.com/"],
+          ["Relux Electric", "₹16–₹22 / kWh", "30kW – 120kW CCS2", "Madurai–Chennai–Coimbatore", "Relux App", "https://reluxelectric.com/"],
+          ["Statiq / ChargeZone", "₹15–₹23 / kWh", "30kW – 180kW CCS2", "Delhi NCR, West & South", "App + Roaming", "https://statiq.in/"]
+        ]
+      },
+      // TRAVEL, HOTELS & DINING
+      "card-star-hotels-near-me": {
+        subtitle: "Compare 3★, 4★ & 5★ hotel tiers and booking portals side-by-side before checking live dates.",
+        columns: ["Hotel Tier", "Indicative Tariff / Night", "Breakfast & Wi-Fi", "Pool / Gym / Parking", "Best For", "Live Page"],
+        rows: [
+          ["3★ Business / Family", "₹2,200 – ₹4,200 + GST", "Often Included", "Parking • Basic Gym", "Short family trips & work travel", "https://www.booking.com/"],
+          ["4★ Upscale Hotel", "₹4,500 – ₹8,500 + GST", "Included Buffet", "Pool • Gym • Restaurant", "Comfortable family stays", "https://www.makemytrip.com/hotels/"],
+          ["5★ Luxury / Heritage", "₹9,000 – ₹22,000+ + GST", "Full Buffet Included", "Valet • Spa • Pool", "Celebrations & leisure stays", "https://www.agoda.com/"],
+          ["Govt TTDC / KTDC Hotel", "₹1,200 – ₹5,500", "Fixed Transparent Rate", "Prime Temple/Hill Spot", "Zero surge pricing on peak days", "https://www.ttdc.in/"]
+        ]
+      },
+      // HOME, GROCERY & EVENTS
+      "card-events-wedding-catering": {
+        subtitle: "Sample side-by-side Kalyana Mandapam & catering formats inside TickRight — open each directory to filter local venues.",
+        columns: ["Venue / Format", "Seating / Dining", "AC & Parking", "Indicative Rent", "Best For", "Live Page"],
+        rows: [
+          ["Budget Non-AC Mandapam", "300–450 Seats / 150 Dining", "Non-AC • Street/Limited", "₹25,000 – ₹45,000 / day", "Small family functions, betrothal", "https://www.google.com/maps/search/kalyana+mandapam+near+me"],
+          ["Mid-Range AC Kalyana Mandapam", "500–800 Seats / 250 Dining", "Central AC • 40–80 Cars", "₹65,000 – ₹1.4L / day", "Traditional weddings & receptions", "https://www.wedmegood.com/"],
+          ["Premium AC Hall + Lawn", "1,000+ Seats / 400+ Dining", "AC + Valet Parking", "₹1.8L – ₹3.5L+ / day", "Grand weddings & corporate events", "https://www.weddingwire.in/"],
+          ["Pure Veg Banana-Leaf Catering", "Per-Plate (Min 200 Guests)", "Includes Service Staff", "₹320 – ₹650 / plate", "Muhurtham breakfast & lunch", "https://www.google.com/maps/search/wedding+catering+near+me"],
+          ["Buffet / Multi-Cuisine Catering", "Per-Plate (Min 150 Guests)", "Live Counters Included", "₹650 – ₹1,400+ / plate", "Evening receptions & parties", "https://www.wedmegood.com/"]
+        ]
+      },
+      "card-grocery-quick-commerce": {
+        subtitle: "Compare 10-minute instant apps vs. scheduled monthly grocery baskets and open each store directly.",
+        columns: ["Platform / Type", "Delivery Speed", "Handling / Fee", "Price Level", "Best For", "Live Page"],
+        rows: [
+          ["Blinkit", "10–15 mins", "₹15–₹35 (Low Cart)", "MRP to 10% Off", "Urgent milk, veg & snacks", "https://blinkit.com/"],
+          ["Zepto", "10–12 mins", "Free w/ Pass or Min Cart", "Competitive + Deals", "Quick top-ups & beverages", "https://www.zepto.com/"],
+          ["Swiggy Instamart", "10–20 mins", "Free w/ Swiggy One", "MRP to 15% Off", "Combined food + grocery users", "https://www.swiggy.com/instamart"],
+          ["BigBasket (bbnow / Slot)", "15 mins or Next-Day", "Free above ₹199–₹600", "Strong Staple Discounts", "Monthly rice, oil & bulk packs", "https://www.bigbasket.com/"],
+          ["JioMart", "Scheduled / Express", "Low / Free on Min Order", "Wholesale-Style Offers", "Lowest monthly staple bills", "https://www.jiomart.com/"]
+        ]
+      },
+      "card-home-services-repairs": {
+        subtitle: "Compare doorstep home service rates, warranties, and pros before booking on their live page.",
+        columns: ["Service Category", "Urban Company", "NoBroker / Local Pro", "Typical Warranty", "Watch-Out", "Live Page"],
+        rows: [
+          ["AC Service / Cleaning", "₹499–₹699", "₹350–₹550", "30 Days", "Confirm gas refill rate first", "https://www.urbancompany.com/"],
+          ["Electrician Visit", "₹149–₹249 + Parts", "₹100–₹200 + Parts", "30 Days (UC)", "Ask for written parts estimate", "https://www.nobroker.in/home-services"],
+          ["Plumber Visit", "₹149–₹249 + Parts", "₹150–₹250 + Parts", "30 Days (UC)", "Verify leak fix after pressure test", "https://www.urbancompany.com/"],
+          ["RO Water Purifier", "₹299–₹499 + Filter", "₹200–₹350 + Filter", "30–90 Days", "Check genuine membrane seal", "https://www.urbancompany.com/"],
+          ["Pest Control (2 BHK)", "₹999–₹1,599", "₹700–₹1,200", "3–6 Months", "Confirm odorless herbal gel", "https://www.nobroker.in/home-services"]
+        ]
+      },
+      // TELECOM & INTERNET
+      "card-bsnl-fiber-60": {
+        subtitle: "Compare entry & mid-tier broadband providers side-by-side and open each provider's live portal.",
+        columns: ["Provider", "Entry Monthly Plan", "Speed & Data", "6M / 12M Benefit", "Best For", "Live Page"],
+        rows: [
+          ["BSNL Bharat Fibre", "₹399 – ₹499 / mo", "40–60 Mbps • 3300 GB", "Up to 1 Month Free (Annual)", "Wide rural & Tier-2/3 reach", "https://portal.bsnl.in/"],
+          ["JioFiber / AirFiber", "₹399 – ₹599 / mo", "30–100 Mbps • Unlimited/1TB", "Free Router / OTT Tiers", "Bundled OTT & smart TV", "https://www.jio.com/fiber"],
+          ["Airtel Xstream Fiber", "₹499 – ₹799 / mo", "40–100 Mbps • Unlimited", "Up to 15% Off Annual", "Low latency & reliability", "https://www.airtel.in/broadband"],
+          ["ACT Fibernet", "₹549 – ₹899 / mo", "75–150 Mbps • Unlimited", "1–2 Bonus Months on 12M", "Heavy gaming & work-from-home", "https://www.actcorp.in/"]
+        ]
+      }
+    };
+
+    function openQuickCompare(cardId) {
+      const card = state.cards.find(c => c.id === cardId);
+      if (!card) return;
+
+      document.getElementById("qcTitle").textContent = card.title;
+      document.getElementById("qcBadge").textContent = `${card.hub} • ${card.category}`;
+
+      const preset = IN_PAGE_COMPARISONS[card.id];
+      const body = document.getElementById("qcBody");
+
+      if (preset) {
+        document.getElementById("qcSubtitle").textContent = preset.subtitle;
+        const urlColIdx = preset.columns.findIndex(col => col.toLowerCase().includes("live page"));
+        body.innerHTML = `
+          <div class="overflow-x-auto border border-slate-200 rounded-xl">
+            <table class="w-full text-left text-xs">
+              <thead class="bg-slate-100 text-slate-700 font-bold uppercase tracking-wider text-[10px]">
+                <tr>${preset.columns.map(col => `<th class="px-3.5 py-2.5 whitespace-nowrap">${col}</th>`).join("")}</tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 bg-white">
+                ${preset.rows.map(row => `
+                  <tr class="hover:bg-emerald-50/40 transition">
+                    ${row.map((cell, i) => {
+                      if (i === urlColIdx && /^https?:\/\//.test(cell)) {
+                        return `<td class="px-3.5 py-2.5 whitespace-nowrap"><a href="${cell}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-700 font-semibold hover:bg-emerald-100">Visit Site ↗</a></td>`;
+                      }
+                      return `<td class="px-3.5 py-2.5 ${i === 0 ? "font-bold text-slate-900" : "text-slate-600"}">${cell}</td>`;
+                    }).join("")}
+                  </tr>
+                `).join("")}
+              </tbody>
+            </table>
+          </div>
+          <div class="bg-emerald-50 border border-emerald-100 rounded-xl p-3 text-xs text-emerald-900">
+            <strong>Tip:</strong> Want to compare this card with other cards in <em>${card.hub}</em>? Click <strong>+ Board</strong> on up to 3 cards and open the <strong>Compare</strong> tab above.
+          </div>
+        `;
+      } else {
+        // Automatic multi-option peer comparison from the same category/hub, each with its own live link!
+        const sameCat = state.cards.filter(c => c.id !== card.id && c.category === card.category);
+        const sameHub = state.cards.filter(c => c.id !== card.id && c.hub === card.hub && c.category !== card.category);
+        const peers = [...sameCat, ...sameHub].slice(0, 4);
+        const compareList = [card, ...peers];
+        document.getElementById("qcSubtitle").textContent = `Comparing this option side-by-side with ${peers.length} related option${peers.length === 1 ? "" : "s"} in ${card.hub} — click any provider link to open their live page.`;
+        body.innerHTML = `
+          <div class="overflow-x-auto border border-slate-200 rounded-xl">
+            <table class="w-full text-left text-xs">
+              <thead class="bg-slate-100 text-slate-700 font-bold uppercase tracking-wider text-[10px]">
+                <tr>
+                  <th class="px-3.5 py-2.5">Option / Provider</th>
+                  <th class="px-3.5 py-2.5">Indicative Rate / Benefit</th>
+                  <th class="px-3.5 py-2.5">Tenure / Cycle</th>
+                  <th class="px-3.5 py-2.5">Key Specs / Details</th>
+                  <th class="px-3.5 py-2.5">Live Page</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 bg-white">
+                ${compareList.map((item, idx) => `
+                  <tr class="${idx === 0 ? "bg-emerald-50/50" : "hover:bg-slate-50"}">
+                    <td class="px-3.5 py-2.5">
+                      <div class="font-bold text-slate-900">${item.title}</div>
+                      <div class="text-[11px] text-slate-500">${item.provider}</div>
+                    </td>
+                    <td class="px-3.5 py-2.5 font-semibold text-emerald-800">${item.price}</td>
+                    <td class="px-3.5 py-2.5 text-slate-600">${item.tenure || "Check Portal"}</td>
+                    <td class="px-3.5 py-2.5 text-slate-600">${item.network_or_spec || item.summary}</td>
+                    <td class="px-3.5 py-2.5 whitespace-nowrap">
+                      <a href="${item.official_url || "#"}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-700 font-semibold hover:bg-emerald-100">Visit Site ↗</a>
+                    </td>
+                  </tr>
+                `).join("")}
+              </tbody>
+            </table>
+          </div>
+        `;
+      }
+
+      document.getElementById("quickCompareModal").classList.remove("hidden");
+    }
+
+    function closeQuickCompare() {
+      document.getElementById("quickCompareModal").classList.add("hidden");
     }
 
     function toggleCompare(id) {
@@ -693,20 +2670,28 @@
       const container = document.getElementById("compareContainer");
       const items = state.cards.filter(c => state.compareIds.includes(c.id));
       if (!items.length) {
-        container.innerHTML = `<div class="text-sm text-slate-500 py-8 text-center">No cards selected yet. Go to <strong>Discover</strong> and click <strong>+ Compare</strong> on up to 3 cards.</div>`;
+        container.innerHTML = `<div class="text-sm text-slate-500 py-8 text-center">No cards selected yet. Go to <strong>Discover</strong> and click <strong>+ Board</strong> on up to 3 cards.</div>`;
         return;
       }
       container.innerHTML = `
         <div class="grid grid-cols-1 md:grid-cols-${items.length} gap-4">
           ${items.map(c => `
-            <div class="border border-slate-200 rounded-xl p-4 bg-slate-50">
-              <div class="text-xs font-semibold text-emerald-700 mb-1">${c.category}</div>
-              <h4 class="font-bold text-base text-slate-900 mb-2">${c.title}</h4>
-              <div class="space-y-2 text-xs">
-                <div><span class="text-slate-500">Provider:</span> <strong>${c.provider}</strong></div>
-                <div><span class="text-slate-500">Rate/Benefit:</span> <strong class="text-emerald-800">${c.price}</strong></div>
-                <div><span class="text-slate-500">Coverage:</span> <strong>${c.region}</strong></div>
-                <p class="text-slate-600 pt-2 border-t border-slate-200">${c.summary}</p>
+            <div class="border border-slate-200 rounded-xl p-4 bg-slate-50 flex flex-col justify-between">
+              <div>
+                <div class="text-xs font-semibold text-emerald-700 mb-1">${c.hub} • ${c.category}</div>
+                <h4 class="font-bold text-base text-slate-900 mb-2">${c.title}</h4>
+                <div class="space-y-2 text-xs">
+                  <div><span class="text-slate-500">Provider:</span> <strong>${c.provider}</strong></div>
+                  <div><span class="text-slate-500">Rate/Investment:</span> <strong class="text-emerald-800">${c.price}</strong></div>
+                  <div><span class="text-slate-500">Tenure/Cycle:</span> <strong>${c.tenure || "Standard / Check Portal"}</strong></div>
+                  <div><span class="text-slate-500">Specs/Details:</span> <strong>${c.network_or_spec || "See Details Below"}</strong></div>
+                  <div><span class="text-slate-500">Coverage:</span> <strong>${c.region}</strong></div>
+                  <p class="text-slate-600 pt-2 border-t border-slate-200">${c.summary}</p>
+                </div>
+              </div>
+              <div class="pt-3 mt-3 border-t border-slate-200 flex items-center justify-between gap-2">
+                <button onclick="openQuickCompare('${c.id}')" class="text-xs font-semibold text-slate-700 hover:text-slate-900">All Providers ▾</button>
+                <a href="${c.official_url || "#"}" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-600 text-white hover:bg-emerald-700">Official Portal ↗</a>
               </div>
             </div>
           `).join("")}
@@ -725,9 +2710,11 @@
         id: "card-" + Date.now(),
         title: document.getElementById("subTitle").value.trim(),
         hub: document.getElementById("subHub").value,
-        category: "Community Suggested",
+        category: document.getElementById("subCategory").value.trim() || "Community Suggested",
         provider: "Community / Public Listing",
         price: document.getElementById("subPrice").value.trim(),
+        tenure: document.getElementById("subTenure").value.trim() || "Check Official Portal",
+        network_or_spec: document.getElementById("subNetwork").value.trim() || "",
         region: document.getElementById("subRegion").value.trim() || "All India",
         pincodes: [],
         summary: document.getElementById("subSummary").value.trim() || "User-suggested option.",
@@ -764,6 +2751,54 @@
       showToast("Supabase URL & Key saved!");
     }
 
+    async function fetchLiveEvChargers() {
+      const val = document.getElementById("liveEvCitySelect").value;
+      const [lat, lon, city, region] = val.split(",");
+      const key = document.getElementById("ocmApiKeyInput").value.trim();
+      const keyParam = key ? `&key=${encodeURIComponent(key)}` : "";
+      const url = `https://api.openchargemap.io/v3/poi/?output=json&latitude=${lat}&longitude=${lon}&distance=25&distanceunit=KM&maxresults=15&compact=true&verbose=false${keyParam}`;
+      logAdmin(`Fetching live EV charging stations around ${city}...`);
+      try {
+        const res = await fetch(url);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const pois = await res.json();
+        if (!Array.isArray(pois) || !pois.length) {
+          throw new Error("No live EV stations returned for this area.");
+        }
+        const liveCards = pois.map((p, idx) => {
+          const ai = p.AddressInfo || {};
+          const title = ai.Title || `EV Charging Station #${idx + 1}`;
+          const addr = [ai.AddressLine1, ai.Town, ai.StateOrProvince, ai.Postcode].filter(Boolean).join(", ");
+          const pin = ai.Postcode && /^\d{6}$/.test(String(ai.Postcode).trim()) ? [String(ai.Postcode).trim()] : [];
+          return {
+            id: `card-ev-live-${p.ID || Date.now() + idx}`,
+            title: `${title} — Live EV Charger`,
+            hub: "Transport & EV",
+            category: "EV Charging Stations",
+            provider: p.OperatorInfo?.Title || "Open Charge Map Network",
+            price: p.UsageCost || "Check Operator App / Live Tariff",
+            tenure: "Pay-Per-Use Public Charging",
+            network_or_spec: `Connectors: ${(p.Connections || []).length || "AC/DC"} • Distance: ${ai.Distance ? ai.Distance.toFixed(1) + " km" : "City Area"}`,
+            region: region || ai.StateOrProvince || "All India",
+            pincodes: pin,
+            summary: addr || `Live public EV charging point near ${city}. Verify live bay availability in operator app.`,
+            official_url: ai.RelatedURL || `https://openchargemap.org/site/poi/details/${p.ID}`,
+            source_type: "live_open_api",
+            verified: true
+          };
+        });
+        state.cards = [...liveCards, ...state.cards];
+        localStorage.setItem("tr_cards", JSON.stringify(state.cards));
+        renderHubsAndCategories();
+        renderCards();
+        logAdmin(`Success! Added ${liveCards.length} live EV charging stations near ${city}. Click '1. Push Cards to Supabase' to save.`);
+        showToast(`Added ${liveCards.length} live EV charging stations near ${city}!`);
+      } catch (err) {
+        logAdmin(`Live EV fetch error: ${err.message}. Tip: Add a free Open Charge Map API key if rate-limited.`);
+        showToast(`EV fetch error: ${err.message}`);
+      }
+    }
+
     async function pushCardsToSupabase() {
       if (!state.sbUrl || !state.sbKey) {
         openSupabaseModal();
@@ -781,7 +2816,11 @@
           price: c.price,
           region: c.region || "All India",
           pincodes: c.pincodes || [],
-          summary: c.summary || "",
+          summary: [
+            c.tenure ? `Tenure: ${c.tenure}` : "",
+            c.network_or_spec ? `Specs/Network: ${c.network_or_spec}` : "",
+            c.summary || ""
+          ].filter(Boolean).join(" | "),
           official_url: c.official_url || "",
           source_type: c.source_type || "official_baseline",
           verified: !!c.verified
@@ -875,6 +2914,8 @@
           category: rec.category || rec.sector || "Open Govt Feed",
           provider: rec.provider || rec.ministry || rec.department || "Public / Govt Source",
           price: rec.price || rec.benefit || rec.subsidy || "Verify on Official Portal",
+          tenure: rec.tenure || rec.validity || "Check Official Portal",
+          network_or_spec: rec.network || rec.specs || rec.eligibility || "",
           region: rec.state || rec.region || "All India",
           pincodes: rec.pincode ? [String(rec.pincode)] : [],
           summary: rec.summary || rec.description || rec.eligibility || "Imported from public open data feed.",
@@ -899,7 +2940,7 @@
       localStorage.setItem("tr_cards", JSON.stringify(state.cards));
       renderHubsAndCategories();
       renderCards();
-      showToast("Official India Starter Pack loaded!");
+      showToast(`Official India Expanded Pack loaded (${INITIAL_CARDS.length} cards across 14 Hubs)!`);
     }
 
     function importCustomJson() {
@@ -913,6 +2954,8 @@
           category: item.category || "General",
           provider: item.provider || "Official / Public",
           price: item.price || "Check Portal",
+          tenure: item.tenure || "Check Official Portal",
+          network_or_spec: item.network_or_spec || "",
           region: item.region || "All India",
           pincodes: item.pincodes || [],
           summary: item.summary || "",
